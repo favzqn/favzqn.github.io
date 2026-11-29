@@ -56,6 +56,26 @@ Representative validators, all executing against the guest rather than a UI flag
 | Graphical | Start the Display Server | framebuffer read: ≥ 20,000 lit pixels across retried frames |
 | Graphical | Paint the Root | ≥ 5,000 blue-dominant pixels after `xsetroot -solid navy` |
 
+How a check travels from button press to guest state:
+
+```mermaid
+flowchart LR
+    A[Check mission] --> B[validateMission]
+    B --> C{validation strategy}
+    C -->|file| D["test -f, grep -qF"]
+    C -->|command| E[compare exit code]
+    C -->|output| F[match stdout]
+    C -->|script| G[execute by path]
+    C -->|custom| H["vm.fetch, framebuffer pixels"]
+    D --> I{every check passes}
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+    I -->|yes| J[Mark complete in IndexedDB]
+    I -->|no| K[Report the failing checks]
+```
+
 ## Architecture
 
 ```
@@ -74,6 +94,22 @@ public/distro/            alpine.erofs (pinned tag, sha256-verified)
 public/exhibits/<slug>/   offline .apk packages per exhibit
 ```
 
+Who calls whom at runtime:
+
+```mermaid
+graph LR
+    UI[Workstation UI] --> RT["ExhibitRuntime interface"]
+    RT --> UN[UnkernelRuntime adapter]
+    UN --> SDK["unkernel/web"]
+    SDK --> KW[Linux kernel in a Web Worker]
+    UI --> ME[Mission engine]
+    ME --> RT
+    UI --> PR[Preview relay]
+    PR -->|vm.fetch over vsock| RT
+    UI --> PG[Progress store]
+    PG --> IDB[(IndexedDB)]
+```
+
 Boot sequence, once the visitor presses Launch:
 
 1. `checkSupport()` — JSPI, WebAssembly, BigInt; failure renders the SDK's own diagnostics
@@ -83,6 +119,43 @@ Boot sequence, once the visitor presses Launch:
 5. Console output since boot replays into xterm.js; status flips to ready
 6. Later boots skip step 4 from the marker; the data disk restores the filesystem
 
+```mermaid
+flowchart TD
+    A[Launch environment] --> B{checkSupport passes}
+    B -->|JSPI missing| E[Error with the SDK diagnostics]
+    B -->|ok| C[Stage setup script and apk files]
+    C --> D["createKernel: worker, distro, data disk, display"]
+    D --> F{Marker file exists}
+    F -->|yes, later boots| J[Environment ready]
+    F -->|no, first boot| G["Install packages as root: apk add or tar"]
+    G --> H["Run setup.sh as user so HOME is /home/user"]
+    H --> I[Touch the marker file]
+    I --> J
+    J --> K[Terminal replays console output since boot]
+```
+
+The runtime moves through explicit states, so the UI never guesses:
+
+```mermaid
+stateDiagram-v2
+    [*] --> idle
+    idle --> checking: launch
+    checking --> downloading
+    downloading --> booting
+    booting --> initializing
+    initializing --> ready
+    ready --> running: command in flight
+    running --> ready
+    ready --> syncing: Save
+    syncing --> ready
+    ready --> stopping: Reset
+    stopping --> stopped
+    checking --> error: unsupported browser
+    booting --> error: boot failure
+    error --> idle: relaunch
+    stopped --> idle: relaunch
+```
+
 ## Technical Decisions
 
 - **One adapter owns the SDK.** `UnkernelRuntime` is the only file that imports `unkernel/web`. Components speak a small `ExhibitRuntime` interface, so a future engine swap touches one module.
@@ -91,6 +164,40 @@ Boot sequence, once the visitor presses Launch:
 - **Preview without a backend.** A service worker relays `/vm/<id>/<port>/*` requests to the page, which answers with `vm.fetch()` over vsock. The guest's `http.server` reaches the iframe with zero public network traffic.
 - **Mission engine as a library.** Validation strategies (file, command, output, script, custom) are plain functions over the runtime interface. The UI only renders results, which is why the same checks run headless in Playwright.
 - **Cross-origin isolation** (COOP/COEP) for SharedArrayBuffer, with `checkSupport()` gating the launch button on JSPI.
+
+### Preview bridge
+
+```mermaid
+sequenceDiagram
+    participant F as Preview iframe
+    participant S as Service worker
+    participant P as Page holding the kernel
+    participant G as Guest port 8000
+    F->>S: GET /vm/id/8000/
+    S->>P: relay over a MessagePort
+    P->>G: HTTP request over vsock
+    G-->>P: status, headers, body
+    P-->>S: head, chunks, end
+    S-->>F: streamed Response
+```
+
+### Two-plane persistence
+
+```mermaid
+flowchart LR
+    subgraph guest [Guest]
+        FS[Root filesystem overlay]
+    end
+    subgraph host [Host browser]
+        DD[(Data disk per exhibit)]
+        PG[(Progress record)]
+    end
+    FS -->|flush on Save or fsync| DD
+    DD -->|restore on next boot| FS
+    M[Mission checks] -->|completeMission| PG
+    R[Reset] -->|resetDataDisk wipes| DD
+    R -.->|progress survives| PG
+```
 
 ## Engineering Challenges
 
