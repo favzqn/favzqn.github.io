@@ -16,6 +16,6 @@ I work in <mark>TypeScript, React, Node.js, Go, Python, Postgres</mark> on AWS. 
 
 **Currently exploring:** data pipelines, multi-tenant Go architectures, and practical AI tooling for engineering workflows.
 
-Outside work I run <mark>Kokuhaku Hobby</mark>, a hobby shop for collectibles and games (<a href="https://www.tokopedia.com/kokuhakuhobby" target="_blank" rel="noopener noreferrer">Tokopedia</a> · <a href="https://shopee.co.id/kokuhakuhobbystore" target="_blank" rel="noopener noreferrer">Shopee</a>), mentor engineers (<mark>180+ mentored</mark>), and lead a <mark>500+ member</mark> gaming community.
+Outside work I run <mark>Kokuhaku Hobby</mark>, a hobby shop for collectibles and games (<a href="https://www.tokopedia.com/kokuhakuhobby" target="_blank" rel="noopener noreferrer">Tokopedia</a> · <a href="https://shopee.co.id/kokuhakuhobbystore" target="_blank" rel="noopener noreferrer">Shopee</a>), mentor engineers (<mark>180+ mentored, ~88% secured roles</mark>), and lead a <mark>500+ member</mark> gaming community.
 
 Find me on <a href="https://www.linkedin.com/in/fauzan-fathurrahman/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, <a href="https://github.com/favzqn" target="_blank" rel="noopener noreferrer">GitHub</a>, or <a href="mailto:fauzan08fauzan@gmail.com">email</a>. See my [experience](/experience), [projects](/projects), or [hire me](/hire).
