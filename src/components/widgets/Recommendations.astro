@@ -17,7 +17,7 @@ const recommendations = limit ? all.slice(0, limit) : all
 {
   recommendations.length > 0 && (
     <section class="recommendations" aria-labelledby="recommendations-heading">
-      <h2 id="recommendations-heading">What they said.</h2>
+      <h2 id="recommendations-heading">What they said</h2>
       <p class="rec-sub">From people I have worked with.</p>
       <ul class="rec-list">
         {recommendations.map((rec) => (
@@ -100,7 +100,7 @@ const recommendations = limit ? all.slice(0, limit) : all
     color: var(--text-secondary-strong);
     display: flex;
     align-items: center;
-    gap: 0.625rem;
+    gap: 0.5rem;
   }
 
   .rec-author img {

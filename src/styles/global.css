@@ -16,7 +16,7 @@
   --font-size-m: 0.9375rem;
   --font-size-l: 1.0625rem;
 
-  --font-weight-light: 350;
+  --font-weight-light: 400;
   --font-weight-regular: 400;
   --font-weight-bold: 500;
 
@@ -25,6 +25,7 @@
 
   /* Light Mode Colors (Default) */
   --bg: #faf6ee;
+  --accent: #1a8a3f;
   --text-primary: rgba(45, 33, 20, 0.9);
   --text-secondary: rgba(45, 33, 20, 0.65);
   --text-secondary-strong: rgba(45, 33, 20, 0.72); /* 4.5:1+ on --bg, for text under 18px */
@@ -51,6 +52,7 @@
 /* Light Mode (Explicit) */
 html.light {
   --bg: #faf6ee;
+  --accent: #1a8a3f;
   --text-primary: rgba(45, 33, 20, 0.9);
   --text-secondary: rgba(45, 33, 20, 0.65);
   --text-secondary-strong: rgba(45, 33, 20, 0.72);
@@ -77,6 +79,7 @@ html.light {
 /* Dark Mode (Explicit) */
 html.dark {
   --bg: #2b2016;
+  --accent: #22c55e;
   --text-primary: rgba(255, 255, 255, 0.9);
   --text-secondary: rgba(255, 255, 255, 0.5);
   --text-secondary-strong: rgba(255, 255, 255, 0.65);
@@ -132,7 +135,7 @@ body {
 
 @media (max-width: 768px) {
   body {
-    padding: 2.5rem 1.35rem 1.35rem 1.35rem;
+    padding: 2.5rem 1.25rem 1.25rem 1.25rem;
   }
 }
 
@@ -180,7 +183,7 @@ main {
   color: var(--text-secondary);
   opacity: 0.75;
   flex-shrink: 0;
-  letter-spacing: var(--spacing-s);
+  letter-spacing: normal;
   font-variant-numeric: tabular-nums;
   font-feature-settings:
     'tnum' 1,
@@ -193,7 +196,7 @@ main {
 }
 
 .date .month {
-  letter-spacing: var(--spacing-m);
+  letter-spacing: normal;
 }
 
 /* Highlighted text — global so hire/projects/recs match .prose pages */

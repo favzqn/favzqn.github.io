@@ -10,9 +10,9 @@ import { themeConfig } from '@/config'
   ogImage="/open-graph/hire.png"
 >
   <div style="margin-top: 1rem;">
-    <h1 style="margin: 0 0 0.5rem; font-size: 2rem; font-weight: 700;">Work With Me</h1>
+    <h1 style="margin: 0 0 0.5rem; font-size: 2rem; font-weight: var(--font-weight-bold);">Work With Me</h1>
     <p style="margin-bottom: 3rem; color: var(--text-secondary); font-size: 1.1rem;">
-      I build <mark>software products and engineering tools</mark>, from the first API to production deployment. <mark>Open to full-time roles</mark> — see my experience or CV — and <mark>selective freelance work</mark> below.
+      I build software products and engineering tools, from the first API to production deployment. <mark>Open to full-time roles</mark> — see my experience or CV — and selective freelance work below.
     </p>
 
     <section class="services">
@@ -32,7 +32,7 @@ import { themeConfig } from '@/config'
         </div>
         <div class="service">
           <h3>Engineering Automation</h3>
-          <p>CI/CD pipelines, Playwright test infrastructure, load tests, and production monitoring. <mark>A test suite your team trusts and a dashboard that's honest.</mark></p>
+          <p>CI/CD pipelines, Playwright test infrastructure, load tests, and production monitoring. A test suite your team trusts and a dashboard that's honest.</p>
           <p class="service-example"><strong>Example:</strong> Cut FrankieOne regression ~80%; ~90%+ API/web coverage at TipTip; K6 load tests that improved API latency ~30%.</p>
           <div class="service-tags">
             <span>Playwright</span>
@@ -44,7 +44,7 @@ import { themeConfig } from '@/config'
         </div>
         <div class="service">
           <h3>Internal AI Tools</h3>
-          <p>Workflow automation and AI-powered utilities wired into the tools you already use (Jira, Slack, docs). <mark>A tool your team opens every day.</mark></p>
+          <p>Workflow automation and AI-powered utilities wired into the tools you already use (Jira, Slack, docs). A tool your team opens every day.</p>
           <p class="service-example"><strong>Example:</strong> AI test-case generator: Jira acceptance criteria → test cases in 30s (was 15 min); 30+ production chatbots at Chatbiz handling 100k+ messages/day.</p>
           <div class="service-tags">
             <span>AWS Bedrock</span>
@@ -114,7 +114,7 @@ import { themeConfig } from '@/config'
   
   .service-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1.3fr 1fr 1fr;
     gap: 1.5rem;
   }
   
@@ -223,7 +223,7 @@ import { themeConfig } from '@/config'
   }
   
   .available {
-    color: #16a34a;
+    color: var(--accent);
   }
   
   .cta {
@@ -252,7 +252,9 @@ import { themeConfig } from '@/config'
     padding: 0.5rem 1rem;
     border: 1px solid var(--border);
     border-radius: 4px;
-    transition: all 0.2s ease;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease;
   }
   
   .cta-button:hover {

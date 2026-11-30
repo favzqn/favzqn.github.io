@@ -87,20 +87,14 @@ const { project } = Astro.props
     height: 100%;
     object-fit: cover;
     object-position: top center;
-    transition: transform 0.3s ease;
   }
 
   .project-kind {
     font-family: var(--mono);
     font-size: 0.7rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.02em;
     color: var(--text-tertiary);
     margin: 0 0 0.3rem;
-  }
-
-  .project-card:hover .project-image img {
-    transform: scale(1.02);
   }
 
   .project-content {

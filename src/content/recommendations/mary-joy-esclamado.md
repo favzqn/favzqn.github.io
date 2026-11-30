@@ -8,5 +8,5 @@ role: Delivery Lead
 company: FrankieOne
 avatar: ./mary.jpeg
 url: https://www.linkedin.com/in/mjsorianoesclamado
-priority: 2
+priority: 9
 ---

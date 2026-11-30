@@ -8,7 +8,7 @@ title: 'Experience'
 
 _Melbourne (Remote) · Sep 2024 – Nov 2026_
 
-KYC platform. Shipped localized OCR-comparison views for <mark>15+ countries</mark> across Go and TypeScript, built automated identity verification flows (biometrics, liveness, OCR) cutting regression time <mark>~80%</mark>, developed an AI test-case generator from Jira acceptance criteria (<mark>~50% less</mark> manual test design), and built a 15-minute production synthetic monitor. Wrote backend and frontend product code alongside test infrastructure, merging <mark>900+ pull requests</mark> over two years.
+KYC platform. Shipped localized OCR-comparison views for 15+ countries across Go and TypeScript, built automated identity verification flows (biometrics, liveness, OCR) cutting regression time <mark>~80%</mark>, developed an AI test-case generator from Jira acceptance criteria (~50% less manual test design), and built a 15-minute production synthetic monitor. Wrote backend and frontend product code alongside test infrastructure, merging 900+ pull requests over two years.
 
 Stack: Go, TypeScript, React, Playwright, K6, Grafana, AWS
 
@@ -24,7 +24,7 @@ Stack: React, TypeScript, Node.js
 
 _Jakarta · Jul 2022 – Sep 2024_
 
-(<mark>$13M Series A</mark>) Improved API latency <mark>~30%</mark> for live sessions with thousands of concurrent users via K6 load tests, query tuning, gRPC, and caching. Drove <mark>90%+</mark> automation coverage across API, web, and mobile, cutting regression effort <mark>~85%</mark>; owned 10+ Jenkins jobs running 30+ suites daily. Built a PRD-to-test converter that cut bugs and dev time <mark>~30%</mark>; earned the 2023 Engineering Unsung Hero Award.
+(<mark>$13M Series A</mark>) Improved API latency ~30% for live sessions with thousands of concurrent users via K6 load tests, query tuning, gRPC, and caching. Drove 90%+ automation coverage across API, web, and mobile, cutting regression effort ~85%; owned 10+ Jenkins jobs running 30+ suites daily. Built a PRD-to-test converter that cut bugs and dev time ~30%; earned the 2023 Engineering Unsung Hero Award.
 
 Stack: Playwright, TypeScript, Cucumber, Jenkins, K6, Grafana
 
@@ -32,7 +32,7 @@ Stack: Playwright, TypeScript, Cucumber, Jenkins, K6, Grafana
 
 _Bandung · Apr 2021 – Jan 2024_
 
-(<mark>YC W21</mark>) Delivered <mark>30+ chatbots</mark> across WhatsApp, LINE, Instagram, Facebook, and web, handling <mark>100k+ messages/day</mark> and contributing to <mark>~15% week-over-week</mark> GTV growth. Migrated to serverless (Lambda, Step Functions, DynamoDB), cutting infrastructure cost <mark>~40%</mark>; integrated NLP (Wit.ai, Dialogflow, Rasa).
+(YC W21) Delivered 30+ chatbots across WhatsApp, LINE, Instagram, Facebook, and web, handling <mark>100k+ messages/day</mark> and contributing to ~15% week-over-week GTV growth. Migrated to serverless (Lambda, Step Functions, DynamoDB), cutting infrastructure cost ~40%; integrated NLP (Wit.ai, Dialogflow, Rasa).
 
 Stack: Node.js, Serverless, AWS
 
@@ -48,7 +48,7 @@ Stack: Ruby, Selenium, Cucumber, Appium, TestRail, Jenkins, Docker, JMeter
 
 _Bandung · Jan 2019 – Mar 2021_
 
-Built a university research-grants platform (Angular) that cut processing time <mark>~75%</mark>, shipped <mark>5+ chatbots</mark> for multinational and government clients, and led QA including security testing.
+Built a university research-grants platform (Angular) that cut processing time <mark>~75%</mark>, shipped 5+ chatbots for multinational and government clients, and led QA including security testing.
 
 Stack: Angular, Chatbots, QA
 
@@ -78,4 +78,4 @@ Go, TypeScript, JavaScript, Ruby, Python, React, Angular, Node.js, gRPC, AWS, Pl
 
 ## Outside work
 
-<mark>Mentored 180+ engineers</mark> (4.9/5 rating, ~88% secured roles) · <mark>26k+ LinkedIn</mark> · Run <mark>Kokuhaku Hobby</mark> · Lead a <mark>500+ member</mark> gaming community · Senara open-source visual novels
+<mark>Mentored 180+ engineers</mark> (4.9/5 rating, ~88% secured roles) · 26k+ LinkedIn · Run Kokuhaku Hobby · Lead a 500+ member gaming community · Senara open-source visual novels

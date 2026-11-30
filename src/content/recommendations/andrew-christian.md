@@ -11,5 +11,5 @@ role: Tech Lead
 company: SQE (S-Quantum Engine)
 avatar: ./andrew.jpeg
 url: https://www.linkedin.com/in/andrewchristt
-priority: 4
+priority: 5
 ---

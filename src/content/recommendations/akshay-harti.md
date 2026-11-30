@@ -15,5 +15,5 @@ role: Software Engineering Lead
 company: FrankieOne
 avatar: ./akshay.jpeg
 url: https://www.linkedin.com/in/akshayharti
-priority: 1.5
+priority: 1
 ---
