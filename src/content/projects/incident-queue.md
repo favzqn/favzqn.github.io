@@ -2,7 +2,7 @@
 title: "Incident Queue"
 kind: 'Real-time multiplayer game'
 description: "Real-time multiplayer push-your-luck card game: 2-5 players per room, server-authoritative hidden information, spectator mode, and Playwright e2e coverage"
-image: "incident-queue-1-home.png"
+image: "incident-queue-4-game.png"
 tech: ["TypeScript", "Node.js", "Express", "Socket.IO", "React", "Vite", "Tailwind CSS", "Playwright"]
 live: ""
 github: "https://github.com/Barongs-ai/incident-queue"
