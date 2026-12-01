@@ -4,14 +4,14 @@ kind: 'Interactive story platform'
 description: "Free interactive story platform teaching life skills through visual novels"
 image: "senara-home.png"
 tech: ["Astro", "TypeScript", "Tailwind CSS", "i18n"]
-live: "https://senara.wasmer.app"
+live: "https://senara.id"
 github: "https://github.com/favzqn/senara"
 featured: false
 priority: 22
 role: 'Side project'
 metrics:
-  - { value: '6', label: 'story worlds' }
-  - { value: '3', label: 'languages' }
+  - { value: '2', label: 'story worlds' }
+  - { value: '2', label: 'languages' }
   - { value: '0', label: 'servers needed' }
 ---
 
@@ -26,9 +26,9 @@ Life skills education (mental health, financial literacy, communication) is usua
 A free, nonprofit interactive story platform that teaches life skills through visual novel-style stories. Users make choices that shape the narrative, learning by living through scenarios instead of being told what to do.
 
 **Core features:**
-- **6 story worlds** covering mental health, relationships, money, digital literacy, communication, and environmental awareness
+- **2 story worlds shipped** — a voice-acted mental health story (5 chapters) and an inclusion story told through Indonesian Sign Language — with a contribution format for educators to write more
 - **Interactive story engine** with branching narratives and voice acting
-- **3 languages** (Indonesian, English, Japanese) with full translation system
+- **2 languages** (Indonesian, English) with full translation system
 - **Story browser** with filters, search, and difficulty levels
 - **Dark mode** with system preference detection
 - **Offline support** via service worker
@@ -43,9 +43,9 @@ A free, nonprofit interactive story platform that teaches life skills through vi
 
 ```mermaid
 flowchart LR
-    C["Story content<br/>6 story worlds"] --> A["Astro<br/>static build"]
-    A --> I["Custom i18n<br/>id · en · ja"]
-    I --> H["Static hosting<br/>no server, no database"]
+    C["Story content<br/>2 story worlds"] --> A["Astro<br/>static build"]
+    A --> I["Custom i18n<br/>id · en"]
+    I --> H["Cloudflare Pages<br/>no server, no database"]
     H --> U["Readers<br/>VN player + choices"]
     U -.->|service worker| H
 ```
@@ -57,12 +57,13 @@ flowchart LR
 
 
 - **Astro** (static output, fast loads, no server needed)
-- **Custom i18n system** (data-attribute approach for 3 languages without runtime overhead)
+- **Custom i18n system** (data-attribute approach for 2 languages without runtime overhead)
 - **Tailwind CSS** (rapid styling with consistent design tokens)
+- **Cloudflare Pages** (global CDN, CI deploys from GitHub Actions, zero config)
 - **No database** (all content static, deployable anywhere)
 
 ## Result
 
-<mark>Live at senara.wasmer.app with 6 stories in 3 languages, and growing</mark>. Open source with contribution guidelines for educators and translators to add new stories.
+<mark>Live at senara.id — 2 stories in 2 languages, free and open source, served as pure static files from Cloudflare Pages</mark>. Contribution guidelines let educators and writers add new stories.
 
 **Shows:** Astro, custom i18n, static content architecture, open-source maintenance

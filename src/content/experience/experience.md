@@ -66,7 +66,7 @@ AWS Certified Developer – Associate · AWS Community Builder (2022 – 2023) �
 | Python, ETL, data pipelines        | [IncidentScope](/projects/incidentscope)                                                |
 | Test automation, AI tooling        | [AI Test Case Generator](/projects/ai-test-generator), [UsedCheck](/projects/usedcheck) |
 | React, browser extensions          | [JobPilot](/projects/jobpilot)                                                          |
-| React, i18n, static sites          | [Senara](/projects/senara)                                                              |
+| Astro, i18n, static sites          | [Senara](/projects/senara)                                                              |
 | Node.js at scale, NLP              | [Chatbiz Chatbot Platform](/projects/chatbiz-chatbots)                                  |
 | Scraping, D3, time-series viz      | [Narrative Tracker](/projects/narrative-tracker)                                        |
 | React Native, offline-first mobile | [UsedCheck](/projects/usedcheck), [SpeakUp](/projects/speakup)                          |
