@@ -45,7 +45,7 @@ flowchart LR
     P --> SUB[Team submits to Komdigi]
 ```
 
-**Discover.** Four passive sources: certificate-transparency queries on crt.sh filtered to a 30-day window, the urlhaus host feed, the openphish feed, and a redirect-chain scanner that catches compromised legitimate sites funneling traffic to gambling domains. Discovery keywords live in a committed `keywords.txt` with per-term weights (`maxwin88=5`), editable by the team without a restart.
+**Discover.** Four passive sources. Certificate-transparency queries on crt.sh filtered to a 30-day window, the urlhaus host feed, the openphish feed, and a redirect-chain scanner that catches compromised legitimate sites funneling traffic to gambling domains. Discovery keywords live in a committed `keywords.txt` with per-term weights (`maxwin88=5`), editable by the team without a restart.
 
 **Score.** Keyword and regex heuristics (gacor, maxwin, zeus, slot, deposit pulsa, pinjol, TLD and brand patterns) produce a 0–10 score before anything expensive runs.
 
@@ -94,7 +94,7 @@ A reviewer can verify every claim without re-fetching the site.
 
 ![AntiJudol Radar ops dashboard: KPI tiles, Temukan/Verifikasi controls, four-column Kanban](/projects/antijudol-dashboard.png)
 
-Four columns (Baru, Terverifikasi, Proses laporan, Selesai), drag-and-drop transitions, team assignment with colored avatars, a markdown report editor with live preview, image management with captions, optimistic-locking conflict warnings, search and a "my tasks" filter, and 2-second polling so every teammate sees updates.
+Four columns (Baru, Terverifikasi, Proses laporan, Selesai) with drag-and-drop transitions. Teammates get assignment badges, a markdown report editor with live preview, image captions, optimistic-locking conflict warnings, search, a "my tasks" filter, and 2-second polling so everyone sees updates.
 
 The review API has no authentication beyond a display name, so the server binds localhost only. For LAN demos the README documents three options: SSH tunnel, tailnet, or reverse proxy with basic auth. A `--token` flag makes every mutating call require a bearer secret.
 
@@ -114,7 +114,7 @@ GitHub Actions runs on every push: `compileall` syntax gate, `ruff` lint, Playwr
 
 ## Limits
 
-Live discovery yield has run near zero new domains per day. The PRD tracks that as a source-yield problem in issue #53, separate from pipeline health. Without an LLM key the verify stage degrades to the keyword heuristic and marks findings weak-tier. Both gaps are written down rather than papered over.
+Live discovery yield has run near zero new domains per day. The PRD tracks that as a source-yield problem in issue #53, separate from pipeline health. Without an LLM key the verify stage degrades to the keyword heuristic and marks findings weak-tier. We wrote both gaps down instead of papering over them.
 
 ## Links
 
