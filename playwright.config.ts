@@ -12,8 +12,8 @@ export default defineConfig({
     ...(executablePath ? { launchOptions: { executablePath } } : {})
   },
   webServer: {
-    // `astro preview` is unsupported with @astrojs/netlify — smoke tests run
-    // against the dev server (source-level checks; artifact verified via Deploy Preview)
+    // Smoke tests run against the dev server (source-level checks;
+    // the built artifact is verified via Cloudflare Pages preview deployments)
     command: 'pnpm dev',
     url: 'http://localhost:4321',
     reuseExistingServer: !process.env.CI,

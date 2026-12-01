@@ -1,10 +1,9 @@
-export const prerender = false
+// Cloudflare Pages Function — GET /api/proxy?url=...
+// Fetches a remote page server-side so LinkCard can read its metadata without CORS issues.
+type Handler = (ctx: { request: Request }) => Promise<Response>
 
-import type { APIContext } from 'astro'
-
-export async function GET(context: APIContext) {
-  const host = context.request.headers.get('host') || 'localhost:4321'
-  const url = new URL(context.request.url, `http://${host}`)
+export const onRequestGet: Handler = async ({ request }) => {
+  const url = new URL(request.url)
   const target = url.searchParams.get('url')
 
   if (!target) {

@@ -15,10 +15,9 @@ import remarkStripTitleH1 from './src/plugins/remark-strip-title-h1.mjs'
 import { themeConfig } from './src/config'
 import { imageConfig } from './src/utils/image-config'
 import path from 'path'
-import netlify from '@astrojs/netlify'
 
+// Pure static build — dynamic endpoints live in `functions/` (Cloudflare Pages Functions)
 export default defineConfig({
-  adapter: netlify(), // Set adapter for deployment, or set `linkCard` to `false` in `src/config.ts`
   site: themeConfig.site.website,
   image: {
     service: {

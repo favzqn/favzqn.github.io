@@ -1,0 +1,35 @@
+# Global security + font preload headers (translated from netlify.toml)
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), fullscreen=(self)
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https: blob:; font-src 'self' https:; frame-src https: player.bilibili.com; media-src 'self' blob:; connect-src 'self' https:; object-src 'none'; worker-src 'self' blob:; child-src 'self' blob: player.bilibili.com;
+  Link: </fonts/Inter.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </fonts/Besley-Italic.woff2>; rel=preload; as=font; type=font/woff2; crossorigin
+
+# Immutable hashed/build assets (HTML keeps Cloudflare's default must-revalidate + auto-purge on deploy)
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Static media in public/ (ponytail: extension rules only; Cloudflare default caching covers everything else — add more rules if stale assets show up)
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.gif
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.mp4
+  Cache-Control: public, max-age=31536000, immutable

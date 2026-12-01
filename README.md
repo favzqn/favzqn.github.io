@@ -1,7 +1,7 @@
 # Fauzan Fathurrahman's Personal Site
 
 **Live Site**: [https://fau.ai.id/](https://fau.ai.id/)
-**Deploy status**: [app.netlify.com/sites/feyzan](https://app.netlify.com/sites/feyzan/deploys)
+**Deploy status**: [Cloudflare Pages](https://dash.cloudflare.com/?to=/:account/pages) (project `fau-ai-id`)
 
 Personal website and blog of Fauzan Fathurrahman — full-stack engineer & SDET building scalable products, chatbots, and test automation systems.
 
@@ -19,7 +19,7 @@ This site showcases my work in software engineering, test automation, and techni
 - **Framework**: [Astro 5](https://astro.build) with TypeScript
 - **Styling**: Custom CSS with CSS variables for theming
 - **Content**: MDX with KaTeX for math, custom remark/rehype plugins
-- **Deployment**: Netlify with optimized caching and compression
+- **Deployment**: Cloudflare Pages with Pages Functions (`functions/`) for dynamic endpoints
 - **CI/CD**: GitHub Actions with automated testing and Dependabot
 
 ## Features
@@ -61,7 +61,7 @@ pnpm format
 # Build for production
 pnpm build
 
-# Preview production build
+# Preview production build (static; Pages Functions need `npx wrangler pages dev dist`)
 pnpm preview
 ```
 
@@ -77,7 +77,8 @@ pnpm preview
 │   ├── styles/         # Global styles
 │   ├── types/          # TypeScript types
 │   └── utils/          # Utility functions
-├── public/             # Static assets
+├── public/             # Static assets (+ _headers for Cloudflare Pages)
+├── functions/          # Cloudflare Pages Functions (/api/proxy)
 └── scripts/            # Build scripts
 ```
 
