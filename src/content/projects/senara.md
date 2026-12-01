@@ -26,7 +26,7 @@ Life skills education (mental health, financial literacy, communication) is usua
 A free, nonprofit interactive story platform that teaches life skills through visual novel-style stories. Users make choices that shape the narrative, learning by living through scenarios instead of being told what to do.
 
 **Core features:**
-- **2 story worlds shipped** — a voice-acted mental health story (5 chapters) and an inclusion story told through Indonesian Sign Language — with a contribution format for educators to write more
+- **2 story worlds shipped**: a voice-acted mental health story (5 chapters) and an inclusion story told through Indonesian Sign Language, with a contribution format for educators to write more
 - **Interactive story engine** with branching narratives and voice acting
 - **2 languages** (Indonesian, English) with full translation system
 - **Story browser** with filters, search, and difficulty levels
@@ -64,6 +64,6 @@ flowchart LR
 
 ## Result
 
-<mark>Live at senara.id — 2 stories in 2 languages, free and open source, served as pure static files from Cloudflare Pages</mark>. Contribution guidelines let educators and writers add new stories.
+<mark>Live at senara.id: 2 stories in 2 languages, free and open source, served as pure static files from Cloudflare Pages</mark>. Contribution guidelines let educators and writers add new stories.
 
 **Shows:** Astro, custom i18n, static content architecture, open-source maintenance

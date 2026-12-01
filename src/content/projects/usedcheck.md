@@ -108,15 +108,15 @@ flowchart TD
 
 ## Engineering Challenges
 
-**The hardest problem: keeping data trustworthy with no backend.** Everything — inspection records, photo evidence, scores, backups — lives on one device. A corrupted backup or a schema change gone wrong destroys the only copy of evidence a buyer has. The data layer had to be correct on the first write, because there is no server-side repair.
+**The hardest problem: keeping data trustworthy with no backend.** Everything (inspection records, photo evidence, scores, backups) lives on one device. A corrupted backup or a schema change gone wrong destroys the only copy of evidence a buyer has. The data layer had to be correct on the first write, because there is no server-side repair.
 
 **Alternatives considered:**
 
-- **Cloud sync with accounts** — rejected: privacy is the product. The app's promise is that data never leaves the phone, and accounts would break it for a use case (standing in front of a seller) that often has no reliable connectivity
-- **Server-generated PDF reports** — rejected: inspections happen offline; report generation has to work in airplane mode
-- **Naive average score** — rejected: a perfect "screen brightness" check would mask a failed battery-health check. The score renders next to coverage, refuses to show below 40% coverage, and a failed critical check always surfaces
+- **Cloud sync with accounts**, rejected: privacy is the product. The app's promise is that data never leaves the phone, and accounts would break it for a use case (standing in front of a seller) that often has no reliable connectivity
+- **Server-generated PDF reports**, rejected: inspections happen offline; report generation has to work in airplane mode
+- **Naive average score**, rejected: a perfect "screen brightness" check would mask a failed battery-health check. The score renders next to coverage, refuses to show below 40% coverage, and a failed critical check always surfaces
 
-**What bit during development:** checklist content evolves, but old inspections must stay immutable. Solved by versioning checklists as content — every inspection stores the exact checklist it started with, so a template update never rewrites history.
+**What bit during development:** checklist content evolves, but old inspections must stay immutable. Solved by versioning checklists as content: every inspection stores the exact checklist it started with, so a template update never rewrites history.
 
 ## Scaling Notes
 

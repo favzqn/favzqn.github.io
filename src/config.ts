@@ -6,7 +6,7 @@ export const themeConfig: ThemeConfig = {
     website: 'https://fau.ai.id/', // Site domain
     title: 'Fauzan Fathurrahman', // Site title
     author: 'Fauzan Fathurrahman', // Author name
-    description: 'Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.', // Site description
+    description: 'Software engineer who builds products and engineering tools from first API to production. 7 years across quality engineering and product engineering.', // Site description
     language: 'en-US' // Default language
   },
 

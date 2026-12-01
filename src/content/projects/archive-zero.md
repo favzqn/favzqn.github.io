@@ -112,7 +112,7 @@ graph LR
 
 Boot sequence, once the visitor presses Launch:
 
-1. `checkSupport()` — JSPI, WebAssembly, BigInt; failure renders the SDK's own diagnostics
+1. `checkSupport()`: JSPI, WebAssembly, BigInt; failure renders the SDK's own diagnostics
 2. Fetch the exhibit's setup script and `.apk` files, then stage them as a plain object tree
 3. `createKernel({ worker: true, display, disks: [{ kind: "data", template: "bundled", name }] })`
 4. First boot only: install packages (root), run the setup script (user, so `$HOME` is right), drop a marker file
@@ -210,10 +210,10 @@ flowchart LR
 
 Built end-to-end with an AI coding agent: research pass over the unkernel repository, then implementation stage by stage. The honest headline is the same as any agent-built project: the value was in the verification loop. Every bug below was caught by *running* the code, not by reading it:
 
-1. Distro image requested at `/distros/alpine.erofs` while the file shipped at `/distro/alpine.erofs` — first real boot died with HTTP 404
-2. `await params` outside `<Suspense>` — Next 16 flagged the route as blocking instant navigation; fixed by streaming the param through a boundary
-3. Reload before the ext4 journal committed ate a test file — Save became an explicit flush, the e2e clicks it before reloading, and `pagehide` fires a best-effort sync
-4. The mission engine's stub runtime fell behind the interface twice (`exitCode: null` on signal death, then the seven new frame/input methods) — TypeScript caught both before CI did
+1. Distro image requested at `/distros/alpine.erofs` while the file shipped at `/distro/alpine.erofs`: first real boot died with HTTP 404
+2. `await params` outside `<Suspense>`: Next 16 flagged the route as blocking instant navigation; fixed by streaming the param through a boundary
+3. Reload before the ext4 journal committed ate a test file: Save became an explicit flush, the e2e clicks it before reloading, and `pagehide` fires a best-effort sync
+4. The mission engine's stub runtime fell behind the interface twice (`exitCode: null` on signal death, then the seven new frame/input methods): TypeScript caught both before CI did
 
 I wrote the mission designs, the validation strategies, the historical copy and the release criteria. The agent wrote the code; the test suite and the probe scripts decided what was true.
 

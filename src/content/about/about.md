@@ -6,7 +6,7 @@ title: 'About'
 
 <p class="lede">Full-stack engineering, distributed systems, automation, and AI-powered tooling. Based in Bandung, working remotely with teams in Australia, the US, and Indonesia since 2021.</p>
 
-I was previously a Senior Software Engineer in Test at FrankieOne, a KYC platform, where I shipped production features across Go and TypeScript — localized OCR comparison views for <mark>15+ countries</mark>, automated identity verification flows, and internal AI tooling. Before that I led test automation at TipTip and Mekari, and as Lead Software Engineer at Chatbiz (YC W21) I built 30+ chatbots handling 100k+ messages/day.
+I was previously a Senior Software Engineer in Test at FrankieOne, a KYC platform, where I shipped production features across Go and TypeScript: localized OCR comparison views for <mark>15+ countries</mark>, automated identity verification flows, and internal AI tooling. Before that I led test automation at TipTip and Mekari, and as Lead Software Engineer at Chatbiz (YC W21) I built 30+ chatbots handling 100k+ messages/day.
 
 My path went from quality engineering into product engineering: I learned how software breaks, then started building systems that are hard to break. Today I'm <mark>open to full-time roles</mark> across backend, full-stack, frontend, and SDET/quality engineering, and I take selective freelance work.
 
