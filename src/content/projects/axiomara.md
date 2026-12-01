@@ -3,7 +3,7 @@ title: "Axiomara"
 kind: 'Interactive math tool'
 description: "Interactive Discrete Mathematics Simulator with D3.js visualizations and KaTeX math"
 image: "axiomara.png"
-tech: ["TypeScript", "D3.js", "KaTeX", "Mathematics"]
+tech: ["TypeScript", "React", "D3.js", "KaTeX", "Tailwind CSS", "Zustand"]
 live: "https://favzqn.github.io/axiomara"
 github: "https://github.com/favzqn/axiomara"
 featured: false
@@ -11,6 +11,7 @@ priority: 24
 role: 'Side project'
 metrics:
   - { value: '11', label: 'interactive math modules' }
+  - { value: '201', label: 'automated tests' }
   - { value: '0', label: 'backend servers' }
 ---
 
@@ -26,12 +27,16 @@ A virtual math laboratory where abstract concepts become interactive experiences
 
 **11 modules:**
 - **Set Theory**: Union, intersection, difference, complement, power set, Cartesian product with interactive Venn diagrams
-- **Logic**: Propositions, AND/OR/NOT/XOR/IMPLIES/BICONDITIONAL, truth tables with step-by-step evaluation
-- **Boolean Algebra**: Simplification, De Morgan's laws, Karnaugh maps
-- **Relations**: Reflexive, symmetric, transitive, equivalence relations
-- **Functions**: Injective, surjective, bijective, composition
-- **Proofs**: Direct, contrapositive, contradiction, induction
-- **And more**
+- **Logic**: Propositions, operators, truth tables with step-by-step evaluation and expression trees
+- **Boolean Algebra**: Simplification, De Morgan's laws, Karnaugh maps, logic circuits
+- **Combinatorics**: Permutations, combinations, stars and bars, animated Pascal's triangle
+- **Relations**: Matrix representation, digraphs, reflexive/symmetric/transitive checks
+- **Functions**: Mapping diagrams, injective/surjective/bijective detection, composition
+- **Induction**: Step-by-step proof viewer with domino-chain animation
+- **Pigeonhole**: Basic and generalized principle with problem generator
+- **Inclusion-Exclusion**: Two- and three-set formulas, derangement calculator
+- **Recurrences**: Characteristic equations, Fibonacci, Tower of Hanoi solver
+- **Graph Algorithms**: Dijkstra, Prim, Kruskal, BFS, DFS with step-by-step visualizers
 
 ```mermaid
 mindmap
@@ -42,20 +47,31 @@ mindmap
       Power set and Cartesian product
     Logic
       Truth tables step by step
-      AND OR NOT XOR
+      Expression trees
     Boolean algebra
       De Morgan laws
       Karnaugh maps
+    Combinatorics
+      Pascal triangle
+      Stars and bars
     Relations
-      Reflexive symmetric transitive
-      Equivalence
+      Matrix and digraphs
+      Property checks
     Functions
-      Injective surjective bijective
-      Composition
+      Mapping diagrams
+      Bijective detection
     Proofs
-      Direct and contrapositive
-      Contradiction
-      Induction
+      Induction with domino animation
+      Pigeonhole problems
+    Counting
+      Inclusion-exclusion
+      Derangements
+    Sequences
+      Recurrence solver
+      Tower of Hanoi
+    Graphs
+      Dijkstra and Prim
+      BFS and DFS
 ```
 
 ## Technical Decisions
@@ -72,6 +88,7 @@ mindmap
 - **KaTeX**: Fast math rendering for notation
 - **TypeScript**: Type safety for complex mathematical operations
 - **No backend**: Everything runs in the browser
+- **Test suite**: 132 Vitest unit tests plus 69 Playwright E2E runs in CI
 
 ## Result
 

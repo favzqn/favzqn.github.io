@@ -4,7 +4,7 @@ kind: 'Data visualization dashboard'
 description: "Dashboard that tracks how controversies and narratives evolve across social media, with timelines, sentiment, and actor networks"
 image: "narrative-dashboard.png"
 tech: ["JavaScript", "D3.js", "Playwright", "Node.js"]
-github: ""
+github: "https://github.com/favzqn/narrative-tracker"
 featured: false
 priority: 23
 role: 'Side project'
@@ -51,7 +51,7 @@ mindmap
 
 ## Technical Decisions
 
-![Issues list with filters and tracked topics](/projects/narrative-issues.jpg)
+![Issues list with filters and tracked topics](/projects/narrative-issues.png)
 
 
 
