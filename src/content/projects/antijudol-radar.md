@@ -92,7 +92,7 @@ A reviewer can verify every claim without re-fetching the site.
 
 `python main.py serve` starts a Jira-style Kanban board on localhost for the team:
 
-![AntiJudol Radar ops dashboard: KPI tiles, Temukan/Verifikasi controls, four-column Kanban](/projects/antijudol-dashboard.png)
+![AntiJudol Radar ops dashboard with demo findings: KPI tiles, funnel strip, four-column Kanban with assignees and evidence tiers](/projects/antijudol-dashboard.png)
 
 Four columns (Baru, Terverifikasi, Proses laporan, Selesai) with drag-and-drop transitions. Teammates get assignment badges, a markdown report editor with live preview, image captions, optimistic-locking conflict warnings, search, a "my tasks" filter, and 2-second polling so everyone sees updates.
 
