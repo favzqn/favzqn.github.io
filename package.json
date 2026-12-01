@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
+    "deploy": "pnpm build && npx wrangler pages deploy dist --project-name fau-ai-id --commit-dirty=true",
     "preview": "astro preview",
     "astro": "astro",
     "lint": "eslint .",
