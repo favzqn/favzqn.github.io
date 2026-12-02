@@ -6,6 +6,7 @@ image: 'hookway-dashboard.png'
 tech: [Rust, Laravel for Rust, Axum, Tokio, PostgreSQL, Inertia, React, TypeScript, Tailwind CSS]
 year: '2026'
 role: 'Solo: portfolio project'
+github: 'https://github.com/favzqn/hookway'
 metrics:
   - { value: '7', label: 'cargo tests, green' }
   - { value: '5', label: 'attempts before fail' }
