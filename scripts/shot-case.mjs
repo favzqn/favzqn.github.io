@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1440, height: 1100 }, deviceScaleFactor: 2 });
+await p.goto('http://localhost:4321/projects/hookway', { waitUntil: 'networkidle' });
+await p.waitForTimeout(1500);
+await p.screenshot({ path: '/tmp/case-top.png' });
+await p.evaluate(() => window.scrollTo(0, 1400));
+await p.waitForTimeout(600);
+await p.screenshot({ path: '/tmp/case-mid.png' });
+await b.close();
