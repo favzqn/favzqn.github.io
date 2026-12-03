@@ -1,0 +1,37 @@
+{
+ "contrast": {
+  "fails": [],
+  "checked": 67
+ },
+ "shift": {
+  "imgs": [
+   {
+    "src": "akshay.Ubjvh8yV_yofxX.webp",
+    "complete": true,
+    "w": 40
+   },
+   {
+    "src": "panji.F2QtW66X_1sgECS.webp",
+    "complete": true,
+    "w": 40
+   },
+   {
+    "src": "john.CceUCgz5_x7r5c.webp",
+    "complete": true,
+    "w": 40
+   },
+   {
+    "src": "jazor.CeDzaONx_Z1s0umd.webp",
+    "complete": true,
+    "w": 40
+   },
+   {
+    "src": "",
+    "complete": false,
+    "w": 0
+   }
+  ],
+  "h1Top": 216,
+  "navVisible": true
+ }
+}

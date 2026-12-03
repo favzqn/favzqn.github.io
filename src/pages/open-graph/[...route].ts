@@ -37,24 +37,28 @@ const notePages = Object.fromEntries(
 // Map top-level pages (unique titles + personal OG images)
 const staticPages = {
   home: {
-    title: `${themeConfig.site.title} · Software Engineer · Products, Backend Systems & Developer Tools`,
+    title: `${themeConfig.site.title} · Software Engineer & SDET`,
     description: themeConfig.site.description
   },
   hire: {
     title: `Work With Me · ${themeConfig.site.title}`,
-    description: themeConfig.site.description
+    description:
+      'Work with Fauzan Fathurrahman: full-stack development, test automation systems, and SDET consulting — services, process, and availability.'
   },
   experience: {
     title: `Experience · ${themeConfig.site.title}`,
-    description: themeConfig.site.description
+    description:
+      '7 years across test automation and product engineering — FrankieOne, TipTip, Mekari, Chatbiz: roles, stacks, and measurable impact.'
   },
   projects: {
     title: `Projects · ${themeConfig.site.title}`,
-    description: themeConfig.site.description
+    description:
+      'Case studies with problem/solution/result structure: offline-first apps, reconciliation platforms, chatbot systems, and AI tooling.'
   },
   blog: {
     title: `Blog · ${themeConfig.site.title}`,
-    description: themeConfig.site.description
+    description:
+      'Essays on software engineering, test automation, building products, technology, and the occasional rabbit hole.'
   },
   garden: {
     title: `Garden · ${themeConfig.site.title}`,

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Breaking Down Silos: The Day My Tickets Started Speaking Everyone's Language",
+  "image": "https://fau.ai.id/open-graph/ai-role-based-insights.png",
+  "datePublished": "2025-11-01T00:00:00.000Z",
+  "dateModified": "2025-11-01T00:00:00.000Z",
+  "author": {
+    "@type": "Person",
+    "name": "Fauzan Fathurrahman",
+    "url": "https://fau.ai.id/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Fauzan Fathurrahman",
+    "url": "https://fau.ai.id/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fau.ai.id/ai-role-based-insights/"
+  }
+}

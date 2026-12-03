@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Hero primary CTAs render below the fold",
+    "severity": "medium",
+    "description": "Buttons 'Hire me' (82x38) and 'Resume ↗' (89x38) sit at y=1920 on 375x812 mobile and y=1290 on 1920x1080 desktop. analyze_visual.py reports CTA Visible: MISSING. Only above-fold conversion path is the .status-pill link to /hire (335x60 mobile, 672x38 desktop) styled as a status badge, 13px text, not a button.",
+    "recommendation": "Move one primary CTA ('Hire me' or 'Resume ↗') into the hero next to the H1/lede, or restyle the status pill as a clear button with larger label text.",
+    "effort": "small",
+    "surface": "homepage hero",
+    "verify_check": "Re-run analyze_visual.py https://fau.ai.id/ — 'CTA Visible: OK', and confirm hero button bounding box top < viewport height at 375x812 and 1920x1080."
+  },
+  {
+    "title": "Focus indicator contrast 1.78:1 fails WCAG 1.4.11",
+    "severity": "medium",
+    "description": "Keyboard Tab focus ring is 'outline: solid 2px rgba(45,33,20,0.28)' over page bg rgb(250,246,238). Blended ring ≈ rgb(193,186,177), contrast ratio 1.78:1 — below the 3:1 required by WCAG 2.2 SC 1.4.11 Non-text Contrast (AA). Sighted keyboard users can barely see focus position. Verified with real Tab presses across 6 nav links.",
+    "recommendation": "Strengthen focus style, e.g. `:focus-visible { outline: 2px solid #2d2114; outline-offset: 2px; }` or add box-shadow ring with >=3:1 contrast against rgb(250,246,238).",
+    "effort": "small",
+    "surface": "global CSS",
+    "verify_check": "Tab through nav at 375x812, sample focus ring color, compute contrast vs rgb(250,246,238) >= 3.0."
+  },
+  {
+    "title": "Base font size 15px below 16px mobile guidance",
+    "severity": "low",
+    "description": "document.body fontSize = 15px at 375x812 and 1920x1080. analyze_visual.py flags 'Readable (>=16px): LOW'. Body copy otherwise readable; no text under 12px in mobile viewport.",
+    "recommendation": "Set base font-size to 16px (html { font-size: 16px } or body) and keep existing rem scale.",
+    "effort": "small",
+    "surface": "global CSS",
+    "verify_check": "getComputedStyle(document.body).fontSize === '16px' at 375px width."
+  },
+  {
+    "title": "Touch targets 16-23px tall, below 48px guideline",
+    "severity": "low",
+    "description": "Nav links 46-67 x 23px at 375px viewport; footer/social links 36-76 x 16-19px; ⌘K button 30x23 (11.2px label); testimonial name links 16px tall. WCAG 2.2 SC 2.5.8 (24x24) is likely satisfied via the spacing exception (24px circles around targets do not intersect adjacent targets), but all fall short of the 48x48 mobile usability guideline — mis-tap risk on primary nav.",
+    "recommendation": "Add vertical padding to nav and footer links so hit area >=44-48px tall (e.g. padding: 12px 8px on nav a), and enlarge ⌘K button.",
+    "effort": "small",
+    "surface": "header nav, footer",
+    "verify_check": "Re-run raw/mobile_checks.py — every a/button in viewport has height >= 44."
+  },
+  {
+    "title": "10 homepage images have empty alt, recorded as missing alt",
+    "severity": "low",
+    "description": "All 10 <img> on homepage use alt=\"\" (testimonial avatars next to visible names — acceptable as decorative for screen readers), but crawl reports images_missing_alt: 10, an image-SEO gap for image search and alt-based crawls.",
+    "recommendation": "Give avatars descriptive alt (e.g. alt=\"Akshay Harti\" matching adjacent name) or keep alt=\"\" only where the name text is guaranteed adjacent in the same link/list item.",
+    "effort": "small",
+    "surface": "homepage testimonials",
+    "verify_check": "Crawler images_missing_alt for https://fau.ai.id/ drops from 10 to 0."
+  }
+]

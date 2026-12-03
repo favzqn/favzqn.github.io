@@ -1,0 +1,137 @@
+[
+  {
+    "title": "Meta description duplicated on 88/99 crawled pages",
+    "severity": "Critical",
+    "description": "88 of 99 crawled pages serve the identical meta description 'Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.' Only /garden and ~10 project pages unique. Bulk-identical metadata is a documented content-quality problem; also pollutes keyword n-grams ('api to production' freq 88).",
+    "recommendation": "Give every indexable page a unique description from its H1/first paragraph (rows in findings/content.md + fixes/04-titles-and-descriptions.csv). Source: layouts fall back to themeConfig.site.description (NoteLayout.astro:47, PostLayout.astro:35/41/48). Live description differs from src/config.ts — confirm deploy source first.",
+    "effort": "Medium",
+    "surface": "on_page_metadata",
+    "verify_check": "Re-crawl: summary.duplicate_descriptions empty or <5; /experience, /hire, /blog descriptions unique."
+  },
+  {
+    "title": "All 16 BlogPosting pages below 1,500-word topical floor",
+    "severity": "High",
+    "description": "Every blog-marked page under 1,500w: codeguru 242, cloudfront 299, s3-cors-error 375, emscripten 486, s3-object-lambda 489, ai-test-execution-automation 629, beanstalk 937, nas-stb 1131, ai-test-case-generator 1144, test-automation-at-scale 1235, attention-stack 1332, desire-happiness-inverse 1333, influence-spectrum 1337, mentoring-180-engineers 1433, playwright-biometric-testing 1437, ai-role-based-insights 1479. Four posts under 500w are stubs.",
+    "recommendation": "Expand the 4 worst (codeguru, cloudfront, s3-cors-error, s3-object-lambda) to >=800w with first-hand experience and outcomes, or consolidate/redirect if no original material. Others: add genuine sections (architecture, failure modes, numbers) — do not pad to hit 1,500.",
+    "effort": "High",
+    "surface": "blog",
+    "verify_check": "Re-crawl: thin_pages_under_300w loses codeguru/cloudfront; word_count >= 800 on all BlogPosting pages."
+  },
+  {
+    "title": "Titles exceed 60 chars on 15 pages; brand suffix on 98/99",
+    "severity": "High",
+    "description": "98/99 titles end with '· Fauzan Fathurrahman'. 15 titles >60 chars, 10 >70: test-automation-at-scale 98, ai-role-based-insights 98, mentoring-180-engineers 95, ai-test-execution-automation 94, homepage 85, playwright-biometric-testing 84, nas-stb 77, ai-test-case-generator 77, influence-spectrum 76, desire-happiness-inverse 75. SERP truncation plus redundant branding on every URL.",
+    "recommendation": "Unique keyword-bearing title <=60 chars for the 15 long ones; keep brand suffix only where it fits (hub pages). Homepage: drop duplicated separator ('—' plus '·' both present).",
+    "effort": "Low",
+    "surface": "on_page_metadata",
+    "verify_check": "Crawl: title_len > 60 count = 0 on priority pages; titles still unique."
+  },
+  {
+    "title": "Email contact links 404 on 4 pages (Cloudflare email-protection path)",
+    "severity": "High",
+    "description": "Broken internal links to https://fau.ai.id/cdn-cgi/l/email-protection (404) from /, /hire, /s3-object-lambda, /test-automation-at-scale. Primary trust/contact action fails — worst on /hire where 'Let's Talk' CTA depends on it.",
+    "recommendation": "Use plain mailto:fauzan08fauzan@gmail.com (already in src/content/about/about.md:21) instead of Cloudflare-obfuscated link, or enable Cloudflare email obfuscation so the path resolves. Verify rendered HTML after fix.",
+    "effort": "Low",
+    "surface": "trust_contact",
+    "verify_check": "Crawl: broken_internal_links no longer contains /cdn-cgi/l/email-protection; extracted mailto href returns 200."
+  },
+  {
+    "title": "No Person/ProfilePage schema, no dates on homepage",
+    "severity": "Medium",
+    "description": "Schema union across 99 pages: BreadcrumbList 99, WebSite 99, BlogPosting 16. No standalone Person entity (Person only nested as WebSite.author), no sameAs (LinkedIn/GitHub), no datePublished/dateModified on homepage (grep=0). Weakens entity recognition for E-E-A-T and AI citation.",
+    "recommendation": "Add JSON-LD @type Person with sameAs, jobTitle, knowsAbout to homepage (extend StructuredData.astro); add datePublished/dateModified to BlogPosting nodes; surface author block on posts.",
+    "effort": "Low",
+    "surface": "structured_data",
+    "verify_check": "Schema validator: Person + sameAs present on /; datePublished on a sample BlogPosting."
+  },
+  {
+    "title": "Fact contradiction: FrankieOne past vs ongoing employment dates",
+    "severity": "Medium",
+    "description": "Homepage says 'I was previously a Senior Software Engineer in Test at FrankieOne' (past); /experience lists 'FrankieOne · Senior Software Engineer in Test · Sep 2024 – Nov 2026' (end date after crawl date). Contradictory employment status across two key pages.",
+    "recommendation": "TO CONFIRM actual status. If still employed: change homepage 'previously' to 'currently'. If left: set real end date on /experience. Keep both aligned.",
+    "effort": "Low",
+    "surface": "experience",
+    "verify_check": "Homepage and /experience state identical FrankieOne employment status."
+  },
+  {
+    "title": "Local repo description differs from live meta description (deploy drift)",
+    "severity": "Medium",
+    "description": "Live fau.ai.id serves 'Product-minded software engineer with a strong quality and reliability background…' but src/config.ts:9 and dist/index.html serve 'Software engineer who builds products and engineering tools from first API to production. 7 years across quality engineering and product engineering.' Live build not matching local HEAD. TO CONFIRM Cloudflare Pages build source.",
+    "recommendation": "Confirm Cloudflare Pages source branch/repo; re-deploy after metadata fixes so live == repo. Pick ONE canonical default description.",
+    "effort": "Low",
+    "surface": "on_page_metadata",
+    "verify_check": "curl live homepage meta description equals post-fix config.ts value after deploy."
+  },
+  {
+    "title": "4 titles in Indonesian on en-US site",
+    "severity": "Medium",
+    "description": "Titles in Bahasa Indonesia while document lang=en-US and content predominantly English: /beanstalk 'Tentang AWS Elastic Beanstalk', /cloudfront 'Serve Files Lebih Cepat dengan CloudFront CDN', /codeguru 'Automate Code Review dengan Amazon CodeGuru', /s3-object-lambda 'Transform Data dengan Amazon S3 Object Lambda'. Keyword targeting mixed across languages.",
+    "recommendation": "Either translate titles/bodies fully to English (match site language) or properly separate language intents. If posts genuinely Indonesian, keep title language consistent with body — currently neither.",
+    "effort": "Medium",
+    "surface": "blog",
+    "verify_check": "All indexable titles match declared document language, or hreflang pairs exist."
+  },
+  {
+    "title": "40 pages under 300 words (garden concept nodes + project stubs)",
+    "severity": "Medium",
+    "description": "40 crawled pages <300w: mostly /garden/books/**/concepts|entities/** plus project pages axiomara, chatbiz-chatbots, senara, speakup. Crawl truncated — lower bound (92 sitemap URLs uncrawled, most garden).",
+    "recommendation": "Garden concept nodes acceptable as graph leaves IF hub/book pages carry depth (they do: 300-1,000w) and nodes have unique summaries + links (verify no boilerplate paragraph). Project stubs: expand to >=300w or noindex/remove from sitemap.",
+    "effort": "Medium",
+    "surface": "garden",
+    "verify_check": "No project page <300w; sample 5 garden concepts show unique text (not identical templated paragraph)."
+  },
+  {
+    "title": "67 images missing alt across 28 pages",
+    "severity": "Medium",
+    "description": "28 pages have images without alt (homepage 10/10 missing, cloudfront 9/10, codeguru 9/10). Accessibility failure plus lost image-search signals.",
+    "recommendation": "Add descriptive alt to content images; empty alt=\"\" only for decorative. Prioritize homepage and posts with >50% missing.",
+    "effort": "Low",
+    "surface": "accessibility",
+    "verify_check": "Crawl: sum(images_missing_alt) = 0 (or only known-decorative)."
+  },
+  {
+    "title": "Homepage publication_date set to future placeholder 2026-01-01",
+    "severity": "Medium",
+    "description": "render_page reports publication_date 2026-01-01 for homepage; homepage HTML has no datePublished/dateModified markup. Future/placeholder date undermines freshness signals if picked up by engines.",
+    "recommendation": "Remove fake date; add honest dateModified = last content update or omit dates entirely rather than fabricate.",
+    "effort": "Low",
+    "surface": "freshness",
+    "verify_check": "render_page publication_date for / is null or a real past date."
+  },
+  {
+    "title": "content_quality.py: homepage low-density flag",
+    "severity": "Info",
+    "description": "Deterministic runs: homepage overall 76 (info_density 0.148 → flag low-density, repetition 7, 813 tokens, 0 filler, 0 AI patterns); /experience 94 clean; /hire 77 clean (density 0.364). Low homepage density driven by nav/testimonial chrome in extracted_text, not prose quality. Advisory only — not an AI-detector verdict.",
+    "recommendation": "No action on homepage prose (specific, first-hand). Re-run content_quality on expanded blog posts after thin-content fix.",
+    "effort": "Low",
+    "surface": "content_quality",
+    "verify_check": "content_quality.py on sampled pages stays >=90 with 0 flags after changes."
+  },
+  {
+    "title": "metadata_template.py reports site_risk low despite 88 identical descriptions",
+    "severity": "Info",
+    "description": "Heuristic (title-echo/shared-CTA detection) returned templated_ratio 0.0, site_risk low across 99 pairs. It does not compare descriptions for cross-page identity — crawl's duplicate_descriptions (88) is the authoritative signal. Both recorded for transparency.",
+    "recommendation": "Treat duplicate_descriptions as finding of record; after fix, re-run both — metadata_template stays low AND duplicate count near 0.",
+    "effort": "Low",
+    "surface": "on_page_metadata",
+    "verify_check": "metadata_template site_risk low + crawl duplicate_descriptions empty."
+  },
+  {
+    "title": "Keyword discovery unmeasured; n-grams polluted by boilerplate",
+    "severity": "Info",
+    "description": "keyword-discovery.json: on-site n-grams only (autocomplete disabled, no volume/difficulty/position — no GSC/DataForSEO). Top n-grams besides brand are meta-description fragments ('api to production' freq 88, 'product minded software' 88). Keyword targeting performance cannot be assessed with available data.",
+    "recommendation": "Connect GSC for measured queries/impressions after metadata fix; re-run keyword_discover to confirm n-gram pollution clears.",
+    "effort": "Medium",
+    "surface": "keywords",
+    "verify_check": "GSC property verified; keyword-discovery shows real queries with impressions."
+  },
+  {
+    "title": "Crawl truncated at 100/192 sitemap URLs",
+    "severity": "Info",
+    "description": "crawl meta: truncated=true, crawl_complete=false, 92 sitemap URLs uncrawled (mostly /garden/books/** and /projects/**). All content findings are lower bounds; 92 pages unseen.",
+    "recommendation": "Run full crawl (raise max_pages to >=200) before final Fix Kit sign-off; re-check duplicate descriptions and thin pages on remaining URLs.",
+    "effort": "Low",
+    "surface": "crawl",
+    "verify_check": "crawl_complete=true, pages_crawled = sitemap_urls_count."
+  }
+]

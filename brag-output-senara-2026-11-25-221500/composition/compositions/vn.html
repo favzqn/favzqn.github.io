@@ -1,0 +1,186 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0f172a;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #vn-scene {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 38%, rgb(79 70 229 / 0.35) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 40% at 78% 70%, rgb(99 102 241 / 0.18) 0%, transparent 70%),
+        #0f172a;
+    }
+    #vn-char {
+      position: absolute;
+      top: 170px;
+      left: 50%;
+      width: 340px;
+      height: 440px;
+      border-radius: 180px 180px 24px 24px;
+      background: linear-gradient(180deg, #312e81 0%, #1e1b4b 100%);
+      border: 2px solid rgb(99 102 241 / 0.5);
+      opacity: 0;
+      margin-left: -170px;
+    }
+    #vn-plate {
+      position: absolute;
+      bottom: 70px;
+      left: 50%;
+      width: 1400px;
+      margin-left: -700px;
+      background: rgb(15 23 42 / 0.92);
+      border: 1px solid rgb(99 102 241 / 0.45);
+      border-radius: 18px;
+      padding: 34px 44px 38px;
+      opacity: 0;
+    }
+    .vn-name {
+      position: absolute;
+      top: -24px;
+      left: 36px;
+      background: #4f46e5;
+      color: #ffffff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 10px 22px;
+      border-radius: 10px;
+      opacity: 0;
+    }
+    .vn-line {
+      font-size: 38px;
+      line-height: 1.45;
+      color: #f1f5f9;
+      min-height: 110px;
+      font-weight: 500;
+    }
+    .vn-line span { opacity: 0; }
+    #vn-line-2 { position: absolute; top: 34px; left: 44px; right: 44px; opacity: 0; }
+    #vn-choices {
+      position: absolute;
+      bottom: 320px;
+      left: 50%;
+      margin-left: -360px;
+      width: 720px;
+      display: flex;
+      gap: 32px;
+      justify-content: center;
+    }
+    .vn-choice {
+      background: rgb(255 255 255 / 0.96);
+      border: 2px solid #4f46e5;
+      color: #0f172a;
+      font-size: 27px;
+      font-weight: 600;
+      padding: 20px 38px;
+      border-radius: 14px;
+      opacity: 0;
+    }
+    #vn-cursor {
+      position: absolute;
+      width: 42px;
+      height: 42px;
+      opacity: 0;
+      z-index: 5;
+      top: 0;
+      left: 0;
+    }
+    #vn-cursor svg { width: 100%; height: 100%; }
+    #vn-caption {
+      position: absolute;
+      top: 64px;
+      left: 50%;
+      margin-left: -180px;
+      width: 360px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      letter-spacing: 0.16em;
+      color: rgb(148 163 184);
+      text-transform: uppercase;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="vn" data-width="1920" data-height="1080">
+    <div id="vn-scene" data-layout-ignore></div>
+    <div id="vn-caption" class="clip" data-start="0.3" data-duration="7.1">Senara · VN player</div>
+    <div id="vn-char" data-layout-ignore></div>
+    <div id="vn-choices" class="clip" data-start="2.8" data-duration="4.6">
+      <div class="vn-choice" id="vnc-1">Mental Health Hero</div>
+      <div class="vn-choice" id="vnc-2">Empty Wallet, Full Dreams</div>
+    </div>
+    <div id="vn-plate" class="clip" data-start="0.6" data-duration="6.8">
+      <div class="vn-name" id="vn-name-1">NARRATOR</div>
+      <div class="vn-name" id="vn-name-2">CHAPTER 1</div>
+      <div class="vn-line" id="vn-line-1">
+        <span>Y</span><span>o</span><span>u</span><span>r</span><span>&nbsp;</span><span>c</span><span>h</span><span>o</span><span>i</span><span>c</span><span>e</span><span>s</span><span>&nbsp;</span><span>d</span><span>e</span><span>c</span><span>i</span><span>d</span><span>e</span><span>&nbsp;</span><span>w</span><span>h</span><span>e</span><span>r</span><span>e</span><span>&nbsp;</span><span>t</span><span>h</span><span>e</span><span>&nbsp;</span><span>s</span><span>t</span><span>o</span><span>r</span><span>y</span><span>&nbsp;</span><span>g</span><span>o</span><span>e</span><span>s</span><span>.</span>
+      </div>
+      <div class="vn-line" id="vn-line-2">You live it — chapter 1 begins.</div>
+    </div>
+    <div id="vn-cursor" data-layout-ignore>
+      <svg viewBox="0 0 24 24" fill="#ffffff" stroke="#0f172a" stroke-width="1.4">
+        <path d="M4 2l16 10.5-7 1.5 4 7-3 1.5-4-7L4 18z" />
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#vn-caption", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3);
+    tl.fromTo("#vn-scene", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.fromTo(
+      "#vn-char",
+      { opacity: 0, y: 40 },
+      { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" },
+      0.5
+    );
+    tl.fromTo(
+      "#vn-plate",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" },
+      0.6
+    );
+    tl.fromTo("#vn-name-1", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.9);
+    tl.fromTo(
+      "#vn-line-1 span",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.04, stagger: 0.025, ease: "none" },
+      1
+    );
+    tl.fromTo(
+      "#vnc-1",
+      { opacity: 0, y: 18 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      2.8
+    );
+    tl.fromTo(
+      "#vnc-2",
+      { opacity: 0, y: 18 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      3.1
+    );
+    tl.fromTo(
+      "#vn-cursor",
+      { opacity: 0, x: 1360, y: 360 },
+      { opacity: 1, duration: 0.3 },
+      3.4
+    );
+    tl.to("#vn-cursor", { x: 780, y: 560, duration: 0.7, ease: "power2.inOut" }, 3.5);
+    tl.to("#vn-cursor", { scale: 0.85, duration: 0.1, yoyo: true, repeat: 1 }, 4.2);
+    tl.to("#vnc-1", { scale: 0.96, duration: 0.1, yoyo: true, repeat: 1 }, 4.2);
+    tl.to("#vn-choices", { opacity: 0, duration: 0.35, ease: "power2.in" }, 4.6);
+    tl.to("#vn-cursor", { opacity: 0, duration: 0.3 }, 4.6);
+    tl.to("#vn-line-1 span", { opacity: 0, duration: 0.2, stagger: 0.004 }, 4.8);
+    tl.to("#vn-name-1", { opacity: 0, duration: 0.2 }, 4.8);
+    tl.fromTo("#vn-name-2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 5.1);
+    tl.fromTo("#vn-line-2", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 5.15);
+    window.__timelines["vn"] = tl;
+  </script>
+</template>

@@ -1,0 +1,100 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f5e8c8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      overflow: hidden;
+    }
+    #pf-title {
+      font-size: 52px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #2d2416;
+      opacity: 0;
+    }
+    #pf-row { display: flex; gap: 40px; }
+    .pf-card {
+      width: 440px;
+      background: #fffbf5;
+      border: 2px solid #2d2416;
+      border-radius: 20px;
+      padding: 46px 38px;
+      text-align: center;
+      opacity: 0;
+      box-shadow: 8px 8px 0 rgb(45 36 22 / 0.1);
+    }
+    .pf-num {
+      font-size: 104px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: #f79f59;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+    .pf-label {
+      margin-top: 16px;
+      font-size: 29px;
+      font-weight: 700;
+      color: #2d2416;
+    }
+    .pf-sub {
+      margin-top: 10px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      color: #988f7f;
+    }
+    #pf-foot {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      letter-spacing: 0.1em;
+      color: #99650e;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="proof" data-width="1920" data-height="1080">
+    <div id="pf-title" class="clip" data-start="0.3" data-duration="4.1">The receipts.</div>
+    <div id="pf-row">
+      <div class="pf-card" id="pfc-1">
+        <div class="pf-num">67</div>
+        <div class="pf-label">test files</div>
+        <div class="pf-sub">Jest across apps</div>
+      </div>
+      <div class="pf-card" id="pfc-2">
+        <div class="pf-num">2</div>
+        <div class="pf-label">API versions, side by side</div>
+        <div class="pf-sub">/api frozen · /api/v2 grows</div>
+      </div>
+      <div class="pf-card" id="pfc-3">
+        <div class="pf-num">0</div>
+        <div class="pf-label">paywalls in V2</div>
+        <div class="pf-sub">free only, by design</div>
+      </div>
+    </div>
+    <div id="pf-foot" class="clip" data-start="2.2" data-duration="2.2">V1 stays live while V2 ships route by route</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#pf-title",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" },
+      0.3
+    );
+    ["#pfc-1", "#pfc-2", "#pfc-3"].forEach((sel, i) => {
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: 34, scale: 0.96 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "power4.out", transformOrigin: "center" },
+        0.6 + i * 0.6
+      );
+    });
+    tl.fromTo("#pf-foot", { opacity: 0 }, { opacity: 1, duration: 0.45 }, 2.2);
+    window.__timelines["proof"] = tl;
+  </script>
+</template>

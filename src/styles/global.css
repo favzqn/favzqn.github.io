@@ -114,7 +114,8 @@ html {
 body {
   font-family: var(--sans);
   font-feature-settings: 'ss03' 1;
-  font-size: var(--font-size-m);
+  /* 16px base (WCAG/UX guideline); --font-size-m stays 15px for UI chrome */
+  font-size: 1rem;
   text-autospace: normal;
   text-rendering: optimizeLegibility;
   line-height: 1.75;
@@ -153,7 +154,7 @@ body {
 }
 
 :focus {
-  outline: 2px solid var(--text-tertiary);
+  outline: 2px solid var(--text-primary);
   outline-offset: 2px;
 }
 
@@ -162,7 +163,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--text-tertiary);
+  outline: 2px solid var(--text-primary);
   outline-offset: 2px;
 }
 

@@ -1,0 +1,2986 @@
+{
+  "meta": {
+    "start_url": "https://fau.ai.id/",
+    "canonical_host": "fau.ai.id",
+    "pages_crawled": 100,
+    "max_pages": 100,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 192,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": true,
+    "crawl_complete": false
+  },
+  "summary": {
+    "status_counts": {
+      "200": 99,
+      "404": 1
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [
+      {
+        "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+        "urls": [
+          "https://fau.ai.id/",
+          "https://fau.ai.id/ai-role-based-insights",
+          "https://fau.ai.id/ai-test-case-generator",
+          "https://fau.ai.id/ai-test-execution-automation",
+          "https://fau.ai.id/attention-stack",
+          "https://fau.ai.id/beanstalk",
+          "https://fau.ai.id/blog",
+          "https://fau.ai.id/cloudfront",
+          "https://fau.ai.id/codeguru",
+          "https://fau.ai.id/desire-happiness-inverse",
+          "https://fau.ai.id/emscripten",
+          "https://fau.ai.id/experience",
+          "https://fau.ai.id/garden/articles/the-solo-climb/the-solo-climb",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/a-mind-for-numbers",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/chunking",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/focused-and-diffuse-modes",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/illusion-of-competence",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/interleaving",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/memory-palace-technique",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/procrastination-as-zombie-habit",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/retrieval-practice",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/sleep-and-learning",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/entities/barbara-oakley",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/confrontation-without-conflict",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/conversation-exit-strategy",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/deep-listening",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/digital-conversation",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/first-impression-engineering",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/icebreaking-with-commonality",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/small-talk-as-filtering-mechanism",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/social-cue-reading",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/storytelling-as-cornerstone",
+          "https://fau.ai.id/garden/books/conversationally-speaking/concepts/verbal-mirror",
+          "https://fau.ai.id/garden/books/conversationally-speaking/conversationally-speaking",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/feel-before-logic",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/loss-aversion",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/magic-words-framework",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/positive-labeling",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/simple-swaps",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/social-proof-in-conversation",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-columbo-method",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-direct-question",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-favor-preload",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-rule-of-three-options",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/entities/columbo",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/entities/phil-m-jones",
+          "https://fau.ai.id/garden/books/exactly-what-to-say/exactly-what-to-say",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/books-as-living-memory",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/censorship-by-the-people",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/fire-as-transformation",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/speed-as-distraction",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-mechanical-hound",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-parlour-walls",
+          "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-sieve-and-the-sand",
+          "https://fau.ai.id/garden/books/fahrenheit-451/entities/captain-beatty",
+          "https://fau.ai.id/garden/books/fahrenheit-451/entities/clarisse-mcclellan",
+          "https://fau.ai.id/garden/books/fahrenheit-451/entities/granger",
+          "https://fau.ai.id/garden/books/fahrenheit-451/entities/guy-montag",
+          "https://fau.ai.id/garden/books/fahrenheit-451/entities/mildred-montag",
+          "https://fau.ai.id/garden/books/fahrenheit-451/entities/professor-faber",
+          "https://fau.ai.id/garden/books/fahrenheit-451/fahrenheit-451",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/diet-breaks",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/energy-balance",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/flexible-dieting",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/metabolic-adaptation",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/protein-for-fat-loss",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/reverse-dieting",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-bodys-self-defense-system",
+          "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-fat-loss-forever-pyramid",
+          "https://fau.ai.id/garden/books/fat-loss-forever/fat-loss-forever",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/ad-hominem",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/causal-fallacies",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/circular-reasoning",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/equivocation",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-intrusion",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-omission",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-presumption",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/formal-fallacies",
+          "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/linguistic-fallacies",
+          "https://fau.ai.id/hire",
+          "https://fau.ai.id/influence-spectrum",
+          "https://fau.ai.id/mentoring-180-engineers",
+          "https://fau.ai.id/nas-stb",
+          "https://fau.ai.id/playwright-biometric-testing",
+          "https://fau.ai.id/projects",
+          "https://fau.ai.id/s3-cors-error",
+          "https://fau.ai.id/s3-object-lambda",
+          "https://fau.ai.id/test-automation-at-scale"
+        ]
+      }
+    ],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://fau.ai.id/blog",
+      "https://fau.ai.id/cloudfront",
+      "https://fau.ai.id/codeguru",
+      "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/interleaving",
+      "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/memory-palace-technique",
+      "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/retrieval-practice",
+      "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/sleep-and-learning",
+      "https://fau.ai.id/garden/books/a-mind-for-numbers/entities/barbara-oakley",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/conversation-exit-strategy",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/deep-listening",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/digital-conversation",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/icebreaking-with-commonality",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/small-talk-as-filtering-mechanism",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/social-cue-reading",
+      "https://fau.ai.id/garden/books/conversationally-speaking/concepts/storytelling-as-cornerstone",
+      "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/simple-swaps",
+      "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-columbo-method",
+      "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-favor-preload",
+      "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-rule-of-three-options",
+      "https://fau.ai.id/garden/books/exactly-what-to-say/entities/columbo",
+      "https://fau.ai.id/garden/books/exactly-what-to-say/entities/phil-m-jones",
+      "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-mechanical-hound",
+      "https://fau.ai.id/garden/books/fahrenheit-451/entities/clarisse-mcclellan",
+      "https://fau.ai.id/garden/books/fahrenheit-451/entities/granger",
+      "https://fau.ai.id/garden/books/fahrenheit-451/entities/guy-montag",
+      "https://fau.ai.id/garden/books/fahrenheit-451/entities/mildred-montag",
+      "https://fau.ai.id/garden/books/fat-loss-forever/concepts/diet-breaks",
+      "https://fau.ai.id/garden/books/fat-loss-forever/concepts/energy-balance",
+      "https://fau.ai.id/garden/books/fat-loss-forever/concepts/metabolic-adaptation",
+      "https://fau.ai.id/garden/books/fat-loss-forever/concepts/protein-for-fat-loss",
+      "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-fat-loss-forever-pyramid",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/ad-hominem",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/causal-fallacies",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/circular-reasoning",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/equivocation",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-intrusion",
+      "https://fau.ai.id/projects/axiomara",
+      "https://fau.ai.id/projects/chatbiz-chatbots",
+      "https://fau.ai.id/projects/senara",
+      "https://fau.ai.id/projects/speakup"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [
+      {
+        "source_url": "https://fau.ai.id/",
+        "target_url": "https://fau.ai.id/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://fau.ai.id/hire",
+        "target_url": "https://fau.ai.id/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://fau.ai.id/s3-object-lambda",
+        "target_url": "https://fau.ai.id/cdn-cgi/l/email-protection",
+        "status": 404
+      },
+      {
+        "source_url": "https://fau.ai.id/test-automation-at-scale",
+        "target_url": "https://fau.ai.id/cdn-cgi/l/email-protection",
+        "status": 404
+      }
+    ],
+    "orphan_urls": [],
+    "orphans_verified": false,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/loaded-words",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/slippery-slope",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/straw-man",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/the-ad-arguments",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/the-straw-man-family",
+      "https://fau.ai.id/garden/books/how-to-win-every-argument/how-to-win-every-argument",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/disqualified-from-being-human",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/everything-passes",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/fear-of-human-beings",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/insincerity-and-performance",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/love-suicide",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/morphine-and-addiction",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/the-clown",
+      "https://fau.ai.id/garden/books/no-longer-human/concepts/the-weak-fear-happiness",
+      "https://fau.ai.id/garden/books/no-longer-human/entities/flatfish",
+      "https://fau.ai.id/garden/books/no-longer-human/entities/horiki",
+      "https://fau.ai.id/garden/books/no-longer-human/entities/takeichi",
+      "https://fau.ai.id/garden/books/no-longer-human/entities/tsuneko",
+      "https://fau.ai.id/garden/books/no-longer-human/entities/yoshiko",
+      "https://fau.ai.id/garden/books/no-longer-human/entities/yozo",
+      "https://fau.ai.id/garden/books/no-longer-human/no-longer-human",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/communication-styles",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/covert-persuasion",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/emotional-debt",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/maslows-hierarchy-applied",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/persuasive-framing",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/planting-ideas",
+      "https://fau.ai.id/garden/books/persuasion-tactics/concepts/underhanded-persuasion-defense",
+      "https://fau.ai.id/garden/books/persuasion-tactics/persuasion-tactics",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/baseline-reading",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/big-five-personality-traits",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/ego-defense-mechanisms",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/lie-detection-cognitive-load",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/message-clusters",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/microexpressions",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/thin-slicing",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/concepts/values-reading",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/entities/patrick-king",
+      "https://fau.ai.id/garden/books/read-people-like-a-book/read-people-like-a-book",
+      "https://fau.ai.id/garden/books/the-art-of-witty-banter/the-art-of-witty-banter",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/defensive-vs-enterprising-investor",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/dollar-cost-averaging",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/inflation-hedging",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/investment-vs-speculation",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/margin-of-safety",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/market-fluctuations",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/mr-market",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/concepts/the-superinvestors-of-graham-and-doddsville",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/entities/benjamin-graham",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/entities/jason-zweig",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/entities/warren-buffett",
+      "https://fau.ai.id/garden/books/the-intelligent-investor/the-intelligent-investor",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/concepts/beyond-organic",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/concepts/big-organic-vs-little-organic",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/concepts/food-chain-transparency",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/concepts/industrial-corn-monoculture",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/concepts/the-feedlot",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/concepts/the-omnivores-dilemma-concept",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/entities/joel-salatin",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/entities/michael-pollan",
+      "https://fau.ai.id/garden/books/the-omnivores-dilemma/the-omnivores-dilemma",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/benjamin-franklin-effect",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/gossip-as-social-grooming",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/mood-priming",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/pratfall-effect",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/propinquity-and-mere-exposure",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/pygmalion-effect",
+      "https://fau.ai.id/garden/books/the-science-of-likability/concepts/speed-as-charisma",
+      "https://fau.ai.id/garden/books/the-science-of-likability/the-science-of-likability",
+      "https://fau.ai.id/garden/books/white-nights/concepts/a-minute-of-bliss",
+      "https://fau.ai.id/garden/books/white-nights/concepts/loneliness-and-fantasy",
+      "https://fau.ai.id/garden/books/white-nights/concepts/sentimental-love",
+      "https://fau.ai.id/garden/books/white-nights/concepts/the-dreamer",
+      "https://fau.ai.id/garden/books/white-nights/entities/nastenka",
+      "https://fau.ai.id/garden/books/white-nights/entities/the-dreamer-white-nights",
+      "https://fau.ai.id/garden/books/white-nights/white-nights",
+      "https://fau.ai.id/garden/synthesis/faith-as-framework",
+      "https://fau.ai.id/garden/synthesis/flow-wu-wei-and-deep-focus",
+      "https://fau.ai.id/garden/synthesis/learning-how-to-learn",
+      "https://fau.ai.id/garden/synthesis/non-attachment-across-traditions",
+      "https://fau.ai.id/garden/synthesis/the-architecture-of-wealth",
+      "https://fau.ai.id/garden/synthesis/the-attention-stack",
+      "https://fau.ai.id/garden/synthesis/the-body-as-battleground",
+      "https://fau.ai.id/garden/synthesis/the-body-mind-connection",
+      "https://fau.ai.id/garden/synthesis/the-desire-happiness-inverse",
+      "https://fau.ai.id/garden/synthesis/the-influence-spectrum",
+      "https://fau.ai.id/garden/synthesis/the-literature-of-alienation",
+      "https://fau.ai.id/projects/archive-zero",
+      "https://fau.ai.id/projects/claimpro-cobol",
+      "https://fau.ai.id/projects/fantasy-showdown",
+      "https://fau.ai.id/projects/incident-queue",
+      "https://fau.ai.id/projects/prior-auth-api",
+      "https://fau.ai.id/projects/pup"
+    ],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://fau.ai.id/",
+        "inlinks": 98
+      },
+      {
+        "url": "https://fau.ai.id/blog",
+        "inlinks": 98
+      },
+      {
+        "url": "https://fau.ai.id/experience",
+        "inlinks": 98
+      },
+      {
+        "url": "https://fau.ai.id/garden",
+        "inlinks": 98
+      },
+      {
+        "url": "https://fau.ai.id/hire",
+        "inlinks": 98
+      },
+      {
+        "url": "https://fau.ai.id/projects",
+        "inlinks": 98
+      },
+      {
+        "url": "https://fau.ai.id/influence-spectrum",
+        "inlinks": 20
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/exactly-what-to-say/exactly-what-to-say",
+        "inlinks": 15
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/fahrenheit-451/fahrenheit-451",
+        "inlinks": 14
+      },
+      {
+        "url": "https://fau.ai.id/desire-happiness-inverse",
+        "inlinks": 12
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://fau.ai.id/emscripten",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/entities/barbara-oakley",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/phil-m-jones",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/ad-hominem",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/causal-fallacies",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-intrusion",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-omission",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/nas-stb",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/test-automation-at-scale",
+        "inlinks": 1
+      },
+      {
+        "url": "https://fau.ai.id/beanstalk",
+        "inlinks": 2
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://fau.ai.id/",
+      "final_url": "https://fau.ai.id/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "Fauzan Fathurrahman \u2014 Software Engineer \u00b7 Products, Backend Systems & Developer Tools",
+      "title_len": 85,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "I build software products, backend systems, and developer tools"
+      ],
+      "h1_count": 1,
+      "word_count": 951,
+      "canonical": "https://fau.ai.id/",
+      "inlinks": 98,
+      "outlinks": 6,
+      "images_total": 10,
+      "images_missing_alt": 10,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/ai-role-based-insights",
+      "final_url": "https://fau.ai.id/ai-role-based-insights",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Breaking Down Silos: The Day My Tickets Started Speaking Everyone's Language \u00b7 Fauzan Fathurrahman",
+      "title_len": 98,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Breaking Down Silos: The Day My Tickets Started Speaking Everyone's Language"
+      ],
+      "h1_count": 1,
+      "word_count": 1479,
+      "canonical": "https://fau.ai.id/ai-role-based-insights/",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 2,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/ai-test-case-generator",
+      "final_url": "https://fau.ai.id/ai-test-case-generator",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Test Case Problem: How AI Turned Hours into Minutes \u00b7 Fauzan Fathurrahman",
+      "title_len": 77,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Test Case Problem: How AI Turned Hours into Minutes"
+      ],
+      "h1_count": 1,
+      "word_count": 1144,
+      "canonical": "https://fau.ai.id/ai-test-case-generator/",
+      "inlinks": 6,
+      "outlinks": 9,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/ai-test-execution-automation",
+      "final_url": "https://fau.ai.id/ai-test-execution-automation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "I Got Tired of Creating Jira Test Executions Manually, So I Automated It \u00b7 Fauzan Fathurrahman",
+      "title_len": 94,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "I Got Tired of Creating Jira Test Executions Manually, So I Automated It"
+      ],
+      "h1_count": 1,
+      "word_count": 629,
+      "canonical": "https://fau.ai.id/ai-test-execution-automation/",
+      "inlinks": 6,
+      "outlinks": 8,
+      "images_total": 2,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/attention-stack",
+      "final_url": "https://fau.ai.id/attention-stack",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Attention Stack: Why Focus Starts with Sleep \u00b7 Fauzan Fathurrahman",
+      "title_len": 70,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Attention Stack: Why Focus Starts with Sleep"
+      ],
+      "h1_count": 1,
+      "word_count": 1332,
+      "canonical": "https://fau.ai.id/attention-stack/",
+      "inlinks": 8,
+      "outlinks": 10,
+      "images_total": 1,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/beanstalk",
+      "final_url": "https://fau.ai.id/beanstalk",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Tentang AWS Elastic Beanstalk \u00b7 Fauzan Fathurrahman",
+      "title_len": 51,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Tentang AWS Elastic Beanstalk"
+      ],
+      "h1_count": 1,
+      "word_count": 937,
+      "canonical": "https://fau.ai.id/beanstalk/",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 16,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/blog",
+      "final_url": "https://fau.ai.id/blog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 1,
+      "title": "Blog \u00b7 Fauzan Fathurrahman",
+      "title_len": 26,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Blog"
+      ],
+      "h1_count": 1,
+      "word_count": 215,
+      "canonical": "https://fau.ai.id/blog/",
+      "inlinks": 98,
+      "outlinks": 21,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/cdn-cgi/l/email-protection",
+      "final_url": "https://fau.ai.id/cdn-cgi/l/email-protection",
+      "status": 404,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 4,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/cloudfront",
+      "final_url": "https://fau.ai.id/cloudfront",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Serve Files Lebih Cepat dengan CloudFront CDN \u00b7 Fauzan Fathurrahman",
+      "title_len": 67,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Serve Files Lebih Cepat dengan CloudFront CDN"
+      ],
+      "h1_count": 1,
+      "word_count": 299,
+      "canonical": "https://fau.ai.id/cloudfront/",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 10,
+      "images_missing_alt": 9,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/codeguru",
+      "final_url": "https://fau.ai.id/codeguru",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Automate Code Review dengan Amazon CodeGuru \u00b7 Fauzan Fathurrahman",
+      "title_len": 65,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Automate Code Review dengan Amazon CodeGuru"
+      ],
+      "h1_count": 1,
+      "word_count": 242,
+      "canonical": "https://fau.ai.id/codeguru/",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 10,
+      "images_missing_alt": 9,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/desire-happiness-inverse",
+      "final_url": "https://fau.ai.id/desire-happiness-inverse",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Desire-Happiness Inverse: Wanting Less on Purpose \u00b7 Fauzan Fathurrahman",
+      "title_len": 75,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Desire-Happiness Inverse: Wanting Less on Purpose"
+      ],
+      "h1_count": 1,
+      "word_count": 1333,
+      "canonical": "https://fau.ai.id/desire-happiness-inverse/",
+      "inlinks": 12,
+      "outlinks": 10,
+      "images_total": 1,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/emscripten",
+      "final_url": "https://fau.ai.id/emscripten",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Easy Guide to WebAssembly & Emscripten \u00b7 Fauzan Fathurrahman",
+      "title_len": 60,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Easy Guide to WebAssembly & Emscripten"
+      ],
+      "h1_count": 1,
+      "word_count": 486,
+      "canonical": "https://fau.ai.id/emscripten/",
+      "inlinks": 1,
+      "outlinks": 10,
+      "images_total": 2,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/experience",
+      "final_url": "https://fau.ai.id/experience",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 1,
+      "title": "Experience \u00b7 Fauzan Fathurrahman",
+      "title_len": 32,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Experience"
+      ],
+      "h1_count": 1,
+      "word_count": 527,
+      "canonical": "https://fau.ai.id/experience/",
+      "inlinks": 98,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden",
+      "final_url": "https://fau.ai.id/garden",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 1,
+      "title": "Garden \u00b7 Fauzan Fathurrahman",
+      "title_len": 28,
+      "meta_description": "Notes, book summaries, and working knowledge from Fauzan's digital garden.",
+      "desc_len": 74,
+      "h1": [
+        "Garden"
+      ],
+      "h1_count": 1,
+      "word_count": 1009,
+      "canonical": "https://fau.ai.id/garden/",
+      "inlinks": 98,
+      "outlinks": 159,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/articles/the-solo-climb/the-solo-climb",
+      "final_url": "https://fau.ai.id/garden/articles/the-solo-climb/the-solo-climb",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Solo Climb \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Solo Climb"
+      ],
+      "h1_count": 1,
+      "word_count": 761,
+      "canonical": "https://fau.ai.id/garden/articles/the-solo-climb/the-solo-climb/",
+      "inlinks": 5,
+      "outlinks": 8,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/a-mind-for-numbers",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/a-mind-for-numbers",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "A Mind for Numbers \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "A Mind for Numbers"
+      ],
+      "h1_count": 1,
+      "word_count": 926,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/a-mind-for-numbers/",
+      "inlinks": 10,
+      "outlinks": 19,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/chunking",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/chunking",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Chunking \u00b7 Fauzan Fathurrahman",
+      "title_len": 30,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Chunking"
+      ],
+      "h1_count": 1,
+      "word_count": 311,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/chunking/",
+      "inlinks": 7,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/focused-and-diffuse-modes",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/focused-and-diffuse-modes",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Focused and Diffuse Modes \u00b7 Fauzan Fathurrahman",
+      "title_len": 47,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Focused and Diffuse Modes"
+      ],
+      "h1_count": 1,
+      "word_count": 371,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/focused-and-diffuse-modes/",
+      "inlinks": 5,
+      "outlinks": 13,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/illusion-of-competence",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/illusion-of-competence",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Illusion of Competence \u00b7 Fauzan Fathurrahman",
+      "title_len": 44,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Illusion of Competence"
+      ],
+      "h1_count": 1,
+      "word_count": 335,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/illusion-of-competence/",
+      "inlinks": 3,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/interleaving",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/interleaving",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Interleaving \u00b7 Fauzan Fathurrahman",
+      "title_len": 34,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Interleaving"
+      ],
+      "h1_count": 1,
+      "word_count": 261,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/interleaving/",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/memory-palace-technique",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/memory-palace-technique",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Memory Palace Technique \u00b7 Fauzan Fathurrahman",
+      "title_len": 45,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Memory Palace Technique"
+      ],
+      "h1_count": 1,
+      "word_count": 271,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/memory-palace-technique/",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/procrastination-as-zombie-habit",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/procrastination-as-zombie-habit",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Procrastination as Zombie Habit \u00b7 Fauzan Fathurrahman",
+      "title_len": 53,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Procrastination as Zombie Habit"
+      ],
+      "h1_count": 1,
+      "word_count": 336,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/procrastination-as-zombie-habit/",
+      "inlinks": 2,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/retrieval-practice",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/retrieval-practice",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Retrieval Practice \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Retrieval Practice"
+      ],
+      "h1_count": 1,
+      "word_count": 260,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/retrieval-practice/",
+      "inlinks": 7,
+      "outlinks": 13,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/sleep-and-learning",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/sleep-and-learning",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Sleep and Learning \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Sleep and Learning"
+      ],
+      "h1_count": 1,
+      "word_count": 263,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/sleep-and-learning/",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/a-mind-for-numbers/entities/barbara-oakley",
+      "final_url": "https://fau.ai.id/garden/books/a-mind-for-numbers/entities/barbara-oakley",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Barbara Oakley \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Barbara Oakley"
+      ],
+      "h1_count": 1,
+      "word_count": 285,
+      "canonical": "https://fau.ai.id/garden/books/a-mind-for-numbers/entities/barbara-oakley/",
+      "inlinks": 1,
+      "outlinks": 7,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/confrontation-without-conflict",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/confrontation-without-conflict",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Confrontation Without Conflict \u00b7 Fauzan Fathurrahman",
+      "title_len": 52,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Confrontation Without Conflict"
+      ],
+      "h1_count": 1,
+      "word_count": 311,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/confrontation-without-conflict/",
+      "inlinks": 2,
+      "outlinks": 7,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/conversation-exit-strategy",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/conversation-exit-strategy",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Conversation Exit Strategy \u00b7 Fauzan Fathurrahman",
+      "title_len": 48,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Conversation Exit Strategy"
+      ],
+      "h1_count": 1,
+      "word_count": 287,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/conversation-exit-strategy/",
+      "inlinks": 3,
+      "outlinks": 8,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/deep-listening",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/deep-listening",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Deep Listening \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Deep Listening"
+      ],
+      "h1_count": 1,
+      "word_count": 282,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/deep-listening/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/digital-conversation",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/digital-conversation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Digital Conversation \u00b7 Fauzan Fathurrahman",
+      "title_len": 42,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Digital Conversation"
+      ],
+      "h1_count": 1,
+      "word_count": 295,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/digital-conversation/",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/first-impression-engineering",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/first-impression-engineering",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "First Impression Engineering \u00b7 Fauzan Fathurrahman",
+      "title_len": 50,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "First Impression Engineering"
+      ],
+      "h1_count": 1,
+      "word_count": 312,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/first-impression-engineering/",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/icebreaking-with-commonality",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/icebreaking-with-commonality",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Icebreaking with Commonality \u00b7 Fauzan Fathurrahman",
+      "title_len": 50,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Icebreaking with Commonality"
+      ],
+      "h1_count": 1,
+      "word_count": 255,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/icebreaking-with-commonality/",
+      "inlinks": 4,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/small-talk-as-filtering-mechanism",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/small-talk-as-filtering-mechanism",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Small Talk as Filtering Mechanism \u00b7 Fauzan Fathurrahman",
+      "title_len": 55,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Small Talk as Filtering Mechanism"
+      ],
+      "h1_count": 1,
+      "word_count": 242,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/small-talk-as-filtering-mechanism/",
+      "inlinks": 4,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/social-cue-reading",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/social-cue-reading",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Social Cue Reading \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Social Cue Reading"
+      ],
+      "h1_count": 1,
+      "word_count": 272,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/social-cue-reading/",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/storytelling-as-cornerstone",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/storytelling-as-cornerstone",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Storytelling as Cornerstone \u00b7 Fauzan Fathurrahman",
+      "title_len": 49,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Storytelling as Cornerstone"
+      ],
+      "h1_count": 1,
+      "word_count": 280,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/storytelling-as-cornerstone/",
+      "inlinks": 3,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/verbal-mirror",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/verbal-mirror",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Verbal Mirror \u00b7 Fauzan Fathurrahman",
+      "title_len": 35,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Verbal Mirror"
+      ],
+      "h1_count": 1,
+      "word_count": 339,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/concepts/verbal-mirror/",
+      "inlinks": 5,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/conversationally-speaking/conversationally-speaking",
+      "final_url": "https://fau.ai.id/garden/books/conversationally-speaking/conversationally-speaking",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Conversationally Speaking \u00b7 Fauzan Fathurrahman",
+      "title_len": 47,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Conversationally Speaking"
+      ],
+      "h1_count": 1,
+      "word_count": 1236,
+      "canonical": "https://fau.ai.id/garden/books/conversationally-speaking/conversationally-speaking/",
+      "inlinks": 12,
+      "outlinks": 24,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/feel-before-logic",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/feel-before-logic",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Feel Before Logic \u00b7 Fauzan Fathurrahman",
+      "title_len": 39,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Feel Before Logic"
+      ],
+      "h1_count": 1,
+      "word_count": 363,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/feel-before-logic/",
+      "inlinks": 6,
+      "outlinks": 17,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/loss-aversion",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/loss-aversion",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Loss Aversion \u00b7 Fauzan Fathurrahman",
+      "title_len": 35,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Loss Aversion"
+      ],
+      "h1_count": 1,
+      "word_count": 431,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/loss-aversion/",
+      "inlinks": 4,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/magic-words-framework",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/magic-words-framework",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Magic Words Framework \u00b7 Fauzan Fathurrahman",
+      "title_len": 43,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Magic Words Framework"
+      ],
+      "h1_count": 1,
+      "word_count": 359,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/magic-words-framework/",
+      "inlinks": 12,
+      "outlinks": 13,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/positive-labeling",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/positive-labeling",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Positive Labeling \u00b7 Fauzan Fathurrahman",
+      "title_len": 39,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Positive Labeling"
+      ],
+      "h1_count": 1,
+      "word_count": 328,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/positive-labeling/",
+      "inlinks": 2,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/simple-swaps",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/simple-swaps",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Simple Swaps \u00b7 Fauzan Fathurrahman",
+      "title_len": 34,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Simple Swaps"
+      ],
+      "h1_count": 1,
+      "word_count": 281,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/simple-swaps/",
+      "inlinks": 4,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/social-proof-in-conversation",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/social-proof-in-conversation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Social Proof in Conversation \u00b7 Fauzan Fathurrahman",
+      "title_len": 50,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Social Proof in Conversation"
+      ],
+      "h1_count": 1,
+      "word_count": 333,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/social-proof-in-conversation/",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-columbo-method",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-columbo-method",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Columbo Method \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Columbo Method"
+      ],
+      "h1_count": 1,
+      "word_count": 272,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-columbo-method/",
+      "inlinks": 4,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-direct-question",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-direct-question",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Direct Question \u00b7 Fauzan Fathurrahman",
+      "title_len": 41,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Direct Question"
+      ],
+      "h1_count": 1,
+      "word_count": 342,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-direct-question/",
+      "inlinks": 2,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-favor-preload",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-favor-preload",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Favor Preload \u00b7 Fauzan Fathurrahman",
+      "title_len": 39,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Favor Preload"
+      ],
+      "h1_count": 1,
+      "word_count": 267,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-favor-preload/",
+      "inlinks": 4,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-rule-of-three-options",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-rule-of-three-options",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Rule of Three Options \u00b7 Fauzan Fathurrahman",
+      "title_len": 47,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Rule of Three Options"
+      ],
+      "h1_count": 1,
+      "word_count": 274,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/concepts/the-rule-of-three-options/",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/columbo",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/columbo",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Columbo \u00b7 Fauzan Fathurrahman",
+      "title_len": 29,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Columbo"
+      ],
+      "h1_count": 1,
+      "word_count": 222,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/columbo/",
+      "inlinks": 3,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/phil-m-jones",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/phil-m-jones",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Phil M. Jones \u00b7 Fauzan Fathurrahman",
+      "title_len": 35,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Phil M. Jones"
+      ],
+      "h1_count": 1,
+      "word_count": 210,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/entities/phil-m-jones/",
+      "inlinks": 1,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/exactly-what-to-say/exactly-what-to-say",
+      "final_url": "https://fau.ai.id/garden/books/exactly-what-to-say/exactly-what-to-say",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Exactly What to Say \u00b7 Fauzan Fathurrahman",
+      "title_len": 41,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Exactly What to Say"
+      ],
+      "h1_count": 1,
+      "word_count": 863,
+      "canonical": "https://fau.ai.id/garden/books/exactly-what-to-say/exactly-what-to-say/",
+      "inlinks": 15,
+      "outlinks": 28,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/books-as-living-memory",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/books-as-living-memory",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Books as Living Memory \u00b7 Fauzan Fathurrahman",
+      "title_len": 44,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Books as Living Memory"
+      ],
+      "h1_count": 1,
+      "word_count": 337,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/books-as-living-memory/",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/censorship-by-the-people",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/censorship-by-the-people",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Censorship by the People \u00b7 Fauzan Fathurrahman",
+      "title_len": 46,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Censorship by the People"
+      ],
+      "h1_count": 1,
+      "word_count": 303,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/censorship-by-the-people/",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/fire-as-transformation",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/fire-as-transformation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fire as Transformation \u00b7 Fauzan Fathurrahman",
+      "title_len": 44,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Fire as Transformation"
+      ],
+      "h1_count": 1,
+      "word_count": 349,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/fire-as-transformation/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/speed-as-distraction",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/speed-as-distraction",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Speed as Distraction \u00b7 Fauzan Fathurrahman",
+      "title_len": 42,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Speed as Distraction"
+      ],
+      "h1_count": 1,
+      "word_count": 370,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/speed-as-distraction/",
+      "inlinks": 4,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-mechanical-hound",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-mechanical-hound",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Mechanical Hound \u00b7 Fauzan Fathurrahman",
+      "title_len": 42,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Mechanical Hound"
+      ],
+      "h1_count": 1,
+      "word_count": 260,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-mechanical-hound/",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-parlour-walls",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-parlour-walls",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Parlour Walls \u00b7 Fauzan Fathurrahman",
+      "title_len": 39,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Parlour Walls"
+      ],
+      "h1_count": 1,
+      "word_count": 342,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-parlour-walls/",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-sieve-and-the-sand",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-sieve-and-the-sand",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Sieve and the Sand \u00b7 Fauzan Fathurrahman",
+      "title_len": 44,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Sieve and the Sand"
+      ],
+      "h1_count": 1,
+      "word_count": 318,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/concepts/the-sieve-and-the-sand/",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/captain-beatty",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/captain-beatty",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Captain Beatty \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Captain Beatty"
+      ],
+      "h1_count": 1,
+      "word_count": 321,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/entities/captain-beatty/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/clarisse-mcclellan",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/clarisse-mcclellan",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Clarisse McClellan \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Clarisse McClellan"
+      ],
+      "h1_count": 1,
+      "word_count": 277,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/entities/clarisse-mcclellan/",
+      "inlinks": 2,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/granger",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/granger",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Granger \u00b7 Fauzan Fathurrahman",
+      "title_len": 29,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Granger"
+      ],
+      "h1_count": 1,
+      "word_count": 272,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/entities/granger/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/guy-montag",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/guy-montag",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Guy Montag \u00b7 Fauzan Fathurrahman",
+      "title_len": 32,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Guy Montag"
+      ],
+      "h1_count": 1,
+      "word_count": 271,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/entities/guy-montag/",
+      "inlinks": 6,
+      "outlinks": 13,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/mildred-montag",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/mildred-montag",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Mildred Montag \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Mildred Montag"
+      ],
+      "h1_count": 1,
+      "word_count": 268,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/entities/mildred-montag/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/professor-faber",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/entities/professor-faber",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Professor Faber \u00b7 Fauzan Fathurrahman",
+      "title_len": 37,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Professor Faber"
+      ],
+      "h1_count": 1,
+      "word_count": 316,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/entities/professor-faber/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fahrenheit-451/fahrenheit-451",
+      "final_url": "https://fau.ai.id/garden/books/fahrenheit-451/fahrenheit-451",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fahrenheit 451 \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Fahrenheit 451"
+      ],
+      "h1_count": 1,
+      "word_count": 988,
+      "canonical": "https://fau.ai.id/garden/books/fahrenheit-451/fahrenheit-451/",
+      "inlinks": 14,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/diet-breaks",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/diet-breaks",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Diet Breaks \u00b7 Fauzan Fathurrahman",
+      "title_len": 33,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Diet Breaks"
+      ],
+      "h1_count": 1,
+      "word_count": 267,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/diet-breaks/",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/energy-balance",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/energy-balance",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Energy Balance \u00b7 Fauzan Fathurrahman",
+      "title_len": 36,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Energy Balance"
+      ],
+      "h1_count": 1,
+      "word_count": 281,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/energy-balance/",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/flexible-dieting",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/flexible-dieting",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Flexible Dieting \u00b7 Fauzan Fathurrahman",
+      "title_len": 38,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Flexible Dieting"
+      ],
+      "h1_count": 1,
+      "word_count": 352,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/flexible-dieting/",
+      "inlinks": 5,
+      "outlinks": 13,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/metabolic-adaptation",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/metabolic-adaptation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Metabolic Adaptation \u00b7 Fauzan Fathurrahman",
+      "title_len": 42,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Metabolic Adaptation"
+      ],
+      "h1_count": 1,
+      "word_count": 254,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/metabolic-adaptation/",
+      "inlinks": 6,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/protein-for-fat-loss",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/protein-for-fat-loss",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Protein for Fat Loss \u00b7 Fauzan Fathurrahman",
+      "title_len": 42,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Protein for Fat Loss"
+      ],
+      "h1_count": 1,
+      "word_count": 264,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/protein-for-fat-loss/",
+      "inlinks": 4,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/reverse-dieting",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/reverse-dieting",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Reverse Dieting \u00b7 Fauzan Fathurrahman",
+      "title_len": 37,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Reverse Dieting"
+      ],
+      "h1_count": 1,
+      "word_count": 302,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/reverse-dieting/",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-bodys-self-defense-system",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-bodys-self-defense-system",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Body's Self Defense System \u00b7 Fauzan Fathurrahman",
+      "title_len": 52,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Body's Self Defense System",
+        "The Body\u2019s Self Defense System"
+      ],
+      "h1_count": 2,
+      "word_count": 325,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-bodys-self-defense-system/",
+      "inlinks": 5,
+      "outlinks": 12,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-fat-loss-forever-pyramid",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-fat-loss-forever-pyramid",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Fat Loss Forever Pyramid \u00b7 Fauzan Fathurrahman",
+      "title_len": 50,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Fat Loss Forever Pyramid"
+      ],
+      "h1_count": 1,
+      "word_count": 209,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/concepts/the-fat-loss-forever-pyramid/",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/fat-loss-forever/fat-loss-forever",
+      "final_url": "https://fau.ai.id/garden/books/fat-loss-forever/fat-loss-forever",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fat Loss Forever \u00b7 Fauzan Fathurrahman",
+      "title_len": 38,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Fat Loss Forever"
+      ],
+      "h1_count": 1,
+      "word_count": 1003,
+      "canonical": "https://fau.ai.id/garden/books/fat-loss-forever/fat-loss-forever/",
+      "inlinks": 9,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/ad-hominem",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/ad-hominem",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Ad Hominem \u00b7 Fauzan Fathurrahman",
+      "title_len": 32,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Ad Hominem"
+      ],
+      "h1_count": 1,
+      "word_count": 283,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/ad-hominem/",
+      "inlinks": 1,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/causal-fallacies",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/causal-fallacies",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Causal Fallacies \u00b7 Fauzan Fathurrahman",
+      "title_len": 38,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Causal Fallacies"
+      ],
+      "h1_count": 1,
+      "word_count": 253,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/causal-fallacies/",
+      "inlinks": 1,
+      "outlinks": 8,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/circular-reasoning",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/circular-reasoning",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Circular Reasoning \u00b7 Fauzan Fathurrahman",
+      "title_len": 40,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Circular Reasoning"
+      ],
+      "h1_count": 1,
+      "word_count": 241,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/circular-reasoning/",
+      "inlinks": 4,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/equivocation",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/equivocation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Equivocation \u00b7 Fauzan Fathurrahman",
+      "title_len": 34,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Equivocation"
+      ],
+      "h1_count": 1,
+      "word_count": 260,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/equivocation/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-intrusion",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-intrusion",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fallacies of Intrusion \u00b7 Fauzan Fathurrahman",
+      "title_len": 44,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Fallacies of Intrusion"
+      ],
+      "h1_count": 1,
+      "word_count": 291,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-intrusion/",
+      "inlinks": 1,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-omission",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-omission",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fallacies of Omission \u00b7 Fauzan Fathurrahman",
+      "title_len": 43,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Fallacies of Omission"
+      ],
+      "h1_count": 1,
+      "word_count": 348,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-omission/",
+      "inlinks": 1,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-presumption",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-presumption",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Fallacies of Presumption \u00b7 Fauzan Fathurrahman",
+      "title_len": 46,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Fallacies of Presumption"
+      ],
+      "h1_count": 1,
+      "word_count": 328,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/fallacies-of-presumption/",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/formal-fallacies",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/formal-fallacies",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Formal Fallacies \u00b7 Fauzan Fathurrahman",
+      "title_len": 38,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Formal Fallacies"
+      ],
+      "h1_count": 1,
+      "word_count": 396,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/formal-fallacies/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/linguistic-fallacies",
+      "final_url": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/linguistic-fallacies",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Linguistic Fallacies \u00b7 Fauzan Fathurrahman",
+      "title_len": 42,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Linguistic Fallacies"
+      ],
+      "h1_count": 1,
+      "word_count": 317,
+      "canonical": "https://fau.ai.id/garden/books/how-to-win-every-argument/concepts/linguistic-fallacies/",
+      "inlinks": 3,
+      "outlinks": 10,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/hire",
+      "final_url": "https://fau.ai.id/hire",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 1,
+      "title": "Work With Me \u00b7 Fauzan Fathurrahman",
+      "title_len": 34,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Work With Me"
+      ],
+      "h1_count": 1,
+      "word_count": 463,
+      "canonical": "https://fau.ai.id/hire/",
+      "inlinks": 98,
+      "outlinks": 6,
+      "images_total": 2,
+      "images_missing_alt": 2,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/influence-spectrum",
+      "final_url": "https://fau.ai.id/influence-spectrum",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The Influence Spectrum: Nine Persuasion Books Compared \u00b7 Fauzan Fathurrahman",
+      "title_len": 76,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "The Influence Spectrum: Nine Persuasion Books Compared"
+      ],
+      "h1_count": 1,
+      "word_count": 1337,
+      "canonical": "https://fau.ai.id/influence-spectrum/",
+      "inlinks": 20,
+      "outlinks": 12,
+      "images_total": 1,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/mentoring-180-engineers",
+      "final_url": "https://fau.ai.id/mentoring-180-engineers",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "From 0 to 180+ Mentees: Building a Mentorship Program That Actually Works \u00b7 Fauzan Fathurrahman",
+      "title_len": 95,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "From 0 to 180+ Mentees: Building a Mentorship Program That Actually Works"
+      ],
+      "h1_count": 1,
+      "word_count": 1433,
+      "canonical": "https://fau.ai.id/mentoring-180-engineers/",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 1,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/nas-stb",
+      "final_url": "https://fau.ai.id/nas-stb",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Building a NAS and AI Assistant from a Used Set-Top Box \u00b7 Fauzan Fathurrahman",
+      "title_len": 77,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Building a NAS and AI Assistant from a Used Set-Top Box"
+      ],
+      "h1_count": 1,
+      "word_count": 1131,
+      "canonical": "https://fau.ai.id/nas-stb/",
+      "inlinks": 1,
+      "outlinks": 8,
+      "images_total": 7,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/playwright-biometric-testing",
+      "final_url": "https://fau.ai.id/playwright-biometric-testing",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Automating Biometric Tests with Mocked Webcam Using Playwright \u00b7 Fauzan Fathurrahman",
+      "title_len": 84,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Automating Biometric Tests with Mocked Webcam Using Playwright"
+      ],
+      "h1_count": 1,
+      "word_count": 1437,
+      "canonical": "https://fau.ai.id/playwright-biometric-testing/",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 1,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects",
+      "final_url": "https://fau.ai.id/projects",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 1,
+      "title": "Projects \u00b7 Fauzan Fathurrahman",
+      "title_len": 30,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Projects"
+      ],
+      "h1_count": 1,
+      "word_count": 687,
+      "canonical": "https://fau.ai.id/projects/",
+      "inlinks": 98,
+      "outlinks": 21,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/ai-test-generator",
+      "final_url": "https://fau.ai.id/projects/ai-test-generator",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "AI Test Case Generator \u00b7 Fauzan Fathurrahman",
+      "title_len": 44,
+      "meta_description": "Tool that generates test cases from Jira tickets in 30 seconds using AI",
+      "desc_len": 71,
+      "h1": [
+        "AI Test Case Generator"
+      ],
+      "h1_count": 1,
+      "word_count": 310,
+      "canonical": "https://fau.ai.id/projects/ai-test-generator/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 5,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/axiomara",
+      "final_url": "https://fau.ai.id/projects/axiomara",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "Axiomara \u00b7 Fauzan Fathurrahman",
+      "title_len": 30,
+      "meta_description": "Interactive Discrete Mathematics Simulator with D3.js visualizations and KaTeX math",
+      "desc_len": 83,
+      "h1": [
+        "Axiomara"
+      ],
+      "h1_count": 1,
+      "word_count": 275,
+      "canonical": "https://fau.ai.id/projects/axiomara/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 5,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/chatbiz-chatbots",
+      "final_url": "https://fau.ai.id/projects/chatbiz-chatbots",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "Chatbiz Chatbot Platform \u00b7 Fauzan Fathurrahman",
+      "title_len": 46,
+      "meta_description": "30+ chatbots handling 100k+ messages/day for brands across Indonesia",
+      "desc_len": 68,
+      "h1": [
+        "Chatbiz Chatbot Platform"
+      ],
+      "h1_count": 1,
+      "word_count": 291,
+      "canonical": "https://fau.ai.id/projects/chatbiz-chatbots/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 5,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/cocok",
+      "final_url": "https://fau.ai.id/projects/cocok",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "COCOK \u00b7 Fauzan Fathurrahman",
+      "title_len": 27,
+      "meta_description": "Multi-tenant financial reconciliation platform: bank and gateway statements in, matched transactions and exceptions out",
+      "desc_len": 119,
+      "h1": [
+        "COCOK"
+      ],
+      "h1_count": 1,
+      "word_count": 995,
+      "canonical": "https://fau.ai.id/projects/cocok/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 7,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/incidentscope",
+      "final_url": "https://fau.ai.id/projects/incidentscope",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "IncidentScope \u00b7 Fauzan Fathurrahman",
+      "title_len": 35,
+      "meta_description": "Third-party service reliability intelligence platform: collects incident history from public status pages of third-party providers, preserves raw payloads, normalizes into PostgreSQL, and ships analytical dashboards plus pipeline observability",
+      "desc_len": 243,
+      "h1": [
+        "IncidentScope"
+      ],
+      "h1_count": 1,
+      "word_count": 946,
+      "canonical": "https://fau.ai.id/projects/incidentscope/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 9,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/jobpilot",
+      "final_url": "https://fau.ai.id/projects/jobpilot",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "JobPilot \u00b7 Fauzan Fathurrahman",
+      "title_len": 30,
+      "meta_description": "Chrome extension that automates job applications with AI resume tailoring and smart match scoring",
+      "desc_len": 97,
+      "h1": [
+        "JobPilot"
+      ],
+      "h1_count": 1,
+      "word_count": 419,
+      "canonical": "https://fau.ai.id/projects/jobpilot/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/narrative-tracker",
+      "final_url": "https://fau.ai.id/projects/narrative-tracker",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "Narrative Tracker \u00b7 Fauzan Fathurrahman",
+      "title_len": 39,
+      "meta_description": "Dashboard that tracks how controversies and narratives evolve across social media, with timelines, sentiment, and actor networks",
+      "desc_len": 128,
+      "h1": [
+        "Narrative Tracker"
+      ],
+      "h1_count": 1,
+      "word_count": 398,
+      "canonical": "https://fau.ai.id/projects/narrative-tracker/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/senara",
+      "final_url": "https://fau.ai.id/projects/senara",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "Senara \u00b7 Fauzan Fathurrahman",
+      "title_len": 28,
+      "meta_description": "Free interactive story platform teaching life skills through visual novels",
+      "desc_len": 74,
+      "h1": [
+        "Senara"
+      ],
+      "h1_count": 1,
+      "word_count": 290,
+      "canonical": "https://fau.ai.id/projects/senara/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 6,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/speakup",
+      "final_url": "https://fau.ai.id/projects/speakup",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "SpeakUp \u00b7 Fauzan Fathurrahman",
+      "title_len": 29,
+      "meta_description": "Offline-first PWA for English speaking practice, designed for low-end Android devices",
+      "desc_len": 85,
+      "h1": [
+        "SpeakUp"
+      ],
+      "h1_count": 1,
+      "word_count": 292,
+      "canonical": "https://fau.ai.id/projects/speakup/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 4,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/projects/usedcheck",
+      "final_url": "https://fau.ai.id/projects/usedcheck",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 1,
+      "title": "UsedCheck \u00b7 Fauzan Fathurrahman",
+      "title_len": 31,
+      "meta_description": "Offline-first Android app that guides buyers through inspecting second-hand laptops before purchase: guided checklists, battery diagnostics, photo evidence, and on-device PDF reports",
+      "desc_len": 182,
+      "h1": [
+        "UsedCheck"
+      ],
+      "h1_count": 1,
+      "word_count": 949,
+      "canonical": "https://fau.ai.id/projects/usedcheck/",
+      "inlinks": 2,
+      "outlinks": 6,
+      "images_total": 11,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/s3-cors-error",
+      "final_url": "https://fau.ai.id/s3-cors-error",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Handling Amazon S3 CORS Errors: A Simple Guide \u00b7 Fauzan Fathurrahman",
+      "title_len": 68,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Handling Amazon S3 CORS Errors: A Simple Guide"
+      ],
+      "h1_count": 1,
+      "word_count": 375,
+      "canonical": "https://fau.ai.id/s3-cors-error/",
+      "inlinks": 6,
+      "outlinks": 8,
+      "images_total": 3,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/s3-object-lambda",
+      "final_url": "https://fau.ai.id/s3-object-lambda",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Transform Data dengan Amazon S3 Object Lambda \u00b7 Fauzan Fathurrahman",
+      "title_len": 67,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Transform Data dengan Amazon S3 Object Lambda"
+      ],
+      "h1_count": 1,
+      "word_count": 489,
+      "canonical": "https://fau.ai.id/s3-object-lambda/",
+      "inlinks": 3,
+      "outlinks": 9,
+      "images_total": 15,
+      "images_missing_alt": 14,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://fau.ai.id/test-automation-at-scale",
+      "final_url": "https://fau.ai.id/test-automation-at-scale",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Building a Test Automation Framework That Scales: Lessons from 10,000+ Tests \u00b7 Fauzan Fathurrahman",
+      "title_len": 98,
+      "meta_description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+      "desc_len": 150,
+      "h1": [
+        "Building a Test Automation Framework That Scales: Lessons from 10,000+ Tests"
+      ],
+      "h1_count": 1,
+      "word_count": 1235,
+      "canonical": "https://fau.ai.id/test-automation-at-scale/",
+      "inlinks": 1,
+      "outlinks": 9,
+      "images_total": 1,
+      "images_missing_alt": 1,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

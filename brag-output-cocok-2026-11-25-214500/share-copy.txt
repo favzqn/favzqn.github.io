@@ -1,0 +1,3 @@
+Import from anywhere. Reconcile everything. Investigate only what doesn't match. COCOK MVP: full pipeline in 7 phases, p95 9.4ms, 0% errors under load.
+
+https://github.com/favzqn/cocok

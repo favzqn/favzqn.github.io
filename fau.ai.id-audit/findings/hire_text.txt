@@ -1,0 +1,24 @@
+Work With Me
+I build software products and engineering tools, from the first API to production deployment. Open to full-time roles — see my experience or CV — and selective freelance work below.
+What I Do
+MVP Development
+A working web application: API, database, frontend, deployment, and tests in CI. Something real users can touch, not a prototype.
+Example: COCOK — multi-tenant reconciliation platform from CSV ingestion to dashboards, shipped in 7 phases (Go, Next.js, PostgreSQL).
+Engineering Automation
+CI/CD pipelines, Playwright test infrastructure, load tests, and production monitoring. A test suite your team trusts and a dashboard that's honest.
+Example: Cut FrankieOne regression ~80%; ~90%+ API/web coverage at TipTip; K6 load tests that improved API latency ~30%.
+Internal AI Tools
+Workflow automation and AI-powered utilities wired into the tools you already use (Jira, Slack, docs). A tool your team opens every day.
+Example: AI test-case generator: Jira acceptance criteria → test cases in 30s (was 15 min); 30+ production chatbots at Chatbiz handling 100k+ messages/day.
+How It Works
+- Message me about your project. I'll respond within 24 hours.
+- We talk about what you need, timeline, and budget.
+- I propose a clear scope with milestones.
+- We build it together with regular check-ins.
+Availability
+What they said
+From people I have worked with.
+- I worked with Fauzan on FrankieOne's Identity Verification team. He has a sharp eye for edge cases, and I could count on him to catch issues before they reached customers. What stood out was the engineering judgement he brought to QA. He anticipated where vendor changes could break our workflows and strengthened our automated test suite so the team could catch regressions early and release with more confidence. I'd happily work with Fauzan again and recommend him to any team looking for a QA engineer who brings the mindset of a senior developer to quality.
+- Working with Fauzan at TipTip was a great experience. As an SDET, he owned our automation framework and scripts, doing heavy lifting that dramatically reduced our manual regression time. What stood out most was his mindset: he was always eager to test new ideas and consistently brought practical improvements to the table that made our QA processes much more efficient. Great teammate and a strong automation engineer.
+Let's Talk
+Have a project in mind? Send me a message and let's see if we're a good fit.

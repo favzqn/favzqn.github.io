@@ -1,0 +1,160 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f6f7f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #pl-title {
+      font-size: 52px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #101828;
+      margin-bottom: 64px;
+      opacity: 0;
+    }
+    #pl-row {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .pl-chip {
+      background: #ffffff;
+      border: 1px solid #e4e7ec;
+      border-radius: 12px;
+      padding: 22px 30px;
+      font-size: 26px;
+      font-weight: 600;
+      color: #101828;
+      white-space: nowrap;
+      opacity: 0;
+      box-shadow: 0 1px 2px rgb(16 24 40 / 0.06);
+    }
+    .pl-chip .sub {
+      display: block;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 17px;
+      font-weight: 400;
+      color: #98a2b3;
+      margin-top: 6px;
+    }
+    .pl-link {
+      width: 54px;
+      height: 2px;
+      background: #d0d5dd;
+      margin: 0 8px;
+      transform-origin: left center;
+    }
+    #pl-branch {
+      display: flex;
+      gap: 40px;
+      margin-top: 70px;
+      position: relative;
+    }
+    #pl-stem {
+      position: absolute;
+      top: -70px;
+      left: 50%;
+      width: 2px;
+      height: 70px;
+      background: #d0d5dd;
+      transform-origin: top center;
+    }
+    .pl-out {
+      border-radius: 12px;
+      padding: 26px 40px;
+      font-size: 28px;
+      font-weight: 700;
+      opacity: 0;
+      text-align: center;
+    }
+    .pl-out .sub {
+      display: block;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 18px;
+      font-weight: 400;
+      margin-top: 8px;
+    }
+    #pl-reports {
+      background: #ecfdf3;
+      border: 1px solid #067647;
+      color: #067647;
+    }
+    #pl-reports .sub { color: #067647; }
+    #pl-exceptions {
+      background: #fffaeb;
+      border: 1px solid #b54708;
+      color: #b54708;
+    }
+    #pl-exceptions .sub { color: #b54708; }
+  </style>
+  <div id="root" data-composition-id="pipeline" data-width="1920" data-height="1080">
+    <div id="pl-title" class="clip" data-start="0.3" data-duration="5.1">One pipeline. Every channel.</div>
+    <div id="pl-row">
+      <div class="pl-chip" id="plc-1">CSV statements<span class="sub">banks · gateways · e-wallets</span></div>
+      <div class="pl-link" id="pll-1"></div>
+      <div class="pl-chip" id="plc-2">Ingest<span class="sub">typed import batch</span></div>
+      <div class="pl-link" id="pll-2"></div>
+      <div class="pl-chip" id="plc-3">Normalize<span class="sub">integer minor units</span></div>
+      <div class="pl-link" id="pll-3"></div>
+      <div class="pl-chip" id="plc-4">Matching<span class="sub">deterministic scoring</span></div>
+    </div>
+    <div id="pl-branch">
+      <div id="pl-stem"></div>
+      <div class="pl-out" id="pl-reports">Reports + exports<span class="sub">matched ✓</span></div>
+      <div class="pl-out" id="pl-exceptions">Exceptions queue<span class="sub">needs review</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#pl-title",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" },
+      0.3
+    );
+    const chips = ["#plc-1", "#plc-2", "#plc-3", "#plc-4"];
+    const links = ["#pll-1", "#pll-2", "#pll-3"];
+    chips.forEach((sel, i) => {
+      const t = 0.6 + i * 0.6;
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" },
+        t
+      );
+      if (links[i]) {
+        tl.fromTo(
+          links[i],
+          { scaleX: 0 },
+          { scaleX: 1, duration: 0.3, ease: "power2.out" },
+          t + 0.35
+        );
+      }
+    });
+    tl.fromTo(
+      "#pl-stem",
+      { scaleY: 0 },
+      { scaleY: 1, duration: 0.35, ease: "power2.out" },
+      3.4
+    );
+    tl.fromTo(
+      "#pl-reports",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" },
+      3.6
+    );
+    tl.fromTo(
+      "#pl-exceptions",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" },
+      4.1
+    );
+    window.__timelines["pipeline"] = tl;
+  </script>
+</template>

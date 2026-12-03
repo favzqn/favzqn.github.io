@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Lab-only measurement: no CrUX field data",
+    "severity": "info",
+    "description": "No Google API key configured; PSI keyless quota exceeded (perf/psi.json error: 'PSI rate limit exceeded'). All CWV numbers are single-run Lighthouse 13.5.0 lab estimates under simulated throttling (mobile RTT 150ms/1.6Mbps/4x CPU). Google evaluates p75 field visits — lab pass does not prove field pass.",
+    "recommendation": "Add a Google API key, then run pagespeed_check.py and crux_history.py; or watch CrUX Vis (cruxvis.withgoogle.com) for p75 LCP/INP/CLS on https://fau.ai.id/.",
+    "effort": "low",
+    "surface": "measurement",
+    "verify_check": "crux_history.py https://fau.ai.id/ --json returns field metrics with p75 LCP/INP/CLS instead of 404/error"
+  },
+  {
+    "title": "Lab CWV pass on all tested pages",
+    "severity": "info",
+    "description": "Lighthouse 13.5.0 mobile: '/' score 98, LCP 1.91s, CLS 0, TBT 0ms, FCP 1.91s, TTFB 80ms, 53.8KB/17 requests. Desktop '/': score 100, LCP 0.57s. Mobile '/attention-stack/': score 99, LCP 1.79s, CLS 0, TBT 0ms. Zero failed binary audits on every run. LCP element is a text paragraph (div.page-content > main > div.about > p): TTFB ~140ms + element render delay ~260-370ms, no image subparts. Raw LHRs: perf/lhr-mobile.json, perf/lhr-desktop.json, perf/lhr-article.json.",
+    "recommendation": "No change needed for CWV thresholds in lab. Re-measure after any change to fonts, inline scripts, or cache headers; validate against field data once available.",
+    "effort": "none",
+    "surface": "all",
+    "verify_check": "Re-run perf/run_lh.py <url> <out.json> mobile: LCP <=2.5s, CLS <=0.1, TBT 0ms, failed binary audits = 0"
+  },
+  {
+    "title": "Inter.woff2 345KB unsubset variable font is largest asset",
+    "severity": "low",
+    "description": "public/fonts/Inter.woff2 = 345588 bytes (Besley-Italic.woff2 = 64332). CSS declares latin-only unicode-range but the file itself is a full variable font (weight 100-900). Loaded preloaded/high-priority, font-display: swap, immutable cache; LHR shows 223->346ms load, so it does not move lab LCP today, but on slow networks it dominates transfer after HTML (HTML 63.9KB raw / 19.1KB transfer, CSS 19.9KB raw / 5.1KB transfer).",
+    "recommendation": "Subset Inter with fonttools to latin unicode-range and the weights actually used (or split axes), keep <link rel=preload> + font-display:swap + immutable caching. Fallback face with size-adjust optional.",
+    "effort": "low",
+    "surface": "assets",
+    "verify_check": "curl -sI https://fau.ai.id/fonts/Inter.woff2 reports content-length well under 345588; Lighthouse still score >=98, font-display audit still passes"
+  },
+  {
+    "title": "33KB inline script executes at load; one 80ms long task on mobile",
+    "severity": "low",
+    "description": "Homepage HTML (63946B) carries inline script block ~33KB (posts JSON array + search/copy-modal IIFE) plus ~8KB other inline scripts. Mobile Lighthouse: mainthread-work-breakdown 566ms, bootup-time 101ms, one unattributable 80ms long task at ~998ms (guidance: chunk <50ms). Desktop: main thread 89ms, no long tasks. TBT = 0ms on all runs, so INP risk is currently nil.",
+    "recommendation": "Move posts JSON to an external module/fetch and defer search-modal init until after first paint; split any >50ms handler work into <50ms chunks. Keep behavior identical.",
+    "effort": "low",
+    "surface": "code",
+    "verify_check": "Lighthouse mobile long-tasks audit lists no task >50ms; mainthread-work-breakdown drops below ~566ms; TBT stays 0ms"
+  },
+  {
+    "title": "HTML responses not edge-cached (cfCacheStatus DYNAMIC)",
+    "severity": "info",
+    "description": "Homepage response headers: Server-Timing cfCacheStatus=\"DYNAMIC\", Cache-Control: public, max-age=0, must-revalidate — every visit revalidates HTML at Cloudflare. TTFB measured 70-140ms (curl 0.12s, Lighthouse root document 80/70/116ms), already under the 0.8s good threshold. /fonts/*, /_astro/*, /assets/* and images are immutable-cached via public/_headers.",
+    "recommendation": "Optional: add a Cloudflare Pages cache rule for HTML (e.g. s-maxage=60 with stale-while-revalidate) — content is static and auto-purged on deploy. Skip if TTFB stays <0.8s in field data.",
+    "effort": "low",
+    "surface": "infrastructure",
+    "verify_check": "curl -sI https://fau.ai.id/ shows non-DYNAMIC cfCacheStatus and a cache TTL header; Lighthouse server-response-time stays <200ms"
+  }
+]

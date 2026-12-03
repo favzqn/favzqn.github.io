@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/proxy",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/proxy.ts:onRequestGet"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

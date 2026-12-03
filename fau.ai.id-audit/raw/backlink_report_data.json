@@ -1,0 +1,108 @@
+{
+  "cc_data": {
+    "status": "success",
+    "data": {
+      "domain": "fau.ai.id",
+      "in_crawl": false,
+      "in_rankings": false,
+      "pagerank": null,
+      "pagerank_rank": null,
+      "harmonic_centrality": null,
+      "harmonic_centrality_rank": null,
+      "n_hosts": null,
+      "note": "Domain not found in Common Crawl data. It may be too new, too small, or not yet crawled."
+    },
+    "error": null,
+    "metadata": {
+      "source": "commoncrawl",
+      "release": "cc-main-2026-sep-oct-nov",
+      "from_cache": false,
+      "timestamp": "2026-12-03T08:30:00Z",
+      "cached_at": 1796286600.84765
+    }
+  },
+  "verify_data": null,
+  "parsed_data": {
+    "links": {
+      "external": [
+        {
+          "href": "https://www.tokopedia.com/kokuhakuhobby"
+        },
+        {
+          "href": "https://shopee.co.id/kokuhakuhobbystore"
+        },
+        {
+          "href": "https://www.linkedin.com/in/fauzan-fathurrahman/"
+        },
+        {
+          "href": "https://github.com/favzqn"
+        },
+        {
+          "href": "https://www.linkedin.com/in/akshayharti"
+        },
+        {
+          "href": "https://www.linkedin.com/in/panji-indrajit-9133b262/"
+        },
+        {
+          "href": "https://www.linkedin.com/in/john-muskus-b302389"
+        },
+        {
+          "href": "https://www.linkedin.com/in/jazor-he"
+        },
+        {
+          "href": "https://www.linkedin.com/in/andrewchristt"
+        },
+        {
+          "href": "https://www.linkedin.com/in/ainulfitriyah"
+        },
+        {
+          "href": "https://www.linkedin.com/in/mugia"
+        },
+        {
+          "href": "https://www.linkedin.com/in/terry-djony"
+        },
+        {
+          "href": "https://www.linkedin.com/in/mjsorianoesclamado"
+        },
+        {
+          "href": "https://www.linkedin.com/in/purnamaxari"
+        },
+        {
+          "href": "https://astro.build"
+        },
+        {
+          "href": "https://github.com/the3ash/astro-chiri"
+        }
+      ]
+    },
+    "h1": [
+      "I build software products, backend systems, and developer tools"
+    ],
+    "h1_suspicious": [],
+    "schema": []
+  },
+  "moz_data": null,
+  "bing_data": null,
+  "scoring_factors": {
+    "total_factors": 7,
+    "factors_with_data": 0,
+    "score": null
+  },
+  "findings": [
+    {
+      "title": "Common Crawl: domain absent from web graph",
+      "source": "Common Crawl (domain-level, confidence: 0.50)",
+      "score": null
+    },
+    {
+      "title": "No known inbound links provided for verification",
+      "source": "not-assessed",
+      "score": null
+    },
+    {
+      "title": "Moz/Bing/Keywords Everywhere unavailable at tier 0",
+      "source": "not-assessed",
+      "score": null
+    }
+  ]
+}

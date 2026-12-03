@@ -10,6 +10,7 @@ import CopyCode from '@/components/ui/CopyCode.astro'
 import BaseLayout from '@/layouts/BaseLayout.astro'
 import Header from '@/components/layout/Header.astro'
 import { themeConfig } from '@/config'
+import { seoTitle } from '@/utils/seo'
 import type { ReadingTime, TOCItem } from '@/types'
 
 type LinkItem = { title: string; href: string; description?: string }
@@ -44,12 +45,15 @@ const {
 
 const date = updated ?? created
 const ogImage = `/open-graph/garden/${noteId}.png`
-const pageDescription = description || themeConfig.site.description
+// Unique per note even when frontmatter has no description (522 notes don't).
+const pageDescription =
+  description || `${title} — evergreen note from ${themeConfig.site.author}'s digital garden`
+const fullTitle = seoTitle(title)
 ---
 
-<BaseLayout title={`${title} · ${themeConfig.site.title}`} description={pageDescription} type="page">
+<BaseLayout title={fullTitle} description={pageDescription} type="page">
   <BaseHead
-    title={`${title} · ${themeConfig.site.title}`}
+    title={fullTitle}
     description={pageDescription}
     ogImage={ogImage}
     slot="head"

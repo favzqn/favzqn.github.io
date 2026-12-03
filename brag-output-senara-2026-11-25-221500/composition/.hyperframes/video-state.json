@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "historyId": "48c474fd-190f-4921-9eed-ca4a0dd409dd",
+  "currentRevision": "4e491ebc-da74-4fac-9d2f-a5ccd13388cd",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "assets/sfx/impact/impactBell_heavy_000.ogg": {
+      "hash": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/94/94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f"
+    },
+    "assets/sfx/interface/bong_001.ogg": {
+      "hash": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/d2/d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+    },
+    "assets/sfx/interface/select_008.ogg": {
+      "hash": "f703b6b1c62dae1c246a46d5c2442802588f68be2df4d17e0d65cf7e0dbfc826",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/f7/f703b6b1c62dae1c246a46d5c2442802588f68be2df4d17e0d65cf7e0dbfc826"
+    },
+    "assets/sfx/keyboard/keypress-001.wav": {
+      "hash": "7b873548c399b9aa0efbe63052fe1344c5317a9b23455b8be3523f47d434daf1",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/7b/7b873548c399b9aa0efbe63052fe1344c5317a9b23455b8be3523f47d434daf1"
+    },
+    "assets/sfx/keyboard/keypress-002.wav": {
+      "hash": "f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/f5/f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e"
+    },
+    "assets/sfx/keyboard/keypress-003.wav": {
+      "hash": "d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/d6/d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2"
+    },
+    "assets/sfx/ui/click1.ogg": {
+      "hash": "59175ac17cd49a68dd736285738441287636112a84a6f7ce0d89921bda5a5360",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/59/59175ac17cd49a68dd736285738441287636112a84a6f7ce0d89921bda5a5360"
+    },
+    "assets/sfx/ui/click2.ogg": {
+      "hash": "c394b46bc6737f7f7edfbfa3031ce621b7a43d498d456d6198364eee9cd3e306",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/c3/c394b46bc6737f7f7edfbfa3031ce621b7a43d498d456d6198364eee9cd3e306"
+    },
+    "assets/sfx/ui/switch21.ogg": {
+      "hash": "8a3fdc5d35c74ae4ce4ec75c1f85c7f5fac1a2a6ac838353b09c48c5d7888fc9",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/8a/8a3fdc5d35c74ae4ce4ec75c1f85c7f5fac1a2a6ac838353b09c48c5d7888fc9"
+    },
+    "beats/assets/music/happy-beats-business-moves-vol-10-by-ende-dot-app.mp3.json": {
+      "hash": "23b8358ac0e85f2932b0768f56a2acf7bbd560680c8c003749cb0481cc6a74d1",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/23/23b8358ac0e85f2932b0768f56a2acf7bbd560680c8c003749cb0481cc6a74d1"
+    },
+    "compositions/hook.html": {
+      "hash": "efa072164e79bff1bb2dcf4ca872d90b9f6d7ca89038b2e7f32b8c50f9c772ee",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/ef/efa072164e79bff1bb2dcf4ca872d90b9f6d7ca89038b2e7f32b8c50f9c772ee"
+    },
+    "compositions/outro.html": {
+      "hash": "6c0bb81e9b021862f49cbbda2d2440610697eb6996e5e398faf56f40c67b2319",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/6c/6c0bb81e9b021862f49cbbda2d2440610697eb6996e5e398faf56f40c67b2319"
+    },
+    "compositions/stats.html": {
+      "hash": "046e615713ca9688d0cc8ecfac30eb2a2693840797ca2ed408b1b1b4fa6c733a",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/04/046e615713ca9688d0cc8ecfac30eb2a2693840797ca2ed408b1b1b4fa6c733a"
+    },
+    "compositions/vn.html": {
+      "hash": "c230a05e06cd2e3c05df65913c63397dd8ffb63d56910f2f288ae8f9fc9916be",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/c2/c230a05e06cd2e3c05df65913c63397dd8ffb63d56910f2f288ae8f9fc9916be"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "a6e91959692ed39664a7e145620f2560e8d3f71bf6f0fd24e3b64fd832a91bb0",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/a6/a6e91959692ed39664a7e145620f2560e8d3f71bf6f0fd24e3b64fd832a91bb0"
+    },
+    "meta.json": {
+      "hash": "99b29307c08743337a0aad8c70e4a04b6a4443f8c29a90e532ef0da4ba79094b",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/99/99b29307c08743337a0aad8c70e4a04b6a4443f8c29a90e532ef0da4ba79094b"
+    },
+    "package.json": {
+      "hash": "72cc5e6db254cad0af2fddb4277f9f8baa364921046680ab838e718aa19c6643",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/72/72cc5e6db254cad0af2fddb4277f9f8baa364921046680ab838e718aa19c6643"
+    },
+    "assets/music/happy-beats-business-moves-vol-10-by-ende-dot-app.mp3": {
+      "hash": "f9912f2c962ada1e579f5ccc5a7d854d67e5e81ee96a7dd8c885a8480ae58d09",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/f9/f9912f2c962ada1e579f5ccc5a7d854d67e5e81ee96a7dd8c885a8480ae58d09"
+    },
+    "assets/sfx/ui/click3.ogg": {
+      "hash": "e3e7fc7ccd9c5cfdf77bffa05aee10d4973812076c76dc889ba2b16ea434127f",
+      "content": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/e3/e3e7fc7ccd9c5cfdf77bffa05aee10d4973812076c76dc889ba2b16ea434127f"
+    }
+  },
+  "revisions": {
+    "e541ce12-119a-403e-b06e-8a7d081b3d31": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795595514783,
+      "endedAt": 1795595514783,
+      "files": {
+        "assets/sfx/ui/click3.ogg": {
+          "before": null,
+          "after": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/e3/e3e7fc7ccd9c5cfdf77bffa05aee10d4973812076c76dc889ba2b16ea434127f"
+        }
+      }
+    },
+    "4e491ebc-da74-4fac-9d2f-a5ccd13388cd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795595636197,
+      "endedAt": 1795595636197,
+      "files": {
+        "compositions/hook.html": {
+          "before": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/ff/ffb17f9dcd12b3fb5445470f9c90b88d3cbf9d81c4d957ae798a6881309e9a12",
+          "after": "/Users/fauzanfathurrahman/.cache/hyperframes/history/48c474fd-190f-4921-9eed-ca4a0dd409dd/blobs/ef/efa072164e79bff1bb2dcf4ca872d90b9f6d7ca89038b2e7f32b8c50f9c772ee"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "4e491ebc-da74-4fac-9d2f-a5ccd13388cd",
+      "id": "668a6950-7214-4112-b665-f245eabfc2e6"
+    },
+    "revisions": {
+      "e541ce12-119a-403e-b06e-8a7d081b3d31": [
+        {
+          "id": "e70885c5-5027-4fc2-bd4c-7909fece1e8b",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795595517307,
+          "contentHash": "20f5aa8d1259c2c48d5daf643ef8b6304861a8709208a3d38330a7cd1e250bf7",
+          "revision": "e541ce12-119a-403e-b06e-8a7d081b3d31",
+          "inputFingerprint": "a1ec9e1e1c4798aed4dd836291b0601035fb4a2e14b3841c0355b382e02c9885",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "908058bc-8659-425a-9eb6-6a73d8d0a244"
+        }
+      ],
+      "4e491ebc-da74-4fac-9d2f-a5ccd13388cd": [
+        {
+          "id": "668a6950-7214-4112-b665-f245eabfc2e6",
+          "scope": "project",
+          "report": "/Users/fauzanfathurrahman/Downloads/Fauzan/Code/favzqn.github.io/brag-output-senara-2026-11-25-221500/composition/.hyperframes/artifacts/checks/668a6950-7214-4112-b665-f245eabfc2e6.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795595638739,
+          "contentHash": "8b8986cab1a1e2820c3585a7a2a53852a4814691bcde06623016035458371f63",
+          "revision": "4e491ebc-da74-4fac-9d2f-a5ccd13388cd",
+          "inputFingerprint": "0722ea155275f0122e8d0e659eb4538759db259869f12a98cc9a137dfed02d7b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "b1bdce56-848a-4c55-937e-2c0d2b51c264",
+        "scope": "project",
+        "report": "/Users/fauzanfathurrahman/Downloads/Fauzan/Code/favzqn.github.io/brag-output-senara-2026-11-25-221500/composition/.hyperframes/artifacts/checks/b1bdce56-848a-4c55-937e-2c0d2b51c264.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795595448787,
+        "contentHash": "822e88992c177d4042409755632bebcca7cf760fa9a4a408d2219351715a1d2b",
+        "revision": null,
+        "inputFingerprint": "6f0fc3986e9bef1f8c9afc938658e94ae3673c4b20bf46b13f899fcf2c271209",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "3a0082d7-87bb-4e58-8a7e-7b74f90e17df",
+        "scope": "project",
+        "report": "/Users/fauzanfathurrahman/Downloads/Fauzan/Code/favzqn.github.io/brag-output-senara-2026-11-25-221500/composition/.hyperframes/artifacts/checks/3a0082d7-87bb-4e58-8a7e-7b74f90e17df.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795595489534,
+        "contentHash": "f7992ac34c6d9d09fc0334679eedd1e8d14dda8198bee86f187c25eb34ba8596",
+        "revision": null,
+        "inputFingerprint": "6f0fc3986e9bef1f8c9afc938658e94ae3673c4b20bf46b13f899fcf2c271209",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "908058bc-8659-425a-9eb6-6a73d8d0a244",
+      "completedAt": 1795595685439,
+      "output": "/Users/fauzanfathurrahman/Downloads/Fauzan/Code/favzqn.github.io/brag-output-senara-2026-11-25-221500/brag.mp4",
+      "status": "completed",
+      "revision": "4e491ebc-da74-4fac-9d2f-a5ccd13388cd"
+    },
+    "retainedRevisions": [
+      "4e491ebc-da74-4fac-9d2f-a5ccd13388cd"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

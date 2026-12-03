@@ -1,0 +1,19 @@
+{
+  "status": "error",
+  "tier": {
+    "tier": 0,
+    "description": "No Matomo credentials",
+    "capabilities": [],
+    "missing": "Configure Matomo via extensions/matomo/install.sh to unlock organic traffic, top landing pages, device and country breakdowns, and referrer analysis. Works alongside GA4 or as a replacement."
+  },
+  "config_dir": "/Users/fauzanfathurrahman/.config/claude-seo",
+  "config_dir_exists": false,
+  "config_dir_in_git_work_tree": false,
+  "credentials": {
+    "available": false,
+    "method": "matomo_token",
+    "instance": "",
+    "site_id": null,
+    "error": "No Matomo URL configured or URL is invalid. Set MATOMO_URL environment variable or add 'matomo_url' to /Users/fauzanfathurrahman/.config/claude-seo/matomo.json. URL must start with http:// or https://."
+  }
+}

@@ -1,0 +1,230 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: hsl(240 10% 3.9%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 100px;
+      overflow: hidden;
+    }
+    #logic-left { width: 760px; }
+    #logic-expr {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 96px;
+      font-weight: 600;
+      color: hsl(0 0% 98%);
+      opacity: 0;
+      margin-bottom: 12px;
+    }
+    #logic-expr .imp { color: hsl(160 84% 39%); }
+    #logic-sub {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      letter-spacing: 0.1em;
+      color: hsl(240 5% 64.9%);
+      opacity: 0;
+      margin-bottom: 40px;
+    }
+    #logic-table {
+      background: hsl(240 6% 8%);
+      border: 1px solid hsl(240 3.7% 15.9%);
+      border-radius: 18px;
+      overflow: hidden;
+      opacity: 0;
+      width: 640px;
+    }
+    .lt-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.4fr;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      opacity: 0;
+    }
+    .lt-row > span {
+      padding: 20px 28px;
+      text-align: center;
+      border-bottom: 1px solid hsl(240 3.7% 15.9%);
+      color: hsl(0 0% 98%);
+    }
+    .lt-row.head > span {
+      color: hsl(160 84% 39%);
+      font-size: 24px;
+      letter-spacing: 0.08em;
+      background: hsl(160 84% 39% / 0.08);
+    }
+    .lt-row:last-child > span { border-bottom: none; }
+    .lt-row .res { color: hsl(160 84% 60%); font-weight: 600; }
+    #logic-steps {
+      margin-top: 34px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      color: hsl(240 5% 64.9%);
+      opacity: 0;
+    }
+    #logic-steps .n { color: hsl(160 84% 39%); font-weight: 600; }
+    #logic-tree {
+      opacity: 0;
+      background: hsl(240 6% 8%);
+      border: 1px solid hsl(240 3.7% 15.9%);
+      border-radius: 18px;
+      padding: 40px;
+    }
+    #logic-tree .tl-cap {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      letter-spacing: 0.1em;
+      color: hsl(160 84% 39%);
+      text-transform: uppercase;
+      margin-bottom: 26px;
+    }
+    .tree-node {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      color: hsl(0 0% 98%);
+      background: hsl(240 4.8% 15.9%);
+      border: 1px solid hsl(240 3.7% 15.9%);
+      border-radius: 12px;
+      padding: 14px 26px;
+      display: inline-block;
+      opacity: 0;
+    }
+    .tree-node.op {
+      background: hsl(160 84% 39% / 0.18);
+      border-color: hsl(160 84% 39%);
+      color: hsl(160 84% 65%);
+    }
+    .tree-link {
+      width: 2px;
+      height: 44px;
+      background: hsl(240 3.7% 25%);
+      margin: 0 auto;
+      transform-origin: top;
+    }
+    .tree-branch {
+      display: flex;
+      gap: 60px;
+      justify-content: center;
+      align-items: flex-start;
+    }
+    .tree-col { display: flex; flex-direction: column; align-items: center; }
+  </style>
+  <div id="root" data-composition-id="logic" data-width="1920" data-height="1080">
+    <div id="logic-left">
+      <div id="logic-expr" class="clip" data-start="0.3" data-duration="4.1">
+        p <span class="imp">→</span> q
+      </div>
+      <div id="logic-sub" class="clip" data-start="0.5" data-duration="3.9">
+        LOGIC · TRUTH TABLE · STEP-BY-STEP
+      </div>
+      <div id="logic-table" class="clip" data-start="0.8" data-duration="3.6">
+        <div class="lt-row head" id="ltr-h"><span>p</span><span>q</span><span>p → q</span></div>
+        <div class="lt-row" id="ltr-1"><span>T</span><span>T</span><span class="res">T</span></div>
+        <div class="lt-row" id="ltr-2"><span>T</span><span>F</span><span class="res">F</span></div>
+        <div class="lt-row" id="ltr-3"><span>F</span><span>T</span><span class="res">T</span></div>
+        <div class="lt-row" id="ltr-4"><span>F</span><span>F</span><span class="res">T</span></div>
+      </div>
+      <div id="logic-steps" class="clip" data-start="1.4" data-duration="3">
+        evaluated <span class="n" id="step-n">0</span> / 4 rows
+      </div>
+    </div>
+    <div id="logic-tree" class="clip" data-start="1.8" data-duration="2.6">
+      <div class="tl-cap">expression tree</div>
+      <div class="tree-col">
+        <div class="tree-node op" id="tn-root">→</div>
+        <div class="tree-link" id="tl-1"></div>
+        <div class="tree-branch">
+          <div class="tree-col">
+            <div class="tree-node" id="tn-p">p</div>
+          </div>
+          <div class="tree-col">
+            <div class="tree-node" id="tn-q">q</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#logic-expr",
+      { opacity: 0, y: 26 },
+      { opacity: 1, y: 0, duration: 0.55, ease: "power4.out" },
+      0.3
+    );
+    tl.fromTo("#logic-sub", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.5);
+    tl.fromTo(
+      "#logic-table",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.55, ease: "power4.out" },
+      0.8
+    );
+    tl.fromTo("#ltr-h", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power3.out" }, 1.1);
+    tl.fromTo(
+      "#ltr-1",
+      { opacity: 0, x: -18 },
+      { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" },
+      1.4
+    );
+    tl.fromTo(
+      "#ltr-2",
+      { opacity: 0, x: -18 },
+      { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" },
+      1.9
+    );
+    tl.fromTo(
+      "#ltr-3",
+      { opacity: 0, x: -18 },
+      { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" },
+      2.4
+    );
+    tl.fromTo(
+      "#ltr-4",
+      { opacity: 0, x: -18 },
+      { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" },
+      2.9
+    );
+    tl.fromTo("#logic-steps", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 1.4);
+    const stepProxy = { v: 0 };
+    tl.to(
+      stepProxy,
+      {
+        v: 4,
+        duration: 1.5,
+        ease: "none",
+        onUpdate: () => {
+          document.getElementById("step-n").textContent = String(Math.round(stepProxy.v));
+        },
+      },
+      1.4
+    );
+    tl.fromTo(
+      "#logic-tree",
+      { opacity: 0, x: 40 },
+      { opacity: 1, x: 0, duration: 0.55, ease: "power4.out" },
+      1.8
+    );
+    tl.fromTo(
+      "#tn-root",
+      { opacity: 0, scale: 0.7 },
+      { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.5)", transformOrigin: "center" },
+      2.2
+    );
+    tl.fromTo("#tl-1", { scaleY: 0 }, { scaleY: 1, duration: 0.3, ease: "power2.out" }, 2.5);
+    tl.fromTo(
+      "#tn-p",
+      { opacity: 0, y: -12 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      2.75
+    );
+    tl.fromTo(
+      "#tn-q",
+      { opacity: 0, y: -12 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      2.9
+    );
+    window.__timelines["logic"] = tl;
+  </script>
+</template>

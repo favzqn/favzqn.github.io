@@ -1,0 +1,50 @@
+[
+ {
+  "active": "a:Fauzan Fathurrahman",
+  "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+  "boxShadow": "none",
+  "w": 160,
+  "h": 28,
+  "visible": true
+ },
+ {
+  "active": "a:Hire Me",
+  "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+  "boxShadow": "none",
+  "w": 46,
+  "h": 23,
+  "visible": true
+ },
+ {
+  "active": "a:Projects",
+  "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+  "boxShadow": "none",
+  "w": 48,
+  "h": 23,
+  "visible": true
+ },
+ {
+  "active": "a:Experience",
+  "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+  "boxShadow": "none",
+  "w": 67,
+  "h": 23,
+  "visible": true
+ },
+ {
+  "active": "a:Blog",
+  "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+  "boxShadow": "none",
+  "w": 27,
+  "h": 23,
+  "visible": true
+ },
+ {
+  "active": "a:Garden",
+  "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+  "boxShadow": "none",
+  "w": 44,
+  "h": 23,
+  "visible": true
+ }
+]

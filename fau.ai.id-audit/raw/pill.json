@@ -1,0 +1,62 @@
+{
+ "mobile": {
+  "pill": {
+   "text": "Open to full-time roles \u00b7 selective freelance",
+   "w": 335,
+   "h": 60,
+   "top": 132,
+   "href": "/hire",
+   "visibleATF": true,
+   "fs": "13px",
+   "role": null
+  },
+  "heroBtns": [
+   {
+    "t": "hire me",
+    "top": 1496,
+    "h": 19
+   },
+   {
+    "t": "Hire me",
+    "top": 1920,
+    "h": 38
+   },
+   {
+    "t": "Resume \u2197",
+    "top": 1965,
+    "h": 38
+   }
+  ],
+  "vh": 812
+ },
+ "desktop": {
+  "pill": {
+   "text": "Open to full-time roles \u00b7 selective freelance",
+   "w": 672,
+   "h": 38,
+   "top": 119,
+   "href": "/hire",
+   "visibleATF": true,
+   "fs": "13px",
+   "role": null
+  },
+  "heroBtns": [
+   {
+    "t": "hire me",
+    "top": 974,
+    "h": 19
+   },
+   {
+    "t": "Hire me",
+    "top": 1290,
+    "h": 38
+   },
+   {
+    "t": "Resume \u2197",
+    "top": 1290,
+    "h": 38
+   }
+  ],
+  "vh": 1080
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "w320": {
+  "vw": 320,
+  "scrollW": 320,
+  "hScroll": false,
+  "navLinks": [
+   {
+    "t": "Fauzan Fathurrahman",
+    "l": 20,
+    "r": 180,
+    "h": 28,
+    "w": 160
+   },
+   {
+    "t": "Hire Me",
+    "l": 20,
+    "r": 66,
+    "h": 23,
+    "w": 46
+   },
+   {
+    "t": "Projects",
+    "l": 78,
+    "r": 127,
+    "h": 23,
+    "w": 48
+   },
+   {
+    "t": "Experience",
+    "l": 139,
+    "r": 205,
+    "h": 23,
+    "w": 67
+   },
+   {
+    "t": "Blog",
+    "l": 217,
+    "r": 244,
+    "h": 23,
+    "w": 27
+   },
+   {
+    "t": "Garden",
+    "l": 256,
+    "r": 299,
+    "h": 23,
+    "w": 44
+   }
+  ],
+  "overflowers": [],
+  "focusStyle": {
+   "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+   "boxShadow": "none"
+  },
+  "baseFont": "15px"
+ },
+ "w768": {
+  "vw": 768,
+  "scrollW": 768,
+  "hScroll": false,
+  "navLinks": [
+   {
+    "t": "Fauzan Fathurrahman",
+    "l": 44,
+    "r": 219,
+    "h": 31,
+    "w": 175
+   },
+   {
+    "t": "Hire Me",
+    "l": 396,
+    "r": 445,
+    "h": 24,
+    "w": 48
+   },
+   {
+    "t": "Projects",
+    "l": 457,
+    "r": 507,
+    "h": 24,
+    "w": 51
+   },
+   {
+    "t": "Experience",
+    "l": 519,
+    "r": 590,
+    "h": 24,
+    "w": 70
+   },
+   {
+    "t": "Blog",
+    "l": 602,
+    "r": 629,
+    "h": 24,
+    "w": 28
+   },
+   {
+    "t": "Garden",
+    "l": 641,
+    "r": 687,
+    "h": 24,
+    "w": 46
+   }
+  ],
+  "overflowers": [],
+  "focusStyle": {
+   "outline": "solid 2px rgba(45, 33, 20, 0.28)",
+   "boxShadow": "none"
+  },
+  "baseFont": "15px"
+ }
+}

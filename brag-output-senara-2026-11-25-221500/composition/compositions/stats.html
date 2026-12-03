@@ -1,0 +1,108 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 44px;
+      overflow: hidden;
+    }
+    #st-title {
+      font-size: 54px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #0f172a;
+      opacity: 0;
+    }
+    #st-row {
+      display: flex;
+      gap: 40px;
+    }
+    .st-card {
+      width: 420px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 48px 40px;
+      text-align: center;
+      opacity: 0;
+      box-shadow: 0 2px 10px rgb(15 23 42 / 0.05);
+    }
+    .st-num {
+      font-size: 110px;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: #4f46e5;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+    .st-label {
+      margin-top: 18px;
+      font-size: 30px;
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .st-sub {
+      margin-top: 10px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      color: #64748b;
+    }
+    #st-foot {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      letter-spacing: 0.1em;
+      color: #64748b;
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="stats" data-width="1920" data-height="1080">
+    <div id="st-title" class="clip" data-start="0.3" data-duration="4.1">Small site. Real reach.</div>
+    <div id="st-row">
+      <div class="st-card" id="stc-1">
+        <div class="st-num">6</div>
+        <div class="st-label">story worlds</div>
+        <div class="st-sub">mental health · money · more</div>
+      </div>
+      <div class="st-card" id="stc-2">
+        <div class="st-num">3</div>
+        <div class="st-label">languages</div>
+        <div class="st-sub">id · en · ja</div>
+      </div>
+      <div class="st-card" id="stc-3">
+        <div class="st-num">0</div>
+        <div class="st-label">servers needed</div>
+        <div class="st-sub">static · offline-ready</div>
+      </div>
+    </div>
+    <div id="st-foot" class="clip" data-start="2.2" data-duration="2.2">no sign-up · no payment · MIT licensed</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#st-title",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" },
+      0.3
+    );
+    ["#stc-1", "#stc-2", "#stc-3"].forEach((sel, i) => {
+      tl.fromTo(
+        sel,
+        { opacity: 0, y: 34, scale: 0.96 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "power4.out", transformOrigin: "center" },
+        0.6 + i * 0.6
+      );
+    });
+    tl.fromTo(
+      "#st-foot",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.45 },
+      2.2
+    );
+    window.__timelines["stats"] = tl;
+  </script>
+</template>

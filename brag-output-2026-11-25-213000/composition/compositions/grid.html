@@ -1,0 +1,169 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: hsl(240 10% 3.9%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #grid-heading {
+      font-size: 54px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: hsl(0 0% 98%);
+      margin-bottom: 14px;
+      opacity: 0;
+    }
+    #grid-sub {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      color: hsl(160 84% 39%);
+      margin-bottom: 48px;
+      opacity: 0;
+      letter-spacing: 0.08em;
+    }
+    #grid-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 380px);
+      gap: 26px;
+    }
+    .g-card {
+      background: hsl(240 6% 8%);
+      border: 1px solid hsl(240 3.7% 15.9%);
+      border-radius: 16px;
+      padding: 26px 28px;
+      opacity: 0;
+    }
+    .g-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: hsl(160 84% 39% / 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .g-card-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: hsl(160 84% 39%);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .g-card h3 {
+      font-size: 27px;
+      font-weight: 600;
+      color: hsl(0 0% 98%);
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+    .g-card p {
+      font-size: 18px;
+      line-height: 1.45;
+      color: hsl(240 5% 64.9%);
+    }
+    .g-card.wide {
+      grid-column: span 2;
+    }
+  </style>
+  <div id="root" data-composition-id="grid" data-width="1920" data-height="1080">
+    <h2 id="grid-heading" class="clip" data-start="0.2" data-duration="4.2">
+      One lab. Eleven modules.
+    </h2>
+    <p id="grid-sub" class="clip" data-start="0.45" data-duration="3.95">
+      favzqn.github.io/axiomara
+    </p>
+    <div id="grid-cards">
+      <div class="g-card" id="gc-1">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg></div>
+        <h3>Set Theory</h3>
+        <p>Venn diagrams, union, intersection, power sets.</p>
+      </div>
+      <div class="g-card" id="gc-2">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg></div>
+        <h3>Logic</h3>
+        <p>Truth tables with step-by-step evaluation.</p>
+      </div>
+      <div class="g-card" id="gc-3">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></div>
+        <h3>Boolean Algebra</h3>
+        <p>Karnaugh maps, De Morgan's, logic circuits.</p>
+      </div>
+      <div class="g-card" id="gc-4">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><path d="M6 18c0-6 4-12 6-12s6 6 6 12"/><path d="M4 18h16"/></svg></div>
+        <h3>Combinatorics</h3>
+        <p>Pascal's triangle, permutations, counting.</p>
+      </div>
+      <div class="g-card" id="gc-5">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 8l8 8"/></svg></div>
+        <h3>Relations</h3>
+        <p>Reflexive, symmetric, transitive — as graphs.</p>
+      </div>
+      <div class="g-card" id="gc-6">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><path d="M4 12h6m0 0l-3-3m3 3l-3 3"/><path d="M14 6h6m0 0l-3-3m3 3l-3 3" transform="translate(0 6)"/></svg></div>
+        <h3>Functions</h3>
+        <p>Injective, surjective, bijective mapping diagrams.</p>
+      </div>
+      <div class="g-card" id="gc-7">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><path d="M5 19V9m7 10V5m7 14v-7"/></svg></div>
+        <h3>Induction</h3>
+        <p>Base case to inductive step, animated.</p>
+      </div>
+      <div class="g-card" id="gc-8">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v5H4zM4 13h16v5H4z"/></svg></div>
+        <h3>Pigeonhole</h3>
+        <p>If more items than containers, something gives.</p>
+      </div>
+      <div class="g-card" id="gc-9">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16"/></svg></div>
+        <h3>Inclusion-Exclusion</h3>
+        <p>Add singles, subtract pairs, add triples.</p>
+      </div>
+      <div class="g-card" id="gc-10">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><path d="M4 16c4 0 4-8 8-8s4 8 8 8"/></svg></div>
+        <h3>Recurrence Relations</h3>
+        <p>Fibonacci, characteristic equations, Hanoi.</p>
+      </div>
+      <div class="g-card wide" id="gc-11">
+        <div class="g-card-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8 8.5l3 6M16 8.5l-3 6M8.5 7h7"/></svg></div>
+        <h3>Graph Algorithms</h3>
+        <p>Dijkstra, Prim, Kruskal, BFS, DFS with a live graph editor.</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#grid-heading",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" },
+      0.2
+    );
+    tl.fromTo(
+      "#grid-sub",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.4, ease: "power3.out" },
+      0.45
+    );
+    tl.fromTo(
+      ".g-card",
+      { opacity: 0, y: 28 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.55,
+        stagger: 0.16,
+        ease: "power4.out",
+      },
+      0.6
+    );
+    window.__timelines["grid"] = tl;
+  </script>
+</template>

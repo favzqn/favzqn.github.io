@@ -1,0 +1,709 @@
+{
+ "mobile": {
+  "vw": 375,
+  "vh": 812,
+  "scrollW": 375,
+  "hScroll": false,
+  "baseFont": "15px",
+  "targets": [
+   {
+    "tag": "a",
+    "text": "Hire Me",
+    "w": 46,
+    "h": 23,
+    "top": 85,
+    "left": 20,
+    "visible": true,
+    "inATF": true,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Projects",
+    "w": 48,
+    "h": 23,
+    "top": 85,
+    "left": 78,
+    "visible": true,
+    "inATF": true,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Experience",
+    "w": 67,
+    "h": 23,
+    "top": 85,
+    "left": 139,
+    "visible": true,
+    "inATF": true,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Blog",
+    "w": 27,
+    "h": 23,
+    "top": 85,
+    "left": 217,
+    "visible": true,
+    "inATF": true,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Garden",
+    "w": 44,
+    "h": 23,
+    "top": 85,
+    "left": 256,
+    "visible": true,
+    "inATF": true,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Tokopedia",
+    "w": 71,
+    "h": 19,
+    "top": 1350,
+    "left": 244,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "Shopee",
+    "w": 52,
+    "h": 19,
+    "top": 1376,
+    "left": 20,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "LinkedIn",
+    "w": 57,
+    "h": 19,
+    "top": 1470,
+    "left": 99,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "GitHub",
+    "w": 47,
+    "h": 19,
+    "top": 1470,
+    "left": 164,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "email",
+    "w": 36,
+    "h": 19,
+    "top": 1470,
+    "left": 237,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "experience",
+    "w": 76,
+    "h": 19,
+    "top": 1496,
+    "left": 20,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "projects",
+    "w": 55,
+    "h": 19,
+    "top": 1496,
+    "left": 103,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "hire me",
+    "w": 50,
+    "h": 19,
+    "top": 1496,
+    "left": 184,
+    "visible": false,
+    "inATF": false,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "Akshay Harti",
+    "w": 76,
+    "h": 16,
+    "top": 2544,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Panji Indrajit",
+    "w": 72,
+    "h": 16,
+    "top": 2937,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "John Muskus",
+    "w": 80,
+    "h": 16,
+    "top": 3206,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Jazor (Jiehao) He",
+    "w": 105,
+    "h": 16,
+    "top": 3513,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Andrew Christian",
+    "w": 102,
+    "h": 16,
+    "top": 3820,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Ainul Fitriyah",
+    "w": 77,
+    "h": 16,
+    "top": 4136,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Mugia Nurul Matin",
+    "w": 109,
+    "h": 16,
+    "top": 4379,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Terry Djony",
+    "w": 69,
+    "h": 16,
+    "top": 4568,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Mary Joy Esclamado",
+    "w": 124,
+    "h": 16,
+    "top": 4786,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Putri Dewi Purnamasari",
+    "w": 139,
+    "h": 16,
+    "top": 5042,
+    "left": 86,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Resume",
+    "w": 47,
+    "h": 23,
+    "top": 5175,
+    "left": 20,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Astro",
+    "w": 31,
+    "h": 16,
+    "top": 5178,
+    "left": 157,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Chiri",
+    "w": 27,
+    "h": 16,
+    "top": 5178,
+    "left": 202,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   }
+  ],
+  "h1": {
+   "text": "I build software products, backend systems, and developer tools",
+   "top": 216,
+   "bottom": 325,
+   "visibleATF": true,
+   "fs": "28px"
+  },
+  "ctas": [
+   {
+    "text": "Hire Me",
+    "top": 85,
+    "bottom": 107,
+    "visibleATF": true,
+    "w": 46,
+    "h": 23
+   },
+   {
+    "text": "Projects",
+    "top": 85,
+    "bottom": 107,
+    "visibleATF": true,
+    "w": 48,
+    "h": 23
+   },
+   {
+    "text": "email",
+    "top": 1470,
+    "bottom": 1489,
+    "visibleATF": false,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "text": "projects",
+    "top": 1496,
+    "bottom": 1515,
+    "visibleATF": false,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "text": "hire me",
+    "top": 1496,
+    "bottom": 1515,
+    "visibleATF": false,
+    "w": 50,
+    "h": 19
+   },
+   {
+    "text": "Hire me",
+    "top": 1920,
+    "bottom": 1957,
+    "visibleATF": false,
+    "w": 82,
+    "h": 38
+   },
+   {
+    "text": "Resume \u2197",
+    "top": 1965,
+    "bottom": 2003,
+    "visibleATF": false,
+    "w": 89,
+    "h": 38
+   },
+   {
+    "text": "Resume",
+    "top": 5175,
+    "bottom": 5198,
+    "visibleATF": false,
+    "w": 47,
+    "h": 23
+   }
+  ],
+  "smallText": [],
+  "focusables": 36
+ },
+ "desktop": {
+  "vw": 1920,
+  "vh": 1080,
+  "scrollW": 1920,
+  "hScroll": false,
+  "baseFont": "15px",
+  "targets": [
+   {
+    "tag": "button",
+    "text": "\u2318K",
+    "w": 30,
+    "h": 23,
+    "top": 60,
+    "left": 1221,
+    "visible": true,
+    "inATF": true,
+    "fs": 11.2
+   },
+   {
+    "tag": "a",
+    "text": "Tokopedia",
+    "w": 71,
+    "h": 19,
+    "top": 880,
+    "left": 1158,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "Shopee",
+    "w": 52,
+    "h": 19,
+    "top": 906,
+    "left": 624,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "LinkedIn",
+    "w": 57,
+    "h": 19,
+    "top": 974,
+    "left": 703,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "GitHub",
+    "w": 47,
+    "h": 19,
+    "top": 974,
+    "left": 768,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "email",
+    "w": 36,
+    "h": 19,
+    "top": 974,
+    "left": 841,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "experience",
+    "w": 76,
+    "h": 19,
+    "top": 974,
+    "left": 939,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "projects",
+    "w": 55,
+    "h": 19,
+    "top": 974,
+    "left": 1023,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "hire me",
+    "w": 50,
+    "h": 19,
+    "top": 974,
+    "left": 1103,
+    "visible": true,
+    "inATF": true,
+    "fs": 15
+   },
+   {
+    "tag": "a",
+    "text": "Akshay Harti",
+    "w": 76,
+    "h": 16,
+    "top": 1675,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Panji Indrajit",
+    "w": 72,
+    "h": 16,
+    "top": 1902,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "John Muskus",
+    "w": 80,
+    "h": 16,
+    "top": 2078,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Jazor (Jiehao) He",
+    "w": 105,
+    "h": 16,
+    "top": 2254,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Andrew Christian",
+    "w": 102,
+    "h": 16,
+    "top": 2455,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Ainul Fitriyah",
+    "w": 77,
+    "h": 16,
+    "top": 2631,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Mugia Nurul Matin",
+    "w": 109,
+    "h": 16,
+    "top": 2782,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Terry Djony",
+    "w": 69,
+    "h": 16,
+    "top": 2907,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Mary Joy Esclamado",
+    "w": 124,
+    "h": 16,
+    "top": 3057,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Putri Dewi Purnamasari",
+    "w": 139,
+    "h": 16,
+    "top": 3233,
+    "left": 690,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Resume",
+    "w": 47,
+    "h": 23,
+    "top": 3327,
+    "left": 1087,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Astro",
+    "w": 31,
+    "h": 16,
+    "top": 3330,
+    "left": 1223,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   },
+   {
+    "tag": "a",
+    "text": "Chiri",
+    "w": 27,
+    "h": 16,
+    "top": 3330,
+    "left": 1269,
+    "visible": false,
+    "inATF": false,
+    "fs": 13
+   }
+  ],
+  "h1": {
+   "text": "I build software products, backend systems, and developer tools",
+   "top": 180,
+   "bottom": 284,
+   "visibleATF": true,
+   "fs": "40px"
+  },
+  "ctas": [
+   {
+    "text": "Hire Me",
+    "top": 58,
+    "bottom": 85,
+    "visibleATF": true,
+    "w": 53,
+    "h": 26
+   },
+   {
+    "text": "Projects",
+    "top": 58,
+    "bottom": 85,
+    "visibleATF": true,
+    "w": 56,
+    "h": 26
+   },
+   {
+    "text": "email",
+    "top": 974,
+    "bottom": 993,
+    "visibleATF": true,
+    "w": 36,
+    "h": 19
+   },
+   {
+    "text": "projects",
+    "top": 974,
+    "bottom": 993,
+    "visibleATF": true,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "text": "hire me",
+    "top": 974,
+    "bottom": 993,
+    "visibleATF": true,
+    "w": 50,
+    "h": 19
+   },
+   {
+    "text": "Hire me",
+    "top": 1290,
+    "bottom": 1328,
+    "visibleATF": false,
+    "w": 82,
+    "h": 38
+   },
+   {
+    "text": "Resume \u2197",
+    "top": 1290,
+    "bottom": 1328,
+    "visibleATF": false,
+    "w": 89,
+    "h": 38
+   },
+   {
+    "text": "Resume",
+    "top": 3327,
+    "bottom": 3350,
+    "visibleATF": false,
+    "w": 47,
+    "h": 23
+   }
+  ],
+  "smallText": [
+   {
+    "tag": "button",
+    "fs": 11.2,
+    "text": "\u2318K"
+   },
+   {
+    "tag": "span",
+    "fs": 11.2,
+    "text": "\u2318K"
+   }
+  ],
+  "focusables": 36
+ }
+}

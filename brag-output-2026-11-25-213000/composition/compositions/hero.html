@@ -1,0 +1,133 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: hsl(240 10% 3.9%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #hero-venn {
+      position: absolute;
+      top: 140px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0.9;
+    }
+    #hero-title {
+      margin-top: 340px;
+      font-size: 132px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: hsl(0 0% 98%);
+      opacity: 0;
+    }
+    #hero-sub {
+      margin-top: 18px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: hsl(160 84% 39%);
+      white-space: nowrap;
+    }
+    #hero-sub span { opacity: 0; }
+    #hero-tag {
+      margin-top: 34px;
+      font-size: 30px;
+      font-weight: 400;
+      color: hsl(240 5% 64.9%);
+      opacity: 0;
+      text-align: center;
+      max-width: 1200px;
+      line-height: 1.4;
+    }
+    .venn-circle {
+      fill: none;
+      stroke: hsl(160 84% 39%);
+      stroke-width: 5;
+      stroke-dasharray: 880;
+      stroke-dashoffset: 880;
+    }
+    #venn-inter {
+      fill: hsl(160 84% 39%);
+      opacity: 0;
+    }
+    .venn-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 36px;
+      fill: hsl(0 0% 98%);
+      opacity: 0;
+    }
+  </style>
+  <div id="root" data-composition-id="hero" data-width="1920" data-height="1080">
+    <svg id="hero-venn" width="640" height="420" viewBox="0 0 640 420" data-layout-ignore>
+      <circle id="venn-a" class="venn-circle" cx="250" cy="210" r="140" />
+      <circle id="venn-b" class="venn-circle" cx="390" cy="210" r="140" />
+      <path
+        id="venn-inter"
+        d="M320 111.6 A140 140 0 0 1 320 308.4 A140 140 0 0 1 320 111.6 Z"
+      />
+      <text id="venn-label-a" class="venn-label" x="175" y="222">A</text>
+      <text id="venn-label-b" class="venn-label" x="450" y="222">B</text>
+    </svg>
+    <h1 id="hero-title" class="clip" data-start="1.2" data-duration="3.2">Axiomara</h1>
+    <p id="hero-sub" class="clip" data-start="1.9" data-duration="2.5">
+      <span>D</span><span>i</span><span>s</span><span>c</span><span>r</span><span>e</span><span>t</span><span>e</span><span>&nbsp;</span><span>M</span><span>a</span><span>t</span><span>h</span><span>e</span><span>m</span><span>a</span><span>t</span><span>i</span><span>c</span><span>s</span><span>&nbsp;</span><span>S</span><span>i</span><span>m</span><span>u</span><span>l</span><span>a</span><span>t</span><span>o</span><span>r</span>
+    </p>
+    <p id="hero-tag" class="clip" data-start="2.9" data-duration="1.5">
+      A virtual math laboratory where abstract concepts become interactive experiences.
+    </p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#venn-a",
+      { strokeDashoffset: 880 },
+      { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut" },
+      0.35
+    );
+    tl.fromTo(
+      "#venn-b",
+      { strokeDashoffset: 880 },
+      { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut" },
+      0.7
+    );
+    tl.fromTo("#venn-inter", { opacity: 0 }, { opacity: 0.28, duration: 0.5, ease: "power2.out" }, 1.5);
+    tl.fromTo(
+      "#venn-label-a",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.3, ease: "power4.out" },
+      1.1
+    );
+    tl.fromTo(
+      "#venn-label-b",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.3, ease: "power4.out" },
+      1.45
+    );
+    tl.fromTo(
+      "#hero-title",
+      { opacity: 0, filter: "blur(10px)", y: 24 },
+      { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.55, ease: "power4.out" },
+      1.2
+    );
+    tl.fromTo(
+      "#hero-sub span",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.05, stagger: 0.03, ease: "none" },
+      1.9
+    );
+    tl.fromTo(
+      "#hero-tag",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" },
+      2.9
+    );
+    tl.to("#hero-venn", { opacity: 0.35, duration: 0.8, ease: "power2.inOut" }, 1.9);
+    window.__timelines["hero"] = tl;
+  </script>
+</template>

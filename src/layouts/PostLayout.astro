@@ -18,34 +18,37 @@ import CopyCode from '@/components/ui/CopyCode.astro'
 import BaseLayout from '@/layouts/BaseLayout.astro'
 import Header from '@/components/layout/Header.astro'
 import StructuredData from '@/components/seo/StructuredData.astro'
+import { seoTitle } from '@/utils/seo'
 
 import { themeConfig } from '@/config'
 
 type RelatedItem = { title: string; href: string; description: string }
 type Props = PostLayoutProps & { related?: RelatedItem[]; relatedNotes?: RelatedItem[] }
 
-const { title, pubDate, readingTime, toc, lang, related = [], relatedNotes = [] } = Astro.props
+const { title, description, pubDate, readingTime, toc, lang, related = [], relatedNotes = [] } = Astro.props
 
 const postSlug = Astro.url.pathname.split('/').filter(Boolean).pop() || ''
 const ogImage = `/open-graph/${postSlug}.png`
+const pageDescription = description || themeConfig.site.description
+const fullTitle = seoTitle(title)
 ---
 
 <BaseLayout
-  title={`${title} · ${themeConfig.site.title}`}
-  description={themeConfig.site.description}
+  title={fullTitle}
+  description={pageDescription}
   type="post"
   lang={lang}
 >
   <BaseHead
-    title={`${title} · ${themeConfig.site.title}`}
-    description={themeConfig.site.description}
+    title={fullTitle}
+    description={pageDescription}
     ogImage={ogImage}
     slot="head"
   />
   <StructuredData 
     type="article" 
     title={title}
-    description={themeConfig.site.description}
+    description={description}
     image={ogImage}
     datePublished={pubDate}
     dateModified={pubDate}

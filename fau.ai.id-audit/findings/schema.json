@@ -1,0 +1,92 @@
+[
+  {
+    "title": "BreadcrumbList item URLs malformed (double slash, missing trailing slash)",
+    "severity": "high",
+    "description": "99 pages emit BreadcrumbList where item URLs read https://fau.ai.id//<segment> (e.g. https://fau.ai.id//experience) instead of canonical https://fau.ai.id/experience/. Live-confirmed on /experience and /ai-role-based-insights; 195 of 408 JSON-LD blocks in dist/ affected. Root cause: src/components/seo/StructuredData.astro L71-79 concatenates onto siteUrl that already ends with '/'. Breadcrumb name also derived from slug with poor casing ('Ai role based insights').",
+    "recommendation": "Fix StructuredData.astro breadcrumb builder: strip trailing slash from siteUrl (or use new URL(path, siteUrl)) so item matches canonical; take ListItem name from page title prop instead of slug transform. Reference shape: fixes/02-breadcrumb-fixed-example.jsonld.",
+    "effort": "low",
+    "surface": "sitewide (99/100 crawled pages)",
+    "verify_check": "Re-fetch any subpage JSON-LD; assert no 'fau.ai.id//' appears and breadcrumb item equals page canonical URL."
+  },
+  {
+    "title": "BlogPosting.description uses site-wide description on all 16 posts",
+    "severity": "medium",
+    "description": "All 16 BlogPosting blocks carry the homepage meta description as description (live-confirmed on /ai-role-based-insights), duplicating content and giving search engines no post-specific summary. StructuredData.astro L42 receives whatever caller passes; callers pass site description or nothing.",
+    "recommendation": "Pass per-post excerpt/summary to StructuredData article branch; omit description prop when no excerpt exists rather than falling back to site description. Verified-facts placeholder: fixes/03-blogposting-schema.jsonld (description omitted pending excerpt data).",
+    "effort": "low",
+    "surface": "16 blog/post pages",
+    "verify_check": "For each post URL, assert BlogPosting.description equals that post's meta description, not the site description."
+  },
+  {
+    "title": "No standalone Person/ProfilePage entity on any page",
+    "severity": "medium",
+    "description": "Person exists only nested inside WebSite.author (and BlogPosting author/publisher). No top-level Person or ProfilePage node anywhere in 100 crawled pages, weakening entity disambiguation for the site owner.",
+    "recommendation": "Add fixes/01-person-schema.jsonld (ProfilePage + Person with verified sameAs and knowsAbout) to homepage <head>. Generated with schema_generate.py profile from verified homepage facts only.",
+    "effort": "low",
+    "surface": "homepage https://fau.ai.id/",
+    "verify_check": "Fetch homepage; assert a JSON-LD block with @type ProfilePage whose mainEntity.sameAs contains https://github.com/favzqn."
+  },
+  {
+    "title": "WebSite.image varies per page while WebSite.url stays homepage",
+    "severity": "low",
+    "description": "WebSite block repeats on every page but its image field is the current page's OG image (e.g. /open-graph/experience.png on /experience), so the same WebSite entity claims different images sitewide.",
+    "recommendation": "Pin WebSite.image to one site-level asset (https://fau.ai.id/open-graph/home.png) in StructuredData.astro website branch; keep page OG image out of WebSite.",
+    "effort": "low",
+    "surface": "sitewide",
+    "verify_check": "Compare WebSite.image across 3 page fetches; assert identical value."
+  },
+  {
+    "title": "WebSite repeated per page instead of WebPage node",
+    "severity": "low",
+    "description": "Every page emits the same homepage-scoped WebSite node (url always https://fau.ai.id/). No per-page WebPage node exists; BreadcrumbList and BlogPosting are the only page-specific types.",
+    "recommendation": "Optional: emit WebSite once (homepage) and a lightweight WebPage node (url, name, isPartOf) on inner pages. Lower priority than breadcrumb and description fixes.",
+    "effort": "medium",
+    "surface": "sitewide",
+    "verify_check": "Fetch inner page; assert presence of @type WebPage with @id equal to page canonical."
+  },
+  {
+    "title": "BlogPosting.dateModified always equals datePublished",
+    "severity": "low",
+    "description": "StructuredData.astro L44 falls back dateModified to datePublished, so no post ever advertises an actual modification date. Not a validation failure (both ISO 8601, both present) but loses a recommended-property signal.",
+    "recommendation": "Wire real last-modified date from content collection frontmatter/build mtime when available; keep current fallback when not.",
+    "effort": "low",
+    "surface": "16 blog/post pages",
+    "verify_check": "For an edited post, assert dateModified > datePublished in JSON-LD."
+  },
+  {
+    "title": "Homepage testimonials carry no Review markup",
+    "severity": "info",
+    "description": "Homepage shows a 'What they said' testimonial section, but no Review/AggregateRating schema exists anywhere. Google review rich results are restricted to limited types and reviewer identities/ratings could not be verified from corpus, so nothing was emitted.",
+    "recommendation": "No action unless reviewer full names + ratings are confirmed by site owner and AI/GEO value is accepted as unconfirmed. See unconfirmed_facts entry.",
+    "effort": "medium",
+    "surface": "homepage",
+    "verify_check": "If implemented: assert each Review node has itemReviewed, author, and no invented ratingValue."
+  },
+  {
+    "title": "Deprecated schema types absent — pass on types/context",
+    "severity": "info",
+    "description": "No HowTo, SpecialAnnouncement, FAQPage, CourseInfo found. All blocks use https://schema.org context, absolute URLs (except the breadcrumb bug above), valid @type values, ISO 8601 dates. JSON-LD only; no Microdata/RDFa. One schema-less URL (/cdn-cgi/l/email-protection) is a Cloudflare artifact, ignore.",
+    "recommendation": "None. Keep JSON-LD-only posture.",
+    "effort": "none",
+    "surface": "sitewide",
+    "verify_check": "Crawl re-run: schema_types counts stay free of deprecated types."
+  },
+  {
+    "title": "unconfirmed_facts",
+    "severity": "info",
+    "description": "TO CONFIRM values deliberately omitted from fixes/*.jsonld per verified-facts gate.",
+    "recommendation": "Confirm before adding: jobTitle (homepage says open to roles; last title Senior Software Engineer in Test at FrankieOne is past), worksFor/current employer (none current), Person portrait image URL (none verified), per-post BlogPosting.description excerpts (not in corpus), testimonial reviewer identities + ratings, and config drift — local src/config.ts description ('7 years across quality engineering...') differs from live JSON-LD/meta ('Product-minded software engineer...'), so deployed build != local checkout.",
+    "effort": "none",
+    "surface": "fixes/01-person-schema.jsonld, fixes/03-blogposting-schema.jsonld",
+    "verify_check": "Owner confirms each fact; only then add property to .jsonld file."
+  },
+  {
+    "title": "fix_file_metadata",
+    "severity": "info",
+    "description": "Fix-kit files written under fau.ai.id-audit/fixes/: 01-person-schema.jsonld (ProfilePage+Person, generated via schema_generate.py profile), 02-breadcrumb-fixed-example.jsonld (corrected breadcrumb reference for code fix), 03-blogposting-schema.jsonld (BlogPosting with verified facts, description omitted).",
+    "recommendation": "Apply code fixes in src/components/seo/StructuredData.astro for sitewide issues; paste 01 into homepage head. Full detail: findings/schema.md.",
+    "effort": "none",
+    "surface": "fixes/",
+    "verify_check": "Each .jsonld parses as JSON and validates against checklist in seo-schema.md."
+  }
+]

@@ -2,7 +2,8 @@
 .prose * {
   margin: 0;
   padding: 0;
-  font-size: var(--font-size-m);
+  /* inherit so prose body text follows the 16px base; explicit rules still win */
+  font-size: inherit;
 }
 
 /* Main content container */

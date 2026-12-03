@@ -1,6 +1,7 @@
 ---
 type: concept
 title: "The Omnivore's Dilemma"
+description: "Core concept from The Omnivore's Dilemma: how modern food systems split nature, industry, and personal choice."
 created: 2026-05-25
 updated: 2026-05-25
 tags:

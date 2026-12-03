@@ -1,0 +1,101 @@
+[
+  {
+    "title": "Page-type mismatch vs generic SERPs (job boards + talent marketplaces)",
+    "severity": "HIGH",
+    "description": "SERP dominant types: 'software engineer Bandung' = job boards ~85% (Glassdoor, Indeed, Jobstreet, Loker, freehire); 'freelance backend developer Indonesia hire' = talent marketplaces ~70% (Arc, Contra, Himalayas, Upwork, Toptal). Target homepage classified Hybrid (Service + Content) per taxonomy rule 7. Generic head terms unwinnable with this page type.",
+    "recommendation": "Stop targeting generic head terms with homepage. Capture job/intent volume via blog posts (gaji software engineer bandung, how to hire backend developer indonesia); keep homepage optimized for branded query only.",
+    "effort": "M",
+    "surface": "homepage",
+    "verify_check": "Blog posts rank top 20 for the two generic queries; homepage no longer treated as candidate for them."
+  },
+  {
+    "title": "Branded SERP: fau.ai.id absent, entity confusion with other 'Fauzan Fathurrahman'",
+    "severity": "HIGH",
+    "description": "Brave exact-match '\"fauzan fathurrahman\"' top 20: LinkedIn profile #1, other-person LinkedIn profiles, ZoomInfo/Changshin wrong entity feeding PAA ('What is Fauzan Fathurrahman's role in Changshin?'). fau.ai.id not present; GitHub repo favzqn.github.io ~#16.",
+    "recommendation": "Strengthen entity: standalone Person JSON-LD with sameAs (LinkedIn, GitHub, Dealls, Goodreads, FrankieOne careers), consistent name+role facts block on homepage (current role, Bandung, employers), consistent citations to fau.ai.id.",
+    "effort": "M",
+    "surface": "homepage/schema",
+    "verify_check": "fau.ai.id in top 10 Brave for '\"fauzan fathurrahman\"'; branded PAA no longer resolves to ZoomInfo entity."
+  },
+  {
+    "title": "Question signals unanswered: 0/9 PAA questions covered, no FAQ",
+    "severity": "HIGH",
+    "description": "Live PAA boxes captured on all 3 queries (job-experience/peers/role for branded; jobs/companies/cities for Bandung; onboarding/ID-data-regulation/tools for hire). Homepage has no FAQ, no question-form headings, no FAQPage schema. Question coverage = 0/9.",
+    "recommendation": "Add FAQ section with 6-9 Q&As drawn from PAA + related searches (onboarding process, Indonesian data regulation experience, current role/experience, availability), mark up with FAQPage schema.",
+    "effort": "M",
+    "surface": "homepage",
+    "verify_check": "FAQPage JSON-LD validates; homepage HTML contains verbatim PAA question strings as heading text."
+  },
+  {
+    "title": "Founder/freelance persona decision dead end (no rates, engagement model, availability)",
+    "severity": "HIGH",
+    "description": "Marketplace SERPs set expectations (vetting, pricing, onboarding). Homepage founder persona scores 51/100 (Relevance 12, Clarity 11, Trust 15, Action 13). 'Hire Me' CTA generic; no rate band, availability, process, or freelance-client case metrics on homepage.",
+    "recommendation": "Add availability line, engagement models, rate band, 2 case-study metrics to homepage hero area and /hire; stage-matched CTA ('See rates & availability').",
+    "effort": "M",
+    "surface": "homepage,/hire",
+    "verify_check": "Homepage above fold shows availability + rate band; founder persona Clarity >= 20/25 on re-score."
+  },
+  {
+    "title": "Person schema only nested in WebSite.author; no sameAs entity links",
+    "severity": "MEDIUM",
+    "description": "JSON-LD on homepage: WebSite (author: Person) + BreadcrumbList only. No standalone Person entity, no sameAs, no worksFor/knowsAbout, no ProfilePage. Weak Google entity resolution vs LinkedIn/ZoomInfo competition.",
+    "recommendation": "Add standalone Person JSON-LD with sameAs, jobTitle, worksFor, knowsAbout, url pointing to fau.ai.id; keep WebSite.author referencing it via @id.",
+    "effort": "S",
+    "surface": "homepage/schema",
+    "verify_check": "Rich Results Test shows valid Person node with >= 4 sameAs URLs."
+  },
+  {
+    "title": "Weak heading structure: single H2, prose wall buries answers",
+    "severity": "MEDIUM",
+    "description": "Heading outline = 1x H1 + 1x H2 ('What they said'). 951 words in unsectioned prose paragraphs; recruiter-relevant facts (role, location, availability) buried. UX persona Clarity scores 8-17/25 across personas.",
+    "recommendation": "Restructure with H2 sections: 'Current status', 'What I build', 'Selected work', 'Testimonials'; add above-fold structured block Role · Location · Availability · Resume.",
+    "effort": "M",
+    "surface": "homepage",
+    "verify_check": "Heading outline has >= 5 H2s; recruiter persona Clarity >= 20/25 on re-score."
+  },
+  {
+    "title": "Empty alt on all 10 testimonial avatars",
+    "severity": "MEDIUM",
+    "description": "parse_html: 10 images, all alt=\"\" (akshay, panji, john, jazor, andrew, ainul, mugia, terry, mary, putri webp avatars). Fails image-accessibility and loses association between testimonial and named person.",
+    "recommendation": "Set alt to '[Name], [Company] — recommended Fauzan' pattern matching the linked testimonial.",
+    "effort": "S",
+    "surface": "homepage",
+    "verify_check": "grep 'alt=\"\"' count on rendered homepage = 0 for testimonial avatars."
+  },
+  {
+    "title": "No freshness signals: zero datePublished/dateModified markup",
+    "severity": "MEDIUM",
+    "description": "No date strings in homepage markup; freshness dimension 6/10. Searchers and engines cannot verify content currency ('open to full-time roles', 'Currently exploring...' claims undated).",
+    "recommendation": "Show visible 'Last updated' date on homepage; add dateModified to Person/WebSite schema; keep truthful via build pipeline.",
+    "effort": "S",
+    "surface": "homepage/schema",
+    "verify_check": "Visible date rendered above footer; dateModified present in JSON-LD."
+  },
+  {
+    "title": "Testimonial wall pushes proof-of-work below fold",
+    "severity": "MEDIUM",
+    "description": "H2 'What they said' block carries 10 long quotes (each 40-90 words); projects/experience signals delayed. Trust dimension solid (9/10 testimonials) but scannability poor.",
+    "recommendation": "Show 3 testimonials collapsed with 'Read more'; move projects/metrics strip above testimonials.",
+    "effort": "S",
+    "surface": "homepage",
+    "verify_check": "First project link visible within first 2 viewport heights on mobile."
+  },
+  {
+    "title": "Mentoring intent unclaimed: 180+ mentored stat has no CTA",
+    "severity": "LOW",
+    "description": "Branded SERP shows Dealls mentoring profile (#7) owning mentee intent. Homepage mentions '180+ mentored, ~88% secured roles' in prose with no mentoring link/CTA.",
+    "recommendation": "Add 'Mentoring' link (Dealls or /hire section) next to the stat; mentee persona Action 11/25.",
+    "effort": "S",
+    "surface": "homepage",
+    "verify_check": "Mentoring CTA link present within section containing '180+ mentored'."
+  },
+  {
+    "title": "twitter_card empty — social preview gap",
+    "severity": "LOW",
+    "description": "parse_html: twitter_card = {} (no twitter:card/title/description/image tags). og:* present. X/Twitter shares fall back to defaults; weak click-through for link drops in dev communities.",
+    "recommendation": "Add twitter:card summary_large_image + twitter:title/description/image mirroring OG tags.",
+    "effort": "S",
+    "surface": "homepage/head",
+    "verify_check": "twitter:card meta present in <head>; card validator shows large image."
+  }
+]

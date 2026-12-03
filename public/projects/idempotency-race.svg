@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <rect width="960" height="420" fill="#0d1117"/>
+  <text x="40" y="44" fill="#e6edf3" font-size="20" font-weight="600" font-family="system-ui, sans-serif">Same idempotency key, two concurrent requests</text>
+
+  <!-- lane labels -->
+  <text x="40" y="120" fill="#8b949e" font-size="14" font-family="system-ui, sans-serif">request A</text>
+  <text x="40" y="250" fill="#8b949e" font-size="14" font-family="system-ui, sans-serif">request B</text>
+
+  <!-- lane A -->
+  <line x1="130" y1="115" x2="900" y2="115" stroke="#30363d" stroke-width="2"/>
+  <rect x="150" y="97" width="90" height="36" rx="6" fill="#1f6feb"/>
+  <text x="195" y="120" fill="#fff" font-size="13" text-anchor="middle">check</text>
+  <rect x="270" y="97" width="180" height="36" rx="6" fill="#30363d"/>
+  <text x="360" y="120" fill="#8b949e" font-size="13" text-anchor="middle">await PSP</text>
+  <rect x="480" y="97" width="90" height="36" rx="6" fill="#1f6feb"/>
+  <text x="525" y="120" fill="#fff" font-size="13" text-anchor="middle">charge</text>
+  <rect x="600" y="97" width="90" height="36" rx="6" fill="#30363d"/>
+  <text x="645" y="120" fill="#8b949e" font-size="13" text-anchor="middle">write</text>
+
+  <!-- lane B -->
+  <line x1="130" y1="245" x2="900" y2="245" stroke="#30363d" stroke-width="2"/>
+  <rect x="230" y="227" width="90" height="36" rx="6" fill="#1f6feb"/>
+  <text x="275" y="250" fill="#fff" font-size="13" text-anchor="middle">check</text>
+  <rect x="350" y="227" width="180" height="36" rx="6" fill="#30363d"/>
+  <text x="440" y="250" fill="#8b949e" font-size="13" text-anchor="middle">await PSP</text>
+  <rect x="560" y="227" width="90" height="36" rx="6" fill="#f85149"/>
+  <text x="605" y="250" fill="#fff" font-size="13" text-anchor="middle">charge</text>
+  <rect x="680" y="227" width="90" height="36" rx="6" fill="#30363d"/>
+  <text x="725" y="250" fill="#8b949e" font-size="13" text-anchor="middle">write</text>
+
+  <!-- race window -->
+  <rect x="230" y="80" width="330" height="190" fill="#f85149" opacity="0.12" rx="8"/>
+  <line x1="230" y1="80" x2="230" y2="270" stroke="#f85149" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="560" y1="80" x2="560" y2="270" stroke="#f85149" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="395" y="305" fill="#f85149" font-size="14" text-anchor="middle" font-family="system-ui, sans-serif">both checks see an empty record</text>
+
+  <!-- verdict -->
+  <text x="40" y="360" fill="#8b949e" font-size="14" font-family="system-ui, sans-serif">naive handler</text>
+  <text x="170" y="360" fill="#f85149" font-size="14" font-family="system-ui, sans-serif" font-weight="600">5 charges for one key</text>
+  <text x="40" y="390" fill="#8b949e" font-size="14" font-family="system-ui, sans-serif">atomic claim</text>
+  <text x="170" y="390" fill="#3fb950" font-size="14" font-family="system-ui, sans-serif" font-weight="600">1 charge, every caller gets ch_1</text>
+</svg>

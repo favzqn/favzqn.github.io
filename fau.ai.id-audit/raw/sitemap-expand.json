@@ -1,0 +1,159 @@
+{
+  "target": "https://fau.ai.id",
+  "robots_url": "https://fau.ai.id/robots.txt",
+  "declared": [
+    {
+      "url": "https://fau.ai.id/sitemap-index.xml",
+      "query_redacted": false
+    }
+  ],
+  "found": [
+    {
+      "url": "https://fau.ai.id/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    }
+  ],
+  "checked": [
+    {
+      "url": "https://fau.ai.id/sitemap-index.xml",
+      "query_redacted": false,
+      "source": "robots.txt",
+      "status_code": 200,
+      "kind": "sitemapindex",
+      "valid": true,
+      "error": null
+    },
+    {
+      "url": "https://fau.ai.id/sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://fau.ai.id/sitemap_index.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    },
+    {
+      "url": "https://fau.ai.id/wp-sitemap.xml",
+      "query_redacted": false,
+      "source": "common_path",
+      "status_code": 404,
+      "kind": null,
+      "valid": false,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": [],
+  "error": null,
+  "expanded": {
+    "files": [
+      {
+        "url": "https://fau.ai.id/sitemap-index.xml",
+        "query_redacted": false,
+        "source": "robots.txt",
+        "status_code": 200,
+        "kind": "sitemapindex",
+        "valid": true,
+        "error": null,
+        "gzip": false,
+        "bytes": 180,
+        "decompressed_bytes": null,
+        "url_count": 0,
+        "child_count": 1,
+        "invalid_loc_count": 0,
+        "duplicate_count": 0,
+        "lastmod_count": 0,
+        "lastmod_invalid_count": 0,
+        "lastmod_oldest": null,
+        "lastmod_newest": null,
+        "lastmod_most_common": null,
+        "lastmod_identical_share": null,
+        "cross_host_url_count": 0,
+        "cross_host_url_examples": [],
+        "redacted_url_count": 0,
+        "redacted_url_examples": [],
+        "findings": [],
+        "sample_urls": []
+      },
+      {
+        "url": "https://fau.ai.id/sitemap-0.xml",
+        "query_redacted": false,
+        "source": "sitemapindex",
+        "parent": "https://fau.ai.id/sitemap-index.xml",
+        "status_code": 200,
+        "kind": "urlset",
+        "valid": true,
+        "error": null,
+        "gzip": false,
+        "bytes": 17896,
+        "decompressed_bytes": null,
+        "url_count": 192,
+        "child_count": 0,
+        "invalid_loc_count": 0,
+        "duplicate_count": 0,
+        "lastmod_count": 0,
+        "lastmod_invalid_count": 0,
+        "lastmod_oldest": null,
+        "lastmod_newest": null,
+        "lastmod_most_common": null,
+        "lastmod_identical_share": null,
+        "cross_host_url_count": 0,
+        "cross_host_url_examples": [],
+        "redacted_url_count": 0,
+        "redacted_url_examples": [],
+        "findings": [],
+        "sample_urls": [
+          "https://fau.ai.id/",
+          "https://fau.ai.id/ai-role-based-insights/",
+          "https://fau.ai.id/ai-test-case-generator/",
+          "https://fau.ai.id/ai-test-execution-automation/",
+          "https://fau.ai.id/attention-stack/",
+          "https://fau.ai.id/beanstalk/",
+          "https://fau.ai.id/blog/",
+          "https://fau.ai.id/cloudfront/",
+          "https://fau.ai.id/codeguru/",
+          "https://fau.ai.id/desire-happiness-inverse/",
+          "https://fau.ai.id/emscripten/",
+          "https://fau.ai.id/experience/",
+          "https://fau.ai.id/garden/",
+          "https://fau.ai.id/garden/articles/the-solo-climb/the-solo-climb/",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/a-mind-for-numbers/",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/chunking/",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/focused-and-diffuse-modes/",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/illusion-of-competence/",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/interleaving/",
+          "https://fau.ai.id/garden/books/a-mind-for-numbers/concepts/memory-palace-technique/"
+        ]
+      }
+    ],
+    "totals": {
+      "sitemap_files": 2,
+      "total_urls": 192,
+      "unique_urls": 192,
+      "duplicates_within_files": 0,
+      "duplicates_across_files": 0,
+      "invalid_locs": 0
+    },
+    "children": {
+      "limit": 50,
+      "listed": 1,
+      "fetched": 1,
+      "skipped": 0
+    },
+    "truncated": false,
+    "sample_size": 20
+  }
+}

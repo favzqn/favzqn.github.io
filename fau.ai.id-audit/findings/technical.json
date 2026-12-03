@@ -1,0 +1,155 @@
+[
+  {
+    "title": "www host serves 200 instead of 301 to apex",
+    "severity": "Medium",
+    "description": "https://www.fau.ai.id/ returns HTTP 200 with separate copy, no redirect to apex. Canonical on www points to apex (mitigation). Apex cert SAN does not cover www.",
+    "recommendation": "Cloudflare redirect rule: www.fau.ai.id → https://fau.ai.id/ (301).",
+    "effort": "Low",
+    "surface": "Hosting/DNS",
+    "verify_check": "curl -sSI https://www.fau.ai.id/ | grep -iE '^HTTP/|^location' → 301 + Location: https://fau.ai.id/"
+  },
+  {
+    "title": "88 of 100 crawled pages share one meta description",
+    "severity": "Medium",
+    "description": "Site-wide default description reused on 88 pages (homepage, posts, projects, garden). No crawl penalty; identical SERP snippets → CTR loss.",
+    "recommendation": "Unique meta description per page type/page; auto-fallback only for true stubs.",
+    "effort": "Medium",
+    "surface": "Codebase/CMS",
+    "verify_check": "len(duplicate_descriptions[0].urls) in crawl-summary.json → < 10 after recrawl"
+  },
+  {
+    "title": "15 of 100 titles exceed 60 characters",
+    "severity": "Medium",
+    "description": "15 titles >60 chars, max 98 ('Breaking Down Silos... · Fauzan Fathurrahman'). Homepage 85. Truncation risk in SERPs.",
+    "recommendation": "Shorten to ≤60 chars; drop/reduce '· Fauzan Fathurrahman' suffix on long titles.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "page_checks.py --file raw/homepage.html --base-url https://fau.ai.id/ → no title-too-long"
+  },
+  {
+    "title": "First homepage image lazy-loaded (LCP risk)",
+    "severity": "Medium",
+    "description": "First main-content image /_astro/akshay.Ubjvh8yV_Z1xhPGD.webp has loading=\"lazy\". Lazy-loading early-paint candidate delays it.",
+    "recommendation": "loading=\"eager\" fetchpriority=\"high\" on first/hero image; lazy for below-fold.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "first content <img> in raw/homepage.html has no loading=\"lazy\""
+  },
+  {
+    "title": "Empty alt on 67 content images across 28 pages",
+    "severity": "Medium",
+    "description": "28/100 pages have missing/empty alt (e.g. /cloudfront/ content imgs alt=\"\"). Homepage's 10 empty alts are decorative avatars — correct. Content images lose image-search/accessibility signal.",
+    "recommendation": "Descriptive alt on content images; alt=\"\" only for decorative.",
+    "effort": "Medium",
+    "surface": "Codebase/CMS",
+    "verify_check": "curl -sS https://fau.ai.id/cloudfront/ | grep -o 'alt=\"\"' | wc -l → 0 for content images"
+  },
+  {
+    "title": "40 of 100 crawled pages under 300 words",
+    "severity": "Medium",
+    "description": "thin_pages_under_300w = 40 (garden notes, /blog, /cloudfront, /codeguru). Lower bound: crawl truncated 100/192.",
+    "recommendation": "Consolidate stubs into parents or add unique substance; prioritize pages with ≥1 inlink.",
+    "effort": "High",
+    "surface": "Codebase/CMS",
+    "verify_check": "Full 192-URL recrawl: count word_count<300 → trending down"
+  },
+  {
+    "title": "Content-Security-Policy weak",
+    "severity": "Low",
+    "description": "script-src has 'unsafe-inline' and blanket https:; no base-uri; no frame-ancestors (XFO SAMEORIGIN covers framing).",
+    "recommendation": "Drop https: wildcard from script-src, nonce/hash inline scripts, add base-uri 'self' + frame-ancestors 'self'.",
+    "effort": "Medium",
+    "surface": "Hosting/DNS",
+    "verify_check": "curl -sSI https://fau.ai.id/ | grep -i content-security-policy → no unsafe-inline in script-src, base-uri present"
+  },
+  {
+    "title": "4 internal links to /cdn-cgi/l/email-protection return 404",
+    "severity": "Low",
+    "description": "Cloudflare email-obfuscation hrefs on /, /hire, /s3-object-lambda, /test-automation-at-scale → 404 for JS-less crawlers (decoded only by email-decode.min.js).",
+    "recommendation": "Confirm in GSC URL Inspection that Googlebot decodes them; else switch to plain mailto:.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "Recrawl: broken_internal_links entries with cdn-cgi/l/email-protection → 0"
+  },
+  {
+    "title": "No IndexNow key",
+    "severity": "Low",
+    "description": "No IndexNow key file or reference in HTML/robots.txt. Bing/Yandex/Naver discovery relies on sitemap only.",
+    "recommendation": "Host key at /<key>.txt, submit URLs via indexnow_submit.py or Bing.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "curl -sS -o /dev/null -w '%{http_code}' https://fau.ai.id/<key>.txt → 200"
+  },
+  {
+    "title": "HSTS without preload directive",
+    "severity": "Low",
+    "description": "Strict-Transport-Security: max-age=31536000; includeSubDomains — no preload. Otherwise meets preload requirements per transport_check.",
+    "recommendation": "Add preload only after verifying all subdomains serve HTTPS, then submit to hstspreload.org.",
+    "effort": "Low",
+    "surface": "Hosting/DNS",
+    "verify_check": "curl -sSI https://fau.ai.id/ | grep -i strict-transport-security → contains preload"
+  },
+  {
+    "title": "9 pages have only 1 internal inlink",
+    "severity": "Low",
+    "description": "/emscripten and 8 garden entity pages have inlinks=1. Equity depends on sitemap alone.",
+    "recommendation": "Add related-content links from parent/sibling pages.",
+    "effort": "Medium",
+    "surface": "Codebase/CMS",
+    "verify_check": "Full recrawl: count inlinks<=1 → 0"
+  },
+  {
+    "title": "fetchpriority=\"high\" on lazy-loaded images",
+    "severity": "Low",
+    "description": "Content images carry both loading=\"lazy\" and fetchpriority=\"high\" — contradictory load hints.",
+    "recommendation": "Hero: eager+high. Below-fold: lazy+auto.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "No <img> has fetchpriority=\"high\" together with loading=\"lazy\""
+  },
+  {
+    "title": "Crawl truncated at 100 of 192 sitemap URLs",
+    "severity": "Info",
+    "description": "crawl-summary.json truncated=true, crawl_complete=false, 0 errors, 93 sitemap URLs uncrawled. All site-wide counts here are lower bounds.",
+    "recommendation": "Re-run full crawl (max-pages ≥200) before final prioritization.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "crawl-summary.json meta.truncated → false"
+  },
+  {
+    "title": "Core Web Vitals unmeasured (PSI rate-limited, no API key)",
+    "severity": "Info",
+    "description": "pagespeed_check.py failed: keyless PSI quota exceeded. No CrUX/GSC. CWV assessed from source only (lazy LCP image, inline critical CSS, preloaded fonts, deferred plausible script).",
+    "recommendation": "Add Google API key (seo google setup), re-run pagespeed_check.py for LCP/INP/CLS.",
+    "effort": "Low",
+    "surface": "Off-Site Accounts",
+    "verify_check": "claude-seo run pagespeed_check.py https://fau.ai.id/ → metrics returned, no rate-limit error"
+  },
+  {
+    "title": "robots.txt duplicate UA groups and Crawl-delay",
+    "severity": "Info",
+    "description": "Two 'User-agent: *' groups (harmless, merged by spec), Crawl-delay: 1 (Google ignores; some crawlers honor → slower discovery), non-standard Content-Signal lines (no search effect). Disallow: /api/ and Sitemap declaration correct.",
+    "recommendation": "Optional cleanup: single UA group; drop Crawl-delay for faster discovery.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "claude-seo run sitemap_discovery.py https://fau.ai.id --json → declared+valid sitemap-index"
+  },
+  {
+    "title": "AI-agent crawlers blocked by design",
+    "severity": "Info",
+    "description": "GPTBot, ClaudeBot, Perplexity-User, Claude-User, Google-Agent, Google-Extended, Bytespider etc. Disallow: /. Content-Signal: search=yes,ai-train=no,use=reference. Googlebot/Bingbot unaffected. Reduces AI-answer citation reach — operator choice, not a defect.",
+    "recommendation": "No action for classic SEO; revisit if AI-search visibility becomes a goal.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "curl -sS https://fau.ai.id/robots.txt → intentional block list stable"
+  },
+  {
+    "title": "Passes: transport, redirects, canonicals, structured data, SSR",
+    "severity": "Info",
+    "description": "TLS1.3 valid (Google Trust WE1, 89d, covers host); http→https 301 one hop; non-slash→slash 308 one hop; 0 redirect chains; canonical self on all crawled pages; sitemap-index valid (192 URLs); 0 duplicate/missing titles, 0 heading skips, 0 mixed content; meta robots index,follow; valid JSON-LD (Person, WebSite, BreadcrumbList, ListItem, BlogPosting); static Astro SSR, no JS render requirement, 0 console errors; viewport + image dimensions present.",
+    "recommendation": "None — maintain.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "transport_check.py + page_checks.py rerun → same pass counts"
+  }
+]

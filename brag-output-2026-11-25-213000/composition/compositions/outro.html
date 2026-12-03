@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: hsl(240 10% 3.9%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #outro-line-1 {
+      font-size: 96px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: hsl(0 0% 98%);
+      opacity: 0;
+    }
+    #outro-line-2 {
+      font-size: 96px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: hsl(160 84% 39%);
+      opacity: 0;
+      margin-top: 8px;
+    }
+    #outro-url {
+      margin-top: 56px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 34px;
+      letter-spacing: 0.06em;
+      color: hsl(240 5% 64.9%);
+      opacity: 0;
+      padding: 18px 36px;
+      border: 1px solid hsl(240 3.7% 15.9%);
+      border-radius: 999px;
+    }
+    #outro-glow {
+      position: absolute;
+      width: 900px;
+      height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, hsl(160 84% 39% / 0.16) 0%, transparent 65%);
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <div id="outro-glow" data-layout-ignore></div>
+    <div id="outro-line-1" class="clip" data-start="0.2" data-duration="2.8">11 modules.</div>
+    <div id="outro-line-2" class="clip" data-start="0.9" data-duration="2.1">0 backend servers.</div>
+    <div id="outro-url" class="clip" data-start="1.7" data-duration="1.3">
+      favzqn.github.io/axiomara
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#outro-line-1",
+      { opacity: 0, y: 30, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power4.out" },
+      0.2
+    );
+    tl.fromTo(
+      "#outro-line-2",
+      { opacity: 0, y: 30, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power4.out" },
+      0.9
+    );
+    tl.fromTo(
+      "#outro-url",
+      { opacity: 0, scale: 0.94 },
+      { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out", transformOrigin: "center" },
+      1.7
+    );
+    tl.fromTo(
+      "#outro-glow",
+      { opacity: 0 },
+      { opacity: 1, duration: 1.2, ease: "power2.out" },
+      0.6
+    );
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

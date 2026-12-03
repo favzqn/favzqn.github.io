@@ -1,0 +1,149 @@
+{
+  "audit": "GEO / AI-search-readiness",
+  "site": "https://fau.ai.id/",
+  "date": "2026-12-03",
+  "recheck_date": "2027-01-02",
+  "geo_health_score": 54,
+  "score_note": "Heuristic checklist only; not a predicted citation rate.",
+  "score_breakdown": {
+    "citability": {"weight": 0.25, "score": 55},
+    "structural_readability": {"weight": 0.2, "score": 65},
+    "multi_modal_content": {"weight": 0.15, "score": 35},
+    "authority_brand_signals": {"weight": 0.2, "score": 50},
+    "technical_accessibility": {"weight": 0.2, "score": 60}
+  },
+  "findings": [
+    {
+      "title": "Assistant-fetch crawlers blocked in robots.txt",
+      "severity": "high",
+      "description": "Cloudflare managed block sets Disallow: / for ChatGPT-User, Claude-User, Perplexity-User, Google-Agent, Google-NotebookLM, FireCrawl, Kimi-User, MistralAI-User, Amzn-User, meta-externalfetcher. Search indexers (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot) stay allowed, but every major assistant is denied live page retrieval at answer time. Google-Extended block additionally kills Gemini grounding.",
+      "recommendation": "Remove Disallow for ChatGPT-User, Claude-User, Perplexity-User, Google-Agent. Keep training blocks (GPTBot, ClaudeBot, Google-Extended, CCBot, Applebot-Extended, cohere-ai) per Content-Signal ai-train=no.",
+      "effort": "low",
+      "surface": "Codebase",
+      "verify_check": "curl https://fau.ai.id/robots.txt — no Disallow under ChatGPT-User / Claude-User / Perplexity-User / Google-Agent"
+    },
+    {
+      "title": "No standalone Person schema, zero sameAs entity links",
+      "severity": "high",
+      "description": "Homepage JSON-LD: WebSite (author = bare Person name+url) + BreadcrumbList only. sameAs grep = 0 hits in homepage.html and homepage.json. No jobTitle, knowsAbout, or links to GitHub/LinkedIn.",
+      "recommendation": "Add standalone Person JSON-LD with name, url, jobTitle, and sameAs array pointing to github.com/favzqn and linkedin.com/in/fauzan-fathurrahman/.",
+      "effort": "low",
+      "surface": "Codebase",
+      "verify_check": "Rendered homepage JSON-LD contains \"@type\":\"Person\" with non-empty \"sameAs\""
+    },
+    {
+      "title": "Brand entity ungrounded in search (5/5 queries missed)",
+      "severity": "high",
+      "description": "Search & Entity Grounding Check (search-engine proxy, Bing HTML; DuckDuckGo failed TLS): \"Fauzan Fathurrahman\", +software engineer, +FrankieOne, site:fau.ai.id query, and \"fau.ai.id\" all return zero appearances of site/GitHub/LinkedIn. Results collide with other Fauzan entities (Wikipedia footballer, fauzanet.co.id, pejabat.id). WebSearch tool unavailable; labeled proxy, not Live Assistant Visibility Snapshot.",
+      "recommendation": "Strengthen brand→domain signals: Person sameAs, consistent name across profiles, GitHub bio link to site, off-site mentions (YouTube/Reddit correlate strongest with AI citations). Recheck 2027-01-02.",
+      "effort": "medium",
+      "surface": "Off-Site Accounts",
+      "verify_check": "Re-run 5 grounding queries; fau.ai.id or GitHub/LinkedIn appears in top 10"
+    },
+    {
+      "title": "88 pages share one meta description",
+      "severity": "medium",
+      "description": "crawl-summary duplicate_descriptions: 88 URLs use identical 150-char description ('Product-minded software engineer...'). Kills per-page answer differentiation for snippets and passage citation. 40+ pages also under 300 words.",
+      "recommendation": "Unique meta description per page (frontmatter pass); expand or consolidate thin garden/project pages.",
+      "effort": "medium",
+      "surface": "Codebase",
+      "verify_check": "Crawl reports duplicate_descriptions: []"
+    },
+    {
+      "title": "Broken internal links to /cdn-cgi/l/email-protection",
+      "severity": "medium",
+      "description": "4 pages (/, /hire, /s3-object-lambda, /test-automation-at-scale) link https://fau.ai.id/cdn-cgi/l/email-protection -> 404. Cloudflare email-obfuscation artifact visible to crawlers.",
+      "recommendation": "Render plain mailto so crawler sees no /cdn-cgi target.",
+      "effort": "low",
+      "surface": "Codebase",
+      "verify_check": "Crawl broken_internal_links: []"
+    },
+    {
+      "title": "Images missing alt sitewide (homepage 10/10)",
+      "severity": "medium",
+      "description": "Homepage images_total 10, images_missing_alt 10; /cloudfront and /codeguru 9/10 missing. Multi-modal dimension score 35.",
+      "recommendation": "Add descriptive alt text to all content images.",
+      "effort": "low",
+      "surface": "Codebase",
+      "verify_check": "Crawl images_missing_alt: 0 on homepage"
+    },
+    {
+      "title": "Weak heading structure for passage citability",
+      "severity": "medium",
+      "description": "Homepage has 1 x H2 ('What they said'); no question-based H2/H3; sections not shaped as ~130-170-word self-contained answer blocks. First paragraph strong; rest narrative.",
+      "recommendation": "Add question-based H2/H3 per section with direct answer in first 40-60 words.",
+      "effort": "medium",
+      "surface": "Codebase",
+      "verify_check": "Homepage has >=5 H2s, at least 3 phrased as questions"
+    },
+    {
+      "title": "GitHub bio contradicts site persona, no backlink to site",
+      "severity": "medium",
+      "description": "github.com/favzqn bio: 'Engineer on a mission... Qatar Psychology student... bookdragon' — no software-engineering role statement, no observed link to fau.ai.id. Location Bandung matches; pinned repos match site projects.",
+      "recommendation": "Rewrite GitHub bio to state role (Software Engineer — products, backend, test automation), link https://fau.ai.id/ as website.",
+      "effort": "low",
+      "surface": "Off-Site Accounts",
+      "verify_check": "GitHub profile website field shows fau.ai.id; bio states engineering role"
+    },
+    {
+      "title": "llms.txt present and valid; rsl.txt missing",
+      "severity": "low",
+      "description": "llms.txt -> 200, 3355 bytes, well-formed (summary blockquote + Pages/Case studies/Selected posts, absolute URLs, no embedded AI directives). llms-full.txt 404 (optional). rsl.txt 404 — no RSL 1.0 file; only Content-Signal comments in robots.txt.",
+      "recommendation": "Keep llms.txt. Optionally add rsl.txt if RSL licensing wanted. No Google ranking weight either way.",
+      "effort": "low",
+      "surface": "Codebase",
+      "verify_check": "curl https://fau.ai.id/llms.txt -> 200"
+    },
+    {
+      "title": "Duplicate User-agent: * groups in robots.txt",
+      "severity": "low",
+      "description": "Cloudflare group (Allow: /) followed by custom group (Allow: /, Disallow: /api/, Crawl-delay: 1). Parser-dependent precedence; ambiguous but harmless today.",
+      "recommendation": "Merge into single User-agent: * group.",
+      "effort": "low",
+      "surface": "Codebase",
+      "verify_check": "robots.txt contains exactly one User-agent: * group"
+    },
+    {
+      "title": "No hidden AI-directed instructions found",
+      "severity": "info",
+      "description": "ai_directive_pages: [] and ai_directives_count: 0 across 100 crawled pages; llms.txt and robots.txt contain only licensing/directory content. No cloaking, no prompt-like instructions to flag.",
+      "recommendation": "None. Keep content free of AI-directed directives.",
+      "effort": "none",
+      "surface": "Codebase",
+      "verify_check": "ai_directives_count stays 0 site-wide"
+    }
+  ],
+  "assistant_visibility": {
+    "label": "Search & Entity Grounding Check (search-engine proxy)",
+    "data_source": "Bing HTML via curl; DuckDuckGo endpoint failed TLS (certificate expired); WebSearch tool unavailable; no paid scraper data passed in",
+    "queries": [
+      {"query": "\"Fauzan Fathurrahman\"", "query_type": "brand", "appeared": "No", "domain_cited": "No", "sources_cited": ["id.wikipedia.org/wiki/Fauzan", "fauzanet.co.id", "kpopsquad.com", "pejabat.id", "opini.teknokrat.ac.id", "katadata.co.id", "narasi.tv", "kompas.com", "youtube.com"], "factual_errors": "none re: site (site absent)"},
+      {"query": "\"Fauzan Fathurrahman\" software engineer", "query_type": "brand", "appeared": "No", "domain_cited": "No", "sources_cited": ["id.wikipedia.org/wiki/Fauzan", "fauzanet.co.id", "kpopsquad.com", "pejabat.id"], "factual_errors": "none re: site"},
+      {"query": "\"Fauzan Fathurrahman\" FrankieOne", "query_type": "use-case", "appeared": "No", "domain_cited": "No", "sources_cited": ["id.wikipedia.org/wiki/Fauzan", "fauzanet.co.id", "kpopsquad.com", "pejabat.id/profil/fauz"], "factual_errors": "none re: site"},
+      {"query": "test automation engineer Indonesia Playwright K6 site:fau.ai.id", "query_type": "category", "appeared": "No", "domain_cited": "No", "sources_cited": [], "factual_errors": "n/a"},
+      {"query": "\"fau.ai.id\"", "query_type": "use-case", "appeared": "No", "domain_cited": "No", "sources_cited": [], "factual_errors": "n/a"}
+    ],
+    "disclaimer": "Point-in-time: answers vary by engine, session, and location. Not a Live Assistant Visibility Snapshot.",
+    "recheck_date": "2027-01-02"
+  },
+  "offsite_entity": {
+    "matrix": [
+      {"platform": "Site", "url": "https://fau.ai.id/", "links_to_site": true, "name_match": true, "facts_status": "baseline", "notes": "Bandung; ex-FrankieOne Senior SDET; Chatbiz YC W21; 180+ mentored"},
+      {"platform": "GitHub", "url": "https://github.com/favzqn", "links_to_site": false, "name_match": true, "facts_status": "mismatch", "notes": "location Bandung matches; bio states Psychology student/Qatar, no engineering role, no site link; pinned repos match site projects"},
+      {"platform": "LinkedIn", "url": "https://www.linkedin.com/in/fauzan-fathurrahman/", "links_to_site": "untested", "name_match": "untested", "facts_status": "untested", "notes": "fetch blocked HTTP 999"},
+      {"platform": "X/YouTube/Wikidata/GBP", "url": null, "links_to_site": false, "name_match": false, "facts_status": "absent", "notes": "no sameAs declared anywhere"},
+      {"platform": "Wikidata Fauzan", "url": "https://id.wikipedia.org/wiki/Fauzan", "links_to_site": false, "name_match": "collision", "facts_status": "different entity", "notes": "footballer; no disambiguation from site"}
+    ],
+    "fact_contradictions": [
+      "GitHub bio 'Psychology student/Qatar' vs site senior software engineer persona",
+      "GitHub profile lacks link to canonical domain fau.ai.id"
+    ]
+  },
+  "platform_readiness": {
+    "google_ai_overviews": "Medium — Googlebot allowed, SSR static, BlogPosting schema; held by duplicate descriptions/thin pages/weak entity",
+    "chatgpt_search": "Medium-low — OAI-SearchBot allowed but ChatGPT-User blocked; brand query ungrounded",
+    "perplexity": "Medium-low — PerplexityBot allowed, Perplexity-User blocked, no grounding",
+    "bing_copilot": "Low-medium — Bingbot allowed, site absent for brand and domain queries",
+    "numeric_scores_note": "No paid visibility tool data provided; qualitative only."
+  }
+}

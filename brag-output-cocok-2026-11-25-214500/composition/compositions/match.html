@@ -1,0 +1,226 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f6f7f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 90px;
+      overflow: hidden;
+    }
+    #mt-card {
+      width: 900px;
+      background: #ffffff;
+      border: 1px solid #e4e7ec;
+      border-radius: 16px;
+      padding: 44px 48px;
+      opacity: 0;
+      box-shadow: 0 4px 16px rgb(16 24 40 / 0.08);
+      position: relative;
+    }
+    #mt-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #98a2b3;
+      margin-bottom: 26px;
+    }
+    .mt-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 26px;
+      border: 1px solid #e4e7ec;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      opacity: 0;
+      background: #ffffff;
+    }
+    .mt-row .who {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 19px;
+      color: #98a2b3;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .mt-row .desc {
+      font-size: 25px;
+      font-weight: 600;
+      color: #101828;
+    }
+    .mt-row .amt {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      font-weight: 600;
+      color: #101828;
+      font-variant-numeric: tabular-nums;
+    }
+    #mt-score {
+      margin-top: 28px;
+      opacity: 0;
+    }
+    #mt-score-head {
+      display: flex;
+      justify-content: space-between;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #475467;
+      margin-bottom: 12px;
+    }
+    #mt-score-val {
+      color: #067647;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    #mt-bar {
+      height: 14px;
+      background: #f2f4f7;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    #mt-bar-fill {
+      height: 100%;
+      width: 100%;
+      background: #067647;
+      border-radius: 999px;
+      transform-origin: left center;
+    }
+    #mt-stamp {
+      position: absolute;
+      top: -34px;
+      right: 44px;
+      background: #067647;
+      color: #ffffff;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      padding: 14px 30px;
+      border-radius: 10px;
+      opacity: 0;
+      transform: rotate(-6deg);
+    }
+    #mt-side {
+      width: 460px;
+      opacity: 0;
+    }
+    #mt-side h2 {
+      font-size: 46px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #101828;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+    #mt-side h2 em {
+      font-style: normal;
+      color: #067647;
+    }
+    #mt-side p {
+      font-size: 25px;
+      line-height: 1.5;
+      color: #475467;
+    }
+    #mt-side .mono {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      color: #98a2b3;
+      margin-top: 22px;
+    }
+  </style>
+  <div id="root" data-composition-id="match" data-width="1920" data-height="1080">
+    <div id="mt-card" class="clip" data-start="0.3" data-duration="5.1">
+      <div id="mt-stamp">MATCHED</div>
+      <div id="mt-label">Reconciliation · proposed 1:1</div>
+      <div class="mt-row" id="mtr-1">
+        <div>
+          <span class="who">BANK STATEMENT · 12 Mar</span>
+          <span class="desc">TRANSFER masuk</span>
+        </div>
+        <span class="amt">Rp1.250.000</span>
+      </div>
+      <div class="mt-row" id="mtr-2">
+        <div>
+          <span class="who">GATEWAY SETTLEMENT · 12 Mar</span>
+          <span class="desc">Xendit payout</span>
+        </div>
+        <span class="amt">Rp1.250.000</span>
+      </div>
+      <div id="mt-score">
+        <div id="mt-score-head">
+          <span>match score · reference + amount + date</span>
+          <span id="mt-score-val">0.00</span>
+        </div>
+        <div id="mt-bar"><div id="mt-bar-fill"></div></div>
+      </div>
+    </div>
+    <div id="mt-side" class="clip" data-start="0.8" data-duration="4.6">
+      <h2>Every match shows <em>its score</em>.</h2>
+      <p>Reference, amount, date, counterparty, description — the accountant sees exactly why it matched.</p>
+      <div class="mono">amount_minor BIGINT · no floats, ever</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#mt-card",
+      { opacity: 0, y: 30 },
+      { opacity: 1, y: 0, duration: 0.55, ease: "power4.out" },
+      0.3
+    );
+    tl.fromTo(
+      "#mt-side",
+      { opacity: 0, x: 36 },
+      { opacity: 1, x: 0, duration: 0.55, ease: "power4.out" },
+      0.8
+    );
+    tl.fromTo(
+      "#mtr-1",
+      { opacity: 0, x: -20 },
+      { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" },
+      0.6
+    );
+    tl.fromTo(
+      "#mtr-2",
+      { opacity: 0, x: -20 },
+      { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" },
+      1.1
+    );
+    tl.fromTo("#mt-score", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 1.6);
+    tl.fromTo(
+      "#mt-bar-fill",
+      { scaleX: 0 },
+      { scaleX: 0.97, duration: 1, ease: "power2.inOut" },
+      1.6
+    );
+    const score = { v: 0 };
+    tl.to(
+      score,
+      {
+        v: 0.97,
+        duration: 1,
+        ease: "power2.inOut",
+        onUpdate: () => {
+          document.getElementById("mt-score-val").textContent = score.v.toFixed(2);
+        },
+      },
+      1.6
+    );
+    tl.fromTo(
+      "#mt-stamp",
+      { opacity: 0, scale: 0.5, rotate: -18 },
+      {
+        opacity: 1,
+        scale: 1,
+        rotate: -6,
+        duration: 0.4,
+        ease: "back.out(2)",
+        transformOrigin: "center",
+      },
+      3
+    );
+    window.__timelines["match"] = tl;
+  </script>
+</template>

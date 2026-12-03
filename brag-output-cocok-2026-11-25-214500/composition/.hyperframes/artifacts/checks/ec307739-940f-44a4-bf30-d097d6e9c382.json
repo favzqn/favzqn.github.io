@@ -1,0 +1,2095 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/fauzanfathurrahman/Downloads/Fauzan/Code/favzqn.github.io/brag-output-cocok-2026-11-25-214500/composition/compositions/tagline.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-chip-1\" is 0.10s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.10s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-chip-2\" is 0.06s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.06s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-chip-3\" is 0.09s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-chip-4\" is 0.10s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.10s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-chip-5\" is 0.06s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.06s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-branch-1\" is 0.05s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.05s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-branch-2\" is 0.05s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.05s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-row-a\" is 0.09s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-row-b\" is 0.09s but its slot (data-duration) is 0.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-count\" is 0.10s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.10s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-stamp\" is 0.13s but its slot (data-duration) is 1.00s — the slot is shortened to the media length when rendered. Set data-duration to ~0.13s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 17,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 18.25,
+        "selector": "#exr-2 > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 493,
+          "top": 511,
+          "right": 811.16,
+          "bottom": 541,
+          "width": 318.16,
+          "height": 30
+        },
+        "containerSelector": "#co-line1",
+        "text": "fee deducted mid-transfer GATEWAY · 12 Mar",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/exceptions.html",
+        "bbox": {
+          "x": 493,
+          "y": 511,
+          "width": 318.16,
+          "height": 30
+        },
+        "firstSeen": 18.25,
+        "lastSeen": 18.375,
+        "occurrences": 2,
+        "heldMs": 125,
+        "times": [
+          18.25,
+          18.375
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 5.375,
+        "selector": "#tg-l1",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 315.92,
+          "top": 373,
+          "right": 1604.08,
+          "bottom": 465,
+          "width": 1288.16,
+          "height": 92
+        },
+        "containerSelector": "#pl-title",
+        "text": "Import financial data from anywhere.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0.6",
+          "data-duration": "4.8"
+        },
+        "sourceFile": "compositions/tagline.html",
+        "bbox": {
+          "x": 315.92,
+          "y": 373,
+          "width": 1288.16,
+          "height": 92
+        },
+        "firstSeen": 5.375,
+        "lastSeen": 5.375,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.375
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#pl-title",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 619.47,
+          "top": 329.5,
+          "right": 1300.52,
+          "bottom": 392.5,
+          "width": 681.05,
+          "height": 63
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "One pipeline. Every channel.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 5.3,
+          "end": 10.399999999999999
+        },
+        "dataAttributes": {
+          "data-start": "0.3",
+          "data-duration": "5.1"
+        },
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 619.47,
+          "y": 329.5,
+          "width": 681.05,
+          "height": 63
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-1",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 323.38,
+          "top": 479.5,
+          "right": 525.69,
+          "bottom": 510.5,
+          "width": 202.31,
+          "height": 31
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "CSV statements",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 323.38,
+          "y": 479.5,
+          "width": 202.31,
+          "height": 31
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-1 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 323.38,
+          "top": 516.5,
+          "right": 608.98,
+          "bottom": 538.5,
+          "width": 285.61,
+          "height": 22
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "banks · gateways · e-wallets",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 323.38,
+          "y": 516.5,
+          "width": 285.61,
+          "height": 22
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-2",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 740.98,
+          "top": 479.5,
+          "right": 819.2,
+          "bottom": 510.5,
+          "width": 78.22,
+          "height": 31
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "Ingest",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 740.98,
+          "y": 479.5,
+          "width": 78.22,
+          "height": 31
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-2 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 740.98,
+          "top": 516.5,
+          "right": 924.59,
+          "bottom": 538.5,
+          "width": 183.61,
+          "height": 22
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "typed import batch",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 740.98,
+          "y": 516.5,
+          "width": 183.61,
+          "height": 22
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-3",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1056.59,
+          "top": 479.5,
+          "right": 1184.3,
+          "bottom": 510.5,
+          "width": 127.7,
+          "height": 31
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "Normalize",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1056.59,
+          "y": 479.5,
+          "width": 127.7,
+          "height": 31
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-3 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1056.59,
+          "top": 516.5,
+          "right": 1250.41,
+          "bottom": 538.5,
+          "width": 193.81,
+          "height": 22
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "integer minor units",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1056.59,
+          "y": 516.5,
+          "width": 193.81,
+          "height": 22
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-4",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1382.41,
+          "top": 479.5,
+          "right": 1500.3,
+          "bottom": 510.5,
+          "width": 117.89,
+          "height": 31
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "Matching",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1382.41,
+          "y": 479.5,
+          "width": 117.89,
+          "height": 31
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#plc-4 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1382.41,
+          "top": 516.5,
+          "right": 1596.61,
+          "bottom": 538.5,
+          "width": 214.2,
+          "height": 22
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "deterministic scoring",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1382.41,
+          "y": 516.5,
+          "width": 214.2,
+          "height": 22
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#pl-reports",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 654.75,
+          "top": 658.5,
+          "right": 899.11,
+          "bottom": 692.5,
+          "width": 244.36,
+          "height": 34
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "Reports + exports",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 654.75,
+          "y": 658.5,
+          "width": 244.36,
+          "height": 34
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#pl-reports > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 728.3,
+          "top": 700.5,
+          "right": 825.55,
+          "bottom": 723.5,
+          "width": 97.25,
+          "height": 23
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "matched ✓",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 728.3,
+          "y": 700.5,
+          "width": 97.25,
+          "height": 23
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#pl-exceptions",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1021.11,
+          "top": 658.5,
+          "right": 1265.23,
+          "bottom": 692.5,
+          "width": 244.13,
+          "height": 34
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "Exceptions queue",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1021.11,
+          "y": 658.5,
+          "width": 244.13,
+          "height": 34
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 10,
+        "selector": "#pl-exceptions > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1078.36,
+          "top": 700.5,
+          "right": 1207.97,
+          "bottom": 723.5,
+          "width": 129.61,
+          "height": 23
+        },
+        "containerSelector": "#match > div:nth-of-type(1)",
+        "text": "needs review",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1078.36,
+          "y": 700.5,
+          "width": 129.61,
+          "height": 23
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 10,
+        "selector": "#pipeline > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 10,
+        "lastSeen": 10,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 10.375,
+        "selector": "#pl-title",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 619.47,
+          "top": 329.5,
+          "right": 1300.52,
+          "bottom": 392.5,
+          "width": 681.05,
+          "height": 63
+        },
+        "containerSelector": "#mt-label",
+        "text": "One pipeline. Every channel.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0.3",
+          "data-duration": "5.1"
+        },
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 619.47,
+          "y": 329.5,
+          "width": 681.05,
+          "height": 63
+        },
+        "firstSeen": 10.375,
+        "lastSeen": 10.375,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.375
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 15.375,
+        "selector": "#mtr-2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 861,
+          "top": 566,
+          "right": 1059,
+          "bottom": 606,
+          "width": 198,
+          "height": 40
+        },
+        "containerSelector": "#ex-headtext > span:nth-of-type(1)",
+        "text": "Rp1.250.000",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/match.html",
+        "bbox": {
+          "x": 861,
+          "y": 566,
+          "width": 198,
+          "height": 40
+        },
+        "firstSeen": 15.375,
+        "lastSeen": 15.375,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.375
+        ]
+      }
+    ],
+    "duration": 20,
+    "samples": [
+      1.111,
+      3.333,
+      5.556,
+      7.778,
+      10,
+      12.222,
+      14.444,
+      16.667,
+      18.889
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 18,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.4:1; WCAG AA requires 4.5:1.",
+        "text": "banks · gateways · e-wallets",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(246,247,249)",
+        "ratio": 2.4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(107,114,126)",
+        "large": false,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 323.375,
+          "y": 516.5,
+          "width": 285.609375,
+          "height": 22
+        },
+        "time": 10,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.4:1; WCAG AA requires 4.5:1.",
+        "text": "typed import batch",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(246,247,249)",
+        "ratio": 2.4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(107,114,126)",
+        "large": false,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 740.984375,
+          "y": 516.5,
+          "width": 183.609375,
+          "height": 22
+        },
+        "time": 10,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.4:1; WCAG AA requires 4.5:1.",
+        "text": "integer minor units",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(246,247,249)",
+        "ratio": 2.4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(107,114,126)",
+        "large": false,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(5) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1056.59375,
+          "y": 516.5,
+          "width": 193.8125,
+          "height": 22
+        },
+        "time": 10,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.4:1; WCAG AA requires 4.5:1.",
+        "text": "deterministic scoring",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(246,247,249)",
+        "ratio": 2.4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(107,114,126)",
+        "large": false,
+        "selector": "div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1382.40625,
+          "y": 516.5,
+          "width": 214.203125,
+          "height": 22
+        },
+        "time": 10,
+        "times": [
+          10
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.58:1; WCAG AA requires 4.5:1.",
+        "text": "Reconciliation · proposed 1:1",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.58,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(112,119,132)",
+        "large": false,
+        "selector": "#mt-label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/match.html",
+        "bbox": {
+          "x": 284,
+          "y": 357.5,
+          "width": 802,
+          "height": 26
+        },
+        "time": 14.444,
+        "times": [
+          14.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.58:1; WCAG AA requires 4.5:1.",
+        "text": "BANK STATEMENT · 12 Mar",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.58,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(112,119,132)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(3) > div > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/match.html",
+        "bbox": {
+          "x": 311,
+          "y": 432.5,
+          "width": 262.203125,
+          "height": 25
+        },
+        "time": 14.444,
+        "times": [
+          14.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.58:1; WCAG AA requires 4.5:1.",
+        "text": "GATEWAY SETTLEMENT · 12 Mar",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.58,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(112,119,132)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(4) > div > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/match.html",
+        "bbox": {
+          "x": 311,
+          "y": 555.5,
+          "width": 307.8125,
+          "height": 25
+        },
+        "time": 14.444,
+        "times": [
+          14.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.4:1; WCAG AA requires 4.5:1.",
+        "text": "amount_minor BIGINT · no floats, ever",
+        "fg": "rgb(152,162,179)",
+        "bg": "rgb(246,247,249)",
+        "ratio": 2.4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(107,114,126)",
+        "large": false,
+        "selector": "div > div:nth-of-type(3) > div > div:nth-of-type(2) > div",
+        "dataAttributes": {},
+        "sourceFile": "compositions/match.html",
+        "bbox": {
+          "x": 1225,
+          "y": 678.1875,
+          "width": 460,
+          "height": 26
+        },
+        "time": 14.444,
+        "times": [
+          14.444
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.97:1; WCAG AA requires 3:1.",
+        "text": "0% errors.",
+        "fg": "rgb(6,118,71)",
+        "bg": "rgb(10,31,43)",
+        "ratio": 2.97,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(7,119,72)",
+        "large": true,
+        "selector": "#co-line2",
+        "dataAttributes": {
+          "data-start": "0.7",
+          "data-duration": "1.3"
+        },
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 752.75,
+          "y": 545.5728149414062,
+          "width": 414.5,
+          "height": 101
+        },
+        "time": 18.889,
+        "times": [
+          18.889
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.111,
+      5.556,
+      10,
+      14.444,
+      18.889
+    ],
+    "checked": 32,
+    "passed": 23
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"COCOK · reconciliation\" renders at 26 px for 5.00 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "COCOK · reconciliation",
+        "selector": "#tg-kicker",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tagline.html",
+        "bbox": {
+          "x": 736.91,
+          "y": 90,
+          "width": 446.17,
+          "height": 35
+        },
+        "time": 0.5,
+        "times": [
+          0.5
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 5,
+        "elements": [
+          {
+            "selector": "#tg-kicker",
+            "text": "COCOK · reconciliation",
+            "fontPx": 26,
+            "time": 0.5,
+            "seconds": 5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"banks · gateways · e-wallets\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "banks · gateways · e-wallets",
+        "selector": "#plc-1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 323.38,
+          "y": 519.95,
+          "width": 285.6,
+          "height": 22
+        },
+        "time": 5.75,
+        "times": [
+          5.75,
+          5.75,
+          6.375,
+          6.375,
+          6.875,
+          6.875,
+          7.5,
+          7.5,
+          8.75,
+          9.25
+        ],
+        "fontPx": 17,
+        "floorPx": 28,
+        "seconds": 4.75,
+        "elements": [
+          {
+            "selector": "#plc-1 > span:nth-of-type(1)",
+            "text": "banks · gateways · e-wallets",
+            "fontPx": 17,
+            "time": 5.75,
+            "seconds": 4.75
+          },
+          {
+            "selector": "#plc-2 > span:nth-of-type(1)",
+            "text": "typed import batch",
+            "fontPx": 17,
+            "time": 6.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#plc-3 > span:nth-of-type(1)",
+            "text": "integer minor units",
+            "fontPx": 17,
+            "time": 6.875,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#plc-4 > span:nth-of-type(1)",
+            "text": "deterministic scoring",
+            "fontPx": 17,
+            "time": 7.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#pl-reports > span:nth-of-type(1)",
+            "text": "matched ✓",
+            "fontPx": 18,
+            "time": 8.75,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#pl-exceptions > span:nth-of-type(1)",
+            "text": "needs review",
+            "fontPx": 18,
+            "time": 9.25,
+            "seconds": 1.25
+          },
+          {
+            "selector": "#plc-1",
+            "text": "CSV statements",
+            "fontPx": 26,
+            "time": 5.75,
+            "seconds": 4.75
+          },
+          {
+            "selector": "#plc-2",
+            "text": "Ingest",
+            "fontPx": 26,
+            "time": 6.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#plc-3",
+            "text": "Normalize",
+            "fontPx": 26,
+            "time": 6.875,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#plc-4",
+            "text": "Matching",
+            "fontPx": 26,
+            "time": 7.5,
+            "seconds": 3
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Exceptions queue needs review\" (4 words) is on screen 1.23 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Exceptions queue needs review",
+        "selector": "#pl-exceptions",
+        "dataAttributes": {},
+        "sourceFile": "compositions/pipeline.html",
+        "bbox": {
+          "x": 1021.11,
+          "y": 661.95,
+          "width": 244.12,
+          "height": 34
+        },
+        "time": 9.172,
+        "words": 4,
+        "seconds": 1.234,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 8.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.25,
+            "opacity": 0.83,
+            "heightPx": 34
+          },
+          {
+            "time": 9.375,
+            "opacity": 0.99,
+            "heightPx": 34
+          },
+          {
+            "time": 9.5,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 9.625,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 10,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 10.125,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 10.25,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 10.375,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 10.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.75,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 9 text elements stay under it for 0.5 s or more, the smallest \"BANK STATEMENT · 12 Mar\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "BANK STATEMENT · 12 Mar",
+        "selector": "#mtr-1 > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/match.html",
+        "bbox": {
+          "x": 582.05,
+          "y": 432.51,
+          "width": 262.2,
+          "height": 25
+        },
+        "time": 10.75,
+        "times": [
+          10.5,
+          10.75,
+          10.75,
+          11,
+          11,
+          11.25,
+          11.25,
+          11.75,
+          11.75
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 4.75,
+        "elements": [
+          {
+            "selector": "#mtr-1 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "BANK STATEMENT · 12 Mar",
+            "fontPx": 19,
+            "time": 10.75,
+            "seconds": 4.75
+          },
+          {
+            "selector": "#mtr-2 > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "GATEWAY SETTLEMENT · 12 Mar",
+            "fontPx": 19,
+            "time": 11.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "#mt-label",
+            "text": "Reconciliation · proposed 1:1",
+            "fontPx": 20,
+            "time": 10.5,
+            "seconds": 5
+          },
+          {
+            "selector": "div.mono",
+            "text": "amount_minor BIGINT · no floats, ever",
+            "fontPx": 20,
+            "time": 11,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#mt-score-head > span:nth-of-type(1)",
+            "text": "match score · reference + amount + date",
+            "fontPx": 22,
+            "time": 11.75,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#mt-score-val",
+            "text": "0.01",
+            "fontPx": 22,
+            "time": 11.75,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#mtr-1 > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "TRANSFER masuk",
+            "fontPx": 25,
+            "time": 10.75,
+            "seconds": 4.75
+          },
+          {
+            "selector": "#mt-side > p:nth-of-type(1)",
+            "text": "Reference, amount, date, counterparty, description — the accountant sees exactly why it matched.",
+            "fontPx": 25,
+            "time": 11,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#mtr-2 > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "Xendit payout",
+            "fontPx": 25,
+            "time": 11.25,
+            "seconds": 4.25
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 17 text elements stay under it for 0.5 s or more, the smallest \"REVIEW\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "REVIEW",
+        "selector": "#exr-1 > div:nth-of-type(2) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/exceptions.html",
+        "bbox": {
+          "x": 1355.65,
+          "y": 456.5,
+          "width": 57.61,
+          "height": 21
+        },
+        "time": 15.75,
+        "times": [
+          15.375,
+          15.75,
+          15.75,
+          15.75,
+          15.75,
+          16.25,
+          16.25,
+          16.25,
+          16.25,
+          16.75,
+          16.75,
+          16.75,
+          16.75,
+          17.25,
+          17.25,
+          17.25,
+          17.25
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 2.75,
+        "elements": [
+          {
+            "selector": "#exr-1 > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "REVIEW",
+            "fontPx": 16,
+            "time": 15.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#exr-2 > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "REVIEW",
+            "fontPx": 16,
+            "time": 16.25,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#exr-3 > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "REVIEW",
+            "fontPx": 16,
+            "time": 16.75,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#exr-4 > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "REVIEW",
+            "fontPx": 16,
+            "time": 17.25,
+            "seconds": 1.25
+          },
+          {
+            "selector": "#exr-1 > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "BANK · 12 Mar",
+            "fontPx": 17,
+            "time": 15.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#exr-2 > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "GATEWAY · 12 Mar",
+            "fontPx": 17,
+            "time": 16.25,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#exr-3 > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "EWALLET · 13 Mar",
+            "fontPx": 17,
+            "time": 16.75,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#exr-4 > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "BANK · 13 Mar",
+            "fontPx": 17,
+            "time": 17.25,
+            "seconds": 1.25
+          },
+          {
+            "selector": "#exr-1 > div:nth-of-type(1)",
+            "text": "TRANSFER masuk · no reference",
+            "fontPx": 25,
+            "time": 15.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#exr-2 > div:nth-of-type(1)",
+            "text": "fee deducted mid-transfer",
+            "fontPx": 25,
+            "time": 16.25,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#exr-3 > div:nth-of-type(1)",
+            "text": "split settlement · partial",
+            "fontPx": 25,
+            "time": 16.75,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#exr-4 > div:nth-of-type(1)",
+            "text": "unknown counterparty",
+            "fontPx": 25,
+            "time": 17.25,
+            "seconds": 1.25
+          },
+          {
+            "selector": "#ex-headtext > span:nth-of-type(1)",
+            "text": "only what doesn't match reaches a human",
+            "fontPx": 26,
+            "time": 15.375,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#exr-1 > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Rp410.000",
+            "fontPx": 26,
+            "time": 15.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#exr-2 > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Rp6.500",
+            "fontPx": 26,
+            "time": 16.25,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#exr-3 > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Rp275.000",
+            "fontPx": 26,
+            "time": 16.75,
+            "seconds": 1.75
+          },
+          {
+            "selector": "#exr-4 > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Rp1.120.000",
+            "fontPx": 26,
+            "time": 17.25,
+            "seconds": 1.25
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"8 open · resolve or dismiss, every action audited\" (8 words) is on screen 1.70 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "8 open · resolve or dismiss, every action audited",
+        "selector": "#ex-caption",
+        "dataAttributes": {},
+        "sourceFile": "compositions/exceptions.html",
+        "bbox": {
+          "x": 616.11,
+          "y": 859.43,
+          "width": 687.7799999999999,
+          "height": 36
+        },
+        "time": 16.703,
+        "words": 8,
+        "seconds": 1.703,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 16.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.75,
+            "opacity": 0.75,
+            "heightPx": 36
+          },
+          {
+            "time": 16.875,
+            "opacity": 0.97,
+            "heightPx": 36
+          },
+          {
+            "time": 17,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 17.125,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 18,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 18.125,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 18.25,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 18.375,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 18.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.75,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"unknown counterparty BANK · 13 Mar\" (5 words) is on screen 1.23 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "unknown counterparty BANK · 13 Mar",
+        "selector": "#exr-4 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/exceptions.html",
+        "bbox": {
+          "x": 488.26,
+          "y": 735,
+          "width": 276.1600000000001,
+          "height": 30
+        },
+        "time": 17.172,
+        "words": 5,
+        "seconds": 1.234,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 16.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.25,
+            "opacity": 0.8,
+            "heightPx": 30
+          },
+          {
+            "time": 17.375,
+            "opacity": 0.99,
+            "heightPx": 30
+          },
+          {
+            "time": 17.5,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 17.625,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 18,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 18.125,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 18.25,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 18.375,
+            "opacity": 1,
+            "heightPx": 30
+          },
+          {
+            "time": 18.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.75,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"p95 9.4ms.\" (2 words) is on screen 1.83 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "p95 9.4ms.",
+        "selector": "#co-line1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 738.41,
+          "y": 493.99,
+          "width": 443.16999999999996,
+          "height": 101
+        },
+        "time": 18.172,
+        "words": 2,
+        "seconds": 1.832,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 17.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.25,
+            "opacity": 0.83,
+            "heightPx": 101
+          },
+          {
+            "time": 18.375,
+            "opacity": 0.99,
+            "heightPx": 101
+          },
+          {
+            "time": 18.5,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 18.625,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.5,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.625,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.75,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.875,
+            "opacity": 1,
+            "heightPx": 101
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"0% errors.\" (2 words) is on screen 1.23 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "0% errors.",
+        "selector": "#co-line2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 752.75,
+          "y": 545.57,
+          "width": 414.5,
+          "height": 101
+        },
+        "time": 18.773,
+        "words": 2,
+        "seconds": 1.23,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 18.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.75,
+            "opacity": 0.32,
+            "heightPx": 101
+          },
+          {
+            "time": 18.875,
+            "opacity": 0.9,
+            "heightPx": 101
+          },
+          {
+            "time": 19,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.125,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.25,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.5,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.625,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.75,
+            "opacity": 1,
+            "heightPx": 101
+          },
+          {
+            "time": 19.875,
+            "opacity": 1,
+            "heightPx": 101
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"github.com/favzqn/cocok\" (4 words) is on screen 0.73 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "github.com/favzqn/cocok",
+        "selector": "#co-url",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 740.71,
+          "y": 650.14,
+          "width": 438.55999999999995,
+          "height": 39.72000000000003
+        },
+        "time": 19.273,
+        "words": 4,
+        "seconds": 0.73,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 19,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.25,
+            "opacity": 0.29,
+            "heightPx": 38
+          },
+          {
+            "time": 19.375,
+            "opacity": 0.88,
+            "heightPx": 40
+          },
+          {
+            "time": 19.5,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 19.625,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 19.75,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 19.875,
+            "opacity": 1,
+            "heightPx": 40
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 160
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

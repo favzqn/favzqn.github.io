@@ -1,0 +1,98 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #hk-blob-1 {
+      width: 700px;
+      height: 700px;
+      top: -220px;
+      left: -160px;
+      background: radial-gradient(circle, rgb(79 70 229 / 0.16) 0%, transparent 70%);
+    }
+    #hk-blob-2 {
+      width: 620px;
+      height: 620px;
+      bottom: -200px;
+      right: -140px;
+      background: radial-gradient(circle, rgb(99 102 241 / 0.14) 0%, transparent 70%);
+    }
+    #hk-badge {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      color: #6366f1;
+      margin-bottom: 40px;
+    }
+    #hk-h1 {
+      font-size: 108px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: #0f172a;
+      opacity: 0;
+      text-align: center;
+      line-height: 1.1;
+    }
+    #hk-h2 {
+      font-size: 108px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: #4f46e5;
+      opacity: 0;
+      text-align: center;
+      line-height: 1.1;
+      margin-top: 6px;
+    }
+    #hk-sub {
+      margin-top: 44px;
+      font-size: 30px;
+      color: #64748b;
+      opacity: 0;
+      text-align: center;
+      max-width: 1200px;
+      line-height: 1.45;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div class="blob" id="hk-blob-1" data-layout-ignore></div>
+    <div class="blob" id="hk-blob-2" data-layout-ignore></div>
+    <div id="hk-badge" class="clip" data-start="0" data-duration="5.4">FREE · NONPROFIT · NO SIGN-UP</div>
+    <div id="hk-h1" class="clip" data-start="1.2" data-duration="4.2">Step into the story.</div>
+    <div id="hk-h2" class="clip" data-start="2.2" data-duration="3.2">You live it.</div>
+    <div id="hk-sub" class="clip" data-start="3.2" data-duration="2.2">
+      Interactive stories about mental health, relationships, money, and life.
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hk-blob-1", { opacity: 0 }, { opacity: 1, duration: 1, ease: "power2.out" }, 0);
+    tl.fromTo("#hk-blob-2", { opacity: 0 }, { opacity: 1, duration: 1, ease: "power2.out" }, 0.3);
+    tl.fromTo(
+      "#hk-h1",
+      { opacity: 0, y: 30, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power4.out" },
+      1.2
+    );
+    tl.fromTo(
+      "#hk-h2",
+      { opacity: 0, y: 30, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power4.out" },
+      2.2
+    );
+    tl.fromTo(
+      "#hk-sub",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" },
+      3.2
+    );
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

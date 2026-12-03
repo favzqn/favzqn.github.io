@@ -1,0 +1,106 @@
+### Keyword Opportunity Table
+
+| # | Keyword | Cluster | Intent | Difficulty | Opportunity | Volume | Current ranking (observed) | Action | Target |
+|---|---------|---------|--------|------------|-------------|--------|---------------------------|--------|--------|
+| 1 | ai test case generator | ai-qa-testing | Commercial | High | Medium | null | not in top-10 (Brave); SERP = CloudQA, TestCollab, aqua, Workik, CodeKru, Keploy | reframe post: first-hand workflow + tool comparison + FAQ | /ai-test-case-generator |
+| 2 | ai test case generation tools comparison | ai-qa-testing | Commercial | High | High | null | TestCollab '10 Best AI Test Case Generation Tools (2026)' ranks; no fau.ai.id UR | new listicle: 8-10 tools, pricing, screenshots | /blog (new) |
+| 3 | ai test case generator open source | ai-qa-testing | Commercial | Medium | Medium | null | related-query demand only | sub-section: open-source vs SaaS with repos | /ai-test-case-generator |
+| 4 | automate jira test execution | ai-qa-testing | Informational | Medium | Medium | null | SmartBear, Atlassian (Xray), Testsigma, Atlassian Community; site absent | REST API steps + FAQ answering PAA | /ai-test-execution-automation |
+| 5 | jira rest api test execution automation | ai-qa-testing | Informational | Medium | Medium | null | Medium (Zephyr+Rest Assured), StackOverflow, Zephyr Scale API docs | concrete API call examples | /ai-test-execution-automation |
+| 6 | playwright mock webcam testing | ai-qa-testing | Informational | Medium | High | null | maddevs.io #1, Medium, StackOverflow x3, GitHub issues, Zenn, STRICH; site absen | restructure around exact flags; target rows 7-8 | /playwright-biometric-testing |
+| 7 | playwright use-file-for-fake-video-capture y4m | ai-qa-testing | Informational | Low-Medium | High | null | PAA answered by maddevs.io; site coverage unverified (post not re-fetched) | add flag/format reference H2 | /playwright-biometric-testing |
+| 8 | does use-fake-device-for-media-stream work headless | ai-qa-testing | Informational | Low | High | null | PAA answered by maddevs.io | FAQ answer with headless=False caveat | /playwright-biometric-testing |
+| 9 | amazon s3 cors error fix | aws-cloud | Informational | High | Medium | null | AWS docs #1, Medium, StackOverflow x4, AWS re:Post, dev.to, jun711; site absent | expand 375w stub: JSON, ordered fixes, localhost/presigned | /s3-cors-error |
+| 10 | s3 cors error cloudfront | aws-cloud | Informational | Medium | High | null | live PAA (logeshwaran.org); no fau.ai.id coverage | new H2: origin request policy vs response headers policy + i | /s3-cors-error |
+| 11 | s3 cors configuration json example | aws-cloud | Informational | Medium | Medium | null | AWS docs, C# Corner, StackOverflow | lead post with paste-ready JSON rule | /s3-cors-error |
+| 12 | cara mengatasi CORS amazon S3 | aws-cloud-id | Informational | Low-Medium | High | null | own fauzanf.medium.com post mid-SERP; fau.ai.id ABSENT; EN results for ID query | ID H1/meta/first-para; self-canonical, noindex Medium | /s3-cors-error |
+| 13 | amazon s3 object lambda tutorial | aws-cloud | Informational | High | Low-Medium | null | AWS docs #1-2 (maintenance/retirement note — TO CONFIRM), Medium x3, intuitive.c | update post: deprecation notice + alternatives | /s3-object-lambda |
+| 14 | test automation framework architecture | ai-qa-testing | Informational | High | Medium | null | augmentcode, TestUnity, Medium, Microsoft Community, Sauce Labs | pillar framework-vs-tool section | /test-automation-at-scale |
+| 15 | scaling test automation thousands of tests | ai-qa-testing | Informational | Medium | High | null | Medium, augmentcode, Cycle Labs, Abstracta (12,000-test case); exact post topic | numbers-first intro + PAA answers; title <=60 chars | /test-automation-at-scale |
+| 16 | test automation framework vs tool | ai-qa-testing | Informational | Low | High | null | PAA live on scale query | FAQ entry on pillar | /test-automation-at-scale |
+| 17 | belajar aws elastic beanstalk | aws-cloud-id | Informational | Medium | Medium | null | SERP untested (budget) — corpus only; post 937w | add ID meta keywords tutorial/cara | /beanstalk |
+| 18 | cara setup cloudfront cdn | aws-cloud-id | Informational | Low-Medium | High | null | SERP untested (budget) — corpus only; post 299w stub | expand >=800w hands-on config, ID keywords | /cloudfront |
+| 19 | amazon codeguru code review tutorial | aws-cloud-id | Informational | Medium | Medium | null | SERP untested (budget) — corpus only; post 242w stub | TO CONFIRM service still exists before expanding | /codeguru |
+| 20 | webassembly emscripten tutorial beginner | webassembly | Informational | Medium | Medium | null | SERP untested — fetch HTTP 429; inlinks=1 orphan risk | internal links; re-test SERP next pass | /emscripten |
+| 21 | fauzan fathurrahman | brand | Navigational | Low (entity work) | High | null | fau.ai.id NOT in top-10: LinkedIn #1, Instagram, ZoomInfo x2, Goodreads, Dealls, | Person schema + sameAs; profile cross-links | / |
+| 22 | fauzan fathurrahman sdet | brand | Navigational | Low | High | null | LinkedIn (SDET at FrankieOne / AWS Community Builder) ranks; site absent | /experience title/meta mention SDET + AWS Community Builder | /experience |
+| 23 | how to build engineering mentorship program | career-mentoring | Informational | Medium | Medium | null | SERP untested (budget) — corpus only; post 1,433w inlinks=2 | retitle/meta toward query; add program structure + metrics | /mentoring-180-engineers |
+| 24 | retrieval practice | garden-learning | Informational | Medium | Low | null | SERP untested — corpus only; spoke 260w inlinks=7 | fix spoke↔hub links before chasing rankings | /garden/books/a-mind-for-numbers/concepts/retrieval-practice |
+
+Data source: mixed: rows 1-16 = WebSearch (Brave, this session); rows 17-24 = corpus discovery fallback (raw/keyword-discovery.json). autocomplete_status=disabled.
+
+_No DataForSEO/GSC/Ahrefs. search_volume, difficulty_score, current_position null in ALL rows. est_difficulty/opportunity qualitative from top-10 SERP competition. No volumes invented._
+
+### PAA / Questions
+
+| Question | Source | Intent | Funnel | Answered on site? | Target |
+|----------|--------|--------|--------|--------------------|--------|
+| How do I fix S3 CORS errors when the files are served through CloudFront? | live_serp_paa | Informational | MOFU | No | /s3-cors-error |
+| What video file format is required for --use-file-for-fake-video-capture? | live_serp_paa | Informational | MOFU | Yes | /playwright-biometric-testing |
+| What does --use-fake-device-for-media-stream do in Chrome? | live_serp_paa | Informational | MOFU | Yes | /playwright-biometric-testing |
+| Does --use-fake-device-for-media-stream work in Playwright headless mode? | live_serp_paa | Informational | MOFU | Yes | /playwright-biometric-testing |
+| What is the difference between a test automation framework and a test automation tool? | live_serp_paa | Informational | MOFU | No | /test-automation-at-scale |
+| What does "test automation at scale" actually mean? | live_serp_paa | Informational | MOFU | Yes | /test-automation-at-scale |
+| Can AI agents replace a test automation framework? | live_serp_paa | Informational | MOFU | No | /test-automation-at-scale |
+| Can Jira automatically generate test cycles? | live_serp_paa | Informational | MOFU | No | /ai-test-execution-automation |
+| How do I create a test cycle in Jira? | live_serp_paa | Informational | MOFU | No | /ai-test-execution-automation |
+| What is a test cycle in Jira? | live_serp_paa | Informational | MOFU | No | /ai-test-execution-automation |
+| What is Fauzan Fathurrahman's latest job experience? | live_serp_paa | Navigational | MOFU | Yes | /experience |
+| ai test case generator jira | autocomplete_or_forum | Commercial | MOFU | Yes | /ai-test-case-generator |
+| ai test case generator open-source | autocomplete_or_forum | Commercial | MOFU | No | /ai-test-case-generator |
+| aws s3 cors error localhost / s3 cors error presigned url | autocomplete_or_forum | Informational | MOFU | No | /s3-cors-error |
+| how to scale test automation / test automation framework architecture | autocomplete_or_forum | Informational | MOFU | Yes | /test-automation-at-scale |
+| jira rest api update test execution / xray api test execution | autocomplete_or_forum | Informational | MOFU | No | /ai-test-execution-automation |
+| s3 object lambda vs lambda / s3 object lambda limits | autocomplete_or_forum | Informational | MOFU | No | /s3-object-lambda |
+
+### Competitor Snapshot
+
+Selection: top organic results on category queries, WebSearch (Brave, this session); competitors observed not fetched (budget/security)
+
+| Competitor | Observed strength |
+|------------|-------------------|
+| testcollab.com (query: ai test case generator) | 10 Best AI Test Case Generation Tools (2026 Comparison) — {"landing_pages": "blog hub + feature pages; site has 1 narrative post, no listicle", "depth": "10-vendor comparison, screenshots, timestamps", "proof": "vendor-authored with revie |
+| maddevs.io (query: playwright fake camera webcam testing) | Playwright Fake Audio & Video Input for Web App Testing (#1) — {"landing_pages": "single deep write-up; site post (1,437w) absent from SERP", "depth": "exact Chrome flags, WAV vs Y4M table, Python+PyTest code", "proof": "runnable code; site fi |
+| logeshwaran.org (query: amazon s3 cors error fix) | S3 CORS Error: The Exact JSON and Every Fix, in Order (PAA answer) — {"landing_pages": "one ordered-fix post; site /s3-cors-error = 375w stub", "depth": "paste-ready JSON per scenario incl. CloudFront", "proof": "curl verification steps; site: none  |
+
+### Content Gap Matrix
+
+| Topic | Gap type | Funnel | Why it matters | Format | Priority | Effort |
+|-------|----------|--------|----------------|--------|----------|--------|
+| Brand entity fauzan fathurrahman | entity/landing | navigational | site absent from own-brand top-10; LinkedIn+ZoomInfo own SERP | Person schema + sameAs + profile cross-links | P0 | Low |
+| AI test case tools comparison | format | commercial | only commercial cluster with relevant URL; vendors+Reddit own SERP | new listicle 8-10 tools with pricing | P0 | Medium |
+| S3 CORS fix library | depth | mid | live CloudFront PAA uncovered; ID query serves Medium not site | rewrite >=800w JSON-first + ID intro | P0 | Medium |
+| Playwright fake-media reference | paa_coverage | mid | rival ranks via flag/format H2s | flag reference + Y4M + headless FAQ | P1 | Low |
+| Jira test-execution API steps | depth | mid | 3 live test-cycle PAAs unanswered | REST API walkthrough + FAQ | P1 | Medium |
+| AWS ID cluster (beanstalk/cloudfront/codeguru) | thin_untested | top | 242-937w, inlinks 1-3, SERP untested | expand >=800w, ID meta keywords | P1 | High |
+| Syndicated Medium outranks domain | canonical_duplication | mid | fauzanf.medium.com ranks for ID S3 query, site doesn't | self-canonical/noindex Medium | P1 | Low |
+| WebAssembly/Emscripten | orphan_risk | top | inlinks=1, SERP 429 untested | internal links; re-test SERP | P2 | Low |
+| Garden book hubs | internal_links | top | 60+ pages 240-400w, inlinks 1-7, bare titles | hub strengthening + bidirectional links + contextual titles | P2 | Medium |
+| Mentorship program query | intent_framing | mid | 1,433w first-hand post, query-shaped title absent | retitle/meta toward 'build engineering mentorship program' | P2 | Low |
+
+### Assistant Visibility — Search & Entity Grounding Check (WebSearch Proxy)
+
+Tested: 2026-12-03 · Recheck: 2027-01-02
+
+| Query | Type | Appeared? | Domain cited? | Sources cited | Errors |
+|-------|------|-----------|---------------|---------------|--------|
+| "Fauzan Fathurrahman" | brand | No | No | id.wikipedia.org/wiki/Fauzan, fauzanet.co.id, kpopsquad.com, pejabat.id, opini.teknokrat.ac.id | none re: site (site absent) |
+| "Fauzan Fathurrahman" software engineer | brand | No | No | id.wikipedia.org/wiki/Fauzan, fauzanet.co.id, kpopsquad.com, pejabat.id | none re: site |
+| "Fauzan Fathurrahman" FrankieOne | use-case | No | No | id.wikipedia.org/wiki/Fauzan, fauzanet.co.id, kpopsquad.com, pejabat.id/profil/fauz | none re: site |
+| test automation engineer Indonesia Playwright K6 site:fau.ai.id | category | No | No |  | n/a |
+| "fau.ai.id" | use-case | No | No |  | n/a |
+
+_Point-in-time: answers vary by engine, session, and location. Not a Live Assistant Visibility Snapshot._
+
+### Off-Site Entity Consistency Matrix
+
+| Platform | URL | Links to site? | Name match | Facts status | Notes |
+|----------|-----|----------------|------------|--------------|-------|
+| Site | https://fau.ai.id/ | True | True | baseline | Bandung; ex-FrankieOne Senior SDET; Chatbiz YC W21; 180+ mentored |
+| GitHub | https://github.com/favzqn | False | True | mismatch | location Bandung matches; bio states Psychology student/Qatar, no engineering role, no site link; pinned repos match site projects |
+| LinkedIn | https://www.linkedin.com/in/fauzan-fathurrahman/ | untested | untested | untested | fetch blocked HTTP 999 |
+| X/YouTube/Wikidata/GBP | None | False | False | absent | no sameAs declared anywhere |
+| Wikidata Fauzan | https://id.wikipedia.org/wiki/Fauzan | False | collision | different entity | footballer; no disambiguation from site |
+
+- Contradiction: GitHub bio 'Psychology student/Qatar' vs site senior software engineer persona
+- Contradiction: GitHub profile lacks link to canonical domain fau.ai.id

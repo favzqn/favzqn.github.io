@@ -1,0 +1,240 @@
+[
+  {
+    "title": "Brand SERP: fau.ai.id absent from own-name top-10",
+    "severity": "High",
+    "description": "Brave query \"fauzan fathurrahman\" (this session): fau.ai.id not in top-10. LinkedIn #1 (SDET at FrankieOne | AWS Community Builder), second LinkedIn, Instagram, ZoomInfo x2, Goodreads, Dealls, YouTube, Pinterest; GitHub favzqn.github.io repo ranks. Own entity owned by third parties.",
+    "recommendation": "Person JSON-LD with sameAs (LinkedIn/GitHub/Dealls/YouTube); consistent bio links into site from ranked profiles; /experience title/meta mention 'Fauzan Fathurrahman — SDET'.",
+    "effort": "Low",
+    "surface": "homepage",
+    "verify_check": "Brave query \"fauzan fathurrahman\": fau.ai.id within top-10."
+  },
+  {
+    "title": "Duplicate meta descriptions destroy keyword clustering",
+    "severity": "High",
+    "description": "88/99 pages serve identical description ('Product-minded software engineer… api to production'). Every page advertises same keywords; top-16 corpus n-gram keywords ('api to production', 'product minded software' freq 88) are artifacts of this. Cluster differentiation impossible while it persists.",
+    "recommendation": "Unique description per URL (fixes/04-titles-and-descriptions.csv, findings/content.md); pull from H1/first paragraph.",
+    "effort": "Medium",
+    "surface": "on_page_metadata",
+    "verify_check": "Re-crawl: duplicate_descriptions empty or <5."
+  },
+  {
+    "title": "Commercial gap: no AI test case tools comparison/listicle",
+    "severity": "High",
+    "description": "SERP 'ai test case generator' = vendor pages (CloudQA, TestCollab, aqua, Workik, CodeKru, Keploy, Autify, TestGrid) + Reddit; site narrative post absent from top-10. TestCollab ranks with '10 Best AI Test Case Generation Tools (2026)'. No listicle on fau.ai.id.",
+    "recommendation": "New listicle (8-10 tools, pricing, screenshots) or comparison section on /ai-test-case-generator; target related searches 'ai test case generator jira', 'open-source'.",
+    "effort": "Medium",
+    "surface": "blog",
+    "verify_check": "URL appears in Brave top-20 for 'ai test case generator comparison'."
+  },
+  {
+    "title": "S3 CORS post too thin; own Medium syndication outranks domain",
+    "severity": "High",
+    "description": "/s3-cors-error = 375w vs logeshwaran.org 'Exact JSON and every fix, in order' (PAA answer). For 'cara mengatasi CORS amazon S3', fauzanf.medium.com ranks mid-SERP; fau.ai.id absent. Live PAA 'fix S3 CORS via CloudFront' uncovered.",
+    "recommendation": "Rewrite >=800w: paste-ready JSON first, ordered fixes (console/CLI/presigned/localhost), CloudFront origin-request vs response-headers policy section, Indonesian intro. Self-canonical or noindex Medium post.",
+    "effort": "Medium",
+    "surface": "blog",
+    "verify_check": "Word count >=800; fau.ai.id present for 'cara mengatasi CORS amazon S3'; Medium self-canonical."
+  },
+  {
+    "title": "Playwright fake-media post misses PAA-answerable sections",
+    "severity": "Medium",
+    "description": "/playwright-biometric-testing (1,437w) absent from SERP 'playwright fake camera webcam testing'; maddevs.io #1 via exact Chrome flags, Y4M table, code. Live PAAs: headless-mode question, --use-file-for-fake-video-capture format, flag definition.",
+    "recommendation": "Add H2s: flag reference (--use-fake-device-for-media-stream, --use-file-for-fake-video-capture, Y4M), headless caveats, FAQ matching PAA wording verbatim.",
+    "effort": "Low",
+    "surface": "blog",
+    "verify_check": "Post contains Y4M + flag names in H2/H3."
+  },
+  {
+    "title": "Jira test-execution post lacks API walkthrough; PAA x3 uncovered",
+    "severity": "Medium",
+    "description": "/ai-test-execution-automation = 629w narrative. SERP owned by SmartBear, Atlassian, Testsigma; three live PAAs about Jira test cycles unanswered on site. Related: 'jira rest api update test execution', 'xray api test execution'.",
+    "recommendation": "Add REST API step-by-step (create/update test execution), FAQ for 3 test-cycle PAAs, link from /test-automation-at-scale.",
+    "effort": "Medium",
+    "surface": "blog",
+    "verify_check": "Post contains API endpoint examples + FAQ covering 'test cycle' questions."
+  },
+  {
+    "title": "AWS ID-language cluster thin and unlinked (pillar missing)",
+    "severity": "Medium",
+    "description": "5 AWS posts (s3-cors 375w, s3-object-lambda 489w, cloudfront 299w, codeguru 242w, beanstalk 937w), inlinks 1-6, no AWS hub page. ID-query SERPs untested (search budget); EN results served for 'cara mengatasi CORS amazon S3' signals thin ID supply.",
+    "recommendation": "Create /aws/ hub; expand 4 stubs >=800w with hands-on config; ID meta keywords. TO CONFIRM Amazon CodeGuru availability before investing.",
+    "effort": "High",
+    "surface": "blog",
+    "verify_check": "Hub lists 5 spokes bidirectionally; word counts >=800 on stubs."
+  },
+  {
+    "title": "Test-automation pillar under-targets live PAA questions",
+    "severity": "Medium",
+    "description": "/test-automation-at-scale (1,235w, first-hand 10,000+ tests) ranks nowhere for 'test automation framework scale thousands of tests' (augmentcode, Medium, Cycle Labs, Abstracta rank). 3 live PAAs uncovered; related: 'how to scale test automation', 'test automation framework architecture'.",
+    "recommendation": "Numbers-first intro, answer 3 PAAs verbatim in FAQ, framework-vs-tool section, title <=60 chars, spoke links from ai-test-* posts.",
+    "effort": "Low",
+    "surface": "blog",
+    "verify_check": "FAQ contains 3 PAA questions verbatim; title_len <=60."
+  },
+  {
+    "title": "Garden concept pages: thin, weak inlinks, context-free titles",
+    "severity": "Medium",
+    "description": "60+ /garden/**/concepts|entities pages 240-400w, inlinks 1-7, titles = bare concept + brand. Book hubs exist but spoke↔hub links incomplete. 'fallacies fauzan' cannibalization candidates = title-template artifacts, discarded.",
+    "recommendation": "Strengthen book hubs, spoke↔hub bidirectional links, titles add book context ('Chunking — A Mind for Numbers notes').",
+    "effort": "Medium",
+    "surface": "garden",
+    "verify_check": "Sample concept page inlinks >=3 incl. hub; title contains book name."
+  },
+  {
+    "title": "Cannibalization: blog vs project page share 'test case generator'",
+    "severity": "Medium",
+    "description": "/ai-test-case-generator and /projects/ai-test-generator both carry 'test case' in title+H1. Secondary: 'fat loss forever' hub vs pyramid spoke; 'amazon s3' across 2 posts (different intents, acceptable).",
+    "recommendation": "Blog owns 'AI test case generator' query intent; project page = tool name + 'open-source project'. Differentiate metas (blocked by duplicate-description issue).",
+    "effort": "Low",
+    "surface": "blog",
+    "verify_check": "Titles/H1s no longer share primary keyword; unique metas."
+  },
+  {
+    "title": "Emscripten post near-orphan; SERP untested",
+    "severity": "Low",
+    "description": "/emscripten 486w, inlinks=1, no cluster neighbors. SERP fetch 'emscripten webassembly tutorial beginner' returned HTTP 429 — competition unmeasured.",
+    "recommendation": "Internal links from homepage/projects/experience; re-test SERP next pass before content investment.",
+    "effort": "Low",
+    "surface": "blog",
+    "verify_check": "inlinks >=3 on /emscripten."
+  },
+  {
+    "title": "Mentoring post intent mismatch",
+    "severity": "Low",
+    "description": "/mentoring-180-engineers 1,433w first-hand; title 'From 0 to 180+ Mentees: Building a Mentorship Program That Actually Works' — query-shaped 'how to build engineering mentorship program' not targeted; inlinks=2; SERP untested.",
+    "recommendation": "Retitle/meta toward 'build an engineering mentorship program' + metrics; link from /experience, /hire.",
+    "effort": "Low",
+    "surface": "blog",
+    "verify_check": "Title contains 'mentorship program'; inlinks >=3."
+  },
+  {
+    "keyword_opportunities": {
+      "data_source": "mixed: rows 1-16 = WebSearch (Brave, this session); rows 17-24 = corpus discovery fallback (raw/keyword-discovery.json). autocomplete_status=disabled.",
+      "numeric_disclaimer": "No DataForSEO/GSC/Ahrefs. search_volume, difficulty_score, current_position null in ALL rows. est_difficulty/opportunity qualitative from top-10 SERP competition. No volumes invented.",
+      "websearch_budget": {"attempted": 9, "successful": 8, "discarded": "Bing (AI-junk), DuckDuckGo (cert expired), Mojeek/searx (captcha/403); emscripten query HTTP 429 untested"},
+      "rows": [
+        {"keyword": "ai test case generator", "cluster": "ai-qa-testing", "intent": "Commercial", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "not in top-10 (Brave); SERP = CloudQA, TestCollab, aqua, Workik, CodeKru, Keploy, logicballs, Autify, TestGrid + Reddit", "serp_features": ["ai_overview", "related_searches"], "recommended_action": "reframe post: first-hand workflow + tool comparison + FAQ", "target_url": "/ai-test-case-generator", "data_source": "WebSearch (Brave)"},
+        {"keyword": "ai test case generation tools comparison", "cluster": "ai-qa-testing", "intent": "Commercial", "est_difficulty": "High", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "TestCollab '10 Best AI Test Case Generation Tools (2026)' ranks; no fau.ai.id URL", "serp_features": ["listicle_serp"], "recommended_action": "new listicle: 8-10 tools, pricing, screenshots", "target_url": "/blog (new)", "data_source": "WebSearch (Brave)"},
+        {"keyword": "ai test case generator open source", "cluster": "ai-qa-testing", "intent": "Commercial", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "related-query demand only", "serp_features": ["related_searches"], "recommended_action": "sub-section: open-source vs SaaS with repos", "target_url": "/ai-test-case-generator", "data_source": "WebSearch (Brave)"},
+        {"keyword": "automate jira test execution", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SmartBear, Atlassian (Xray), Testsigma, Atlassian Community; site absent", "serp_features": ["paa: Can Jira automatically generate test cycles?", "paa: How do I create a test cycle in Jira?"], "recommended_action": "REST API steps + FAQ answering PAA", "target_url": "/ai-test-execution-automation", "data_source": "WebSearch (Brave)"},
+        {"keyword": "jira rest api test execution automation", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "Medium (Zephyr+Rest Assured), StackOverflow, Zephyr Scale API docs", "serp_features": ["related_searches: jira rest api update test execution, xray api test execution"], "recommended_action": "concrete API call examples", "target_url": "/ai-test-execution-automation", "data_source": "WebSearch (Brave)"},
+        {"keyword": "playwright mock webcam testing", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "maddevs.io #1, Medium, StackOverflow x3, GitHub issues, Zenn, STRICH; site absent", "serp_features": ["paa", "videos"], "recommended_action": "restructure around exact flags; target rows 7-8", "target_url": "/playwright-biometric-testing", "data_source": "WebSearch (Brave)"},
+        {"keyword": "playwright use-file-for-fake-video-capture y4m", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Low-Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "PAA answered by maddevs.io; site coverage unverified (post not re-fetched)", "serp_features": ["paa: required video format (Y4M)"], "recommended_action": "add flag/format reference H2", "target_url": "/playwright-biometric-testing", "data_source": "WebSearch (Brave)"},
+        {"keyword": "does use-fake-device-for-media-stream work headless", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Low", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "PAA answered by maddevs.io", "serp_features": ["paa: headless-mode question"], "recommended_action": "FAQ answer with headless=False caveat", "target_url": "/playwright-biometric-testing", "data_source": "WebSearch (Brave)"},
+        {"keyword": "amazon s3 cors error fix", "cluster": "aws-cloud", "intent": "Informational", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "AWS docs #1, Medium, StackOverflow x4, AWS re:Post, dev.to, jun711; site absent", "serp_features": ["paa", "related_searches: aws s3 cors error localhost, s3 cors error presigned url"], "recommended_action": "expand 375w stub: JSON, ordered fixes, localhost/presigned", "target_url": "/s3-cors-error", "data_source": "WebSearch (Brave)"},
+        {"keyword": "s3 cors error cloudfront", "cluster": "aws-cloud", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "live PAA (logeshwaran.org); no fau.ai.id coverage", "serp_features": ["paa: fix S3 CORS via CloudFront"], "recommended_action": "new H2: origin request policy vs response headers policy + invalidation", "target_url": "/s3-cors-error", "data_source": "WebSearch (Brave)"},
+        {"keyword": "s3 cors configuration json example", "cluster": "aws-cloud", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "AWS docs, C# Corner, StackOverflow", "serp_features": ["code_rich_serp"], "recommended_action": "lead post with paste-ready JSON rule", "target_url": "/s3-cors-error", "data_source": "WebSearch (Brave)"},
+        {"keyword": "cara mengatasi CORS amazon S3", "cluster": "aws-cloud-id", "intent": "Informational", "est_difficulty": "Low-Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "own fauzanf.medium.com post mid-SERP; fau.ai.id ABSENT; EN results for ID query", "serp_features": ["videos"], "recommended_action": "ID H1/meta/first-para; self-canonical, noindex Medium", "target_url": "/s3-cors-error", "data_source": "WebSearch (Brave)"},
+        {"keyword": "amazon s3 object lambda tutorial", "cluster": "aws-cloud", "intent": "Informational", "est_difficulty": "High", "opportunity": "Low-Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "AWS docs #1-2 (maintenance/retirement note — TO CONFIRM), Medium x3, intuitive.cloud", "serp_features": ["paa", "related_searches: s3 object lambda vs lambda"], "recommended_action": "update post: deprecation notice + alternatives", "target_url": "/s3-object-lambda", "data_source": "WebSearch (Brave)"},
+        {"keyword": "test automation framework architecture", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "High", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "augmentcode, TestUnity, Medium, Microsoft Community, Sauce Labs", "serp_features": ["paa: framework vs tool"], "recommended_action": "pillar framework-vs-tool section", "target_url": "/test-automation-at-scale", "data_source": "WebSearch (Brave)"},
+        {"keyword": "scaling test automation thousands of tests", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "Medium, augmentcode, Cycle Labs, Abstracta (12,000-test case); exact post topic", "serp_features": ["paa: what 'at scale' means"], "recommended_action": "numbers-first intro + PAA answers; title <=60 chars", "target_url": "/test-automation-at-scale", "data_source": "WebSearch (Brave)"},
+        {"keyword": "test automation framework vs tool", "cluster": "ai-qa-testing", "intent": "Informational", "est_difficulty": "Low", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "PAA live on scale query", "serp_features": ["paa"], "recommended_action": "FAQ entry on pillar", "target_url": "/test-automation-at-scale", "data_source": "WebSearch (Brave)"},
+        {"keyword": "belajar aws elastic beanstalk", "cluster": "aws-cloud-id", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SERP untested (budget) — corpus only; post 937w", "serp_features": [], "recommended_action": "add ID meta keywords tutorial/cara", "target_url": "/beanstalk", "data_source": "corpus discovery fallback"},
+        {"keyword": "cara setup cloudfront cdn", "cluster": "aws-cloud-id", "intent": "Informational", "est_difficulty": "Low-Medium", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SERP untested (budget) — corpus only; post 299w stub", "serp_features": [], "recommended_action": "expand >=800w hands-on config, ID keywords", "target_url": "/cloudfront", "data_source": "corpus discovery fallback"},
+        {"keyword": "amazon codeguru code review tutorial", "cluster": "aws-cloud-id", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SERP untested (budget) — corpus only; post 242w stub", "serp_features": [], "recommended_action": "TO CONFIRM service still exists before expanding", "target_url": "/codeguru", "data_source": "corpus discovery fallback"},
+        {"keyword": "webassembly emscripten tutorial beginner", "cluster": "webassembly", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SERP untested — fetch HTTP 429; inlinks=1 orphan risk", "serp_features": [], "recommended_action": "internal links; re-test SERP next pass", "target_url": "/emscripten", "data_source": "corpus discovery fallback"},
+        {"keyword": "fauzan fathurrahman", "cluster": "brand", "intent": "Navigational", "est_difficulty": "Low (entity work)", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "fau.ai.id NOT in top-10: LinkedIn #1, Instagram, ZoomInfo x2, Goodreads, Dealls, YouTube, Pinterest; GitHub favzqn.github.io ranks", "serp_features": ["paa: latest job experience"], "recommended_action": "Person schema + sameAs; profile cross-links", "target_url": "/", "data_source": "WebSearch (Brave)"},
+        {"keyword": "fauzan fathurrahman sdet", "cluster": "brand", "intent": "Navigational", "est_difficulty": "Low", "opportunity": "High", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "LinkedIn (SDET at FrankieOne | AWS Community Builder) ranks; site absent", "serp_features": [], "recommended_action": "/experience title/meta mention SDET + AWS Community Builder", "target_url": "/experience", "data_source": "WebSearch (Brave)"},
+        {"keyword": "how to build engineering mentorship program", "cluster": "career-mentoring", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Medium", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SERP untested (budget) — corpus only; post 1,433w inlinks=2", "serp_features": [], "recommended_action": "retitle/meta toward query; add program structure + metrics", "target_url": "/mentoring-180-engineers", "data_source": "corpus discovery fallback"},
+        {"keyword": "retrieval practice", "cluster": "garden-learning", "intent": "Informational", "est_difficulty": "Medium", "opportunity": "Low", "search_volume": null, "difficulty_score": null, "current_position": null, "current_ranking": "SERP untested — corpus only; spoke 260w inlinks=7", "serp_features": [], "recommended_action": "fix spoke↔hub links before chasing rankings", "target_url": "/garden/books/a-mind-for-numbers/concepts/retrieval-practice", "data_source": "corpus discovery fallback"}
+      ]
+    },
+    "paa_and_questions": {
+      "data_source": "live_serp_paa + related_searches_brave = WebSearch (Brave, this session); inferred_question = question-mining fallback (corpus n-gram templates, mostly junk)",
+      "live_serp_paa": [
+        {"question": "How do I fix S3 CORS errors when the files are served through CloudFront?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/s3-cors-error", "serp_format": "paa + answer snippet (logeshwaran.org)"},
+        {"question": "What video file format is required for --use-file-for-fake-video-capture?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": "unknown", "target_url": "/playwright-biometric-testing", "serp_format": "paa (answer: Y4M)"},
+        {"question": "What does --use-fake-device-for-media-stream do in Chrome?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "top", "answered_on_site": "unknown", "target_url": "/playwright-biometric-testing", "serp_format": "paa"},
+        {"question": "Does --use-fake-device-for-media-stream work in Playwright headless mode?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": "unknown", "target_url": "/playwright-biometric-testing", "serp_format": "paa"},
+        {"question": "What is the difference between a test automation framework and a test automation tool?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "top", "answered_on_site": false, "target_url": "/test-automation-at-scale", "serp_format": "paa"},
+        {"question": "What does \"test automation at scale\" actually mean?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "top", "answered_on_site": "partial", "target_url": "/test-automation-at-scale", "serp_format": "paa"},
+        {"question": "Can AI agents replace a test automation framework?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/test-automation-at-scale", "serp_format": "paa"},
+        {"question": "Can Jira automatically generate test cycles?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/ai-test-execution-automation", "serp_format": "paa (Testsigma)"},
+        {"question": "How do I create a test cycle in Jira?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/ai-test-execution-automation", "serp_format": "paa"},
+        {"question": "What is a test cycle in Jira?", "source_type": "live_serp_paa", "intent": "Informational", "funnel_stage": "top", "answered_on_site": false, "target_url": "/ai-test-execution-automation", "serp_format": "paa"},
+        {"question": "What is Fauzan Fathurrahman's latest job experience?", "source_type": "live_serp_paa", "intent": "Navigational", "funnel_stage": "mid", "answered_on_site": "partial", "target_url": "/experience", "serp_format": "paa"}
+      ],
+      "related_searches": [
+        {"query": "ai test case generator jira", "source_type": "related_searches_brave", "intent": "Commercial", "funnel_stage": "mid", "answered_on_site": "partial", "target_url": "/ai-test-case-generator", "serp_format": "related_searches"},
+        {"query": "ai test case generator open-source", "source_type": "related_searches_brave", "intent": "Commercial", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/ai-test-case-generator", "serp_format": "related_searches"},
+        {"query": "aws s3 cors error localhost / s3 cors error presigned url", "source_type": "related_searches_brave", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/s3-cors-error", "serp_format": "related_searches"},
+        {"query": "how to scale test automation / test automation framework architecture", "source_type": "related_searches_brave", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": "partial", "target_url": "/test-automation-at-scale", "serp_format": "related_searches"},
+        {"query": "jira rest api update test execution / xray api test execution", "source_type": "related_searches_brave", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/ai-test-execution-automation", "serp_format": "related_searches"},
+        {"query": "s3 object lambda vs lambda / s3 object lambda limits", "source_type": "related_searches_brave", "intent": "Informational", "funnel_stage": "mid", "answered_on_site": false, "target_url": "/s3-object-lambda", "serp_format": "related_searches"}
+      ],
+      "inferred_question_junk": "16 corpus auto-questions ('How does api to production work?' etc.) — n-gram templates, discard"
+    },
+    "competitor_comparison": {
+      "selection_method": "top organic results on category queries, WebSearch (Brave, this session); competitors observed not fetched (budget/security)",
+      "competitors": [
+        {
+          "domain": "testcollab.com",
+          "query": "ai test case generator",
+          "observed": "10 Best AI Test Case Generation Tools (2026 Comparison)",
+          "vs_site": {
+            "landing_pages": "blog hub + feature pages; site has 1 narrative post, no listicle",
+            "depth": "10-vendor comparison, screenshots, timestamps",
+            "proof": "vendor-authored with reviews; site stronger first-hand story, under-packaged",
+            "schema": "unverified (not fetched)",
+            "tools_assets": "free tool pages, CSV export; site: none",
+            "pricing_clarity": "per-vendor pricing rows; site: none"
+          }
+        },
+        {
+          "domain": "maddevs.io",
+          "query": "playwright fake camera webcam testing",
+          "observed": "Playwright Fake Audio & Video Input for Web App Testing (#1)",
+          "vs_site": {
+            "landing_pages": "single deep write-up; site post (1,437w) absent from SERP",
+            "depth": "exact Chrome flags, WAV vs Y4M table, Python+PyTest code",
+            "proof": "runnable code; site first-hand story (code coverage unverified)",
+            "schema": "unverified",
+            "tools_assets": "GitHub test repos; site: none observed",
+            "pricing_clarity": "n/a informational"
+          }
+        },
+        {
+          "domain": "logeshwaran.org",
+          "query": "amazon s3 cors error fix",
+          "observed": "S3 CORS Error: The Exact JSON and Every Fix, in Order (PAA answer)",
+          "vs_site": {
+            "landing_pages": "one ordered-fix post; site /s3-cors-error = 375w stub",
+            "depth": "paste-ready JSON per scenario incl. CloudFront",
+            "proof": "curl verification steps; site: none observed",
+            "schema": "unverified",
+            "tools_assets": "copy buttons, CLI variants; site: none",
+            "pricing_clarity": "n/a"
+          }
+        }
+      ],
+      "untested_observed": ["docs.aws.amazon.com", "augmentcode.com", "atlassian.com", "fauzanf.medium.com"]
+    },
+    "content_gaps": [
+      {"topic": "Brand entity fauzan fathurrahman", "gap_type": "entity/landing", "funnel_stage": "navigational", "why_it_matters": "site absent from own-brand top-10; LinkedIn+ZoomInfo own SERP", "recommended_format": "Person schema + sameAs + profile cross-links", "priority": "P0", "effort": "Low"},
+      {"topic": "AI test case tools comparison", "gap_type": "format", "funnel_stage": "commercial", "why_it_matters": "only commercial cluster with relevant URL; vendors+Reddit own SERP", "recommended_format": "new listicle 8-10 tools with pricing", "priority": "P0", "effort": "Medium"},
+      {"topic": "S3 CORS fix library", "gap_type": "depth", "funnel_stage": "mid", "why_it_matters": "live CloudFront PAA uncovered; ID query serves Medium not site", "recommended_format": "rewrite >=800w JSON-first + ID intro", "priority": "P0", "effort": "Medium"},
+      {"topic": "Playwright fake-media reference", "gap_type": "paa_coverage", "funnel_stage": "mid", "why_it_matters": "rival ranks via flag/format H2s", "recommended_format": "flag reference + Y4M + headless FAQ", "priority": "P1", "effort": "Low"},
+      {"topic": "Jira test-execution API steps", "gap_type": "depth", "funnel_stage": "mid", "why_it_matters": "3 live test-cycle PAAs unanswered", "recommended_format": "REST API walkthrough + FAQ", "priority": "P1", "effort": "Medium"},
+      {"topic": "AWS ID cluster (beanstalk/cloudfront/codeguru)", "gap_type": "thin_untested", "funnel_stage": "top", "why_it_matters": "242-937w, inlinks 1-3, SERP untested", "recommended_format": "expand >=800w, ID meta keywords", "priority": "P1", "effort": "High"},
+      {"topic": "Syndicated Medium outranks domain", "gap_type": "canonical_duplication", "funnel_stage": "mid", "why_it_matters": "fauzanf.medium.com ranks for ID S3 query, site doesn't", "recommended_format": "self-canonical/noindex Medium", "priority": "P1", "effort": "Low"},
+      {"topic": "WebAssembly/Emscripten", "gap_type": "orphan_risk", "funnel_stage": "top", "why_it_matters": "inlinks=1, SERP 429 untested", "recommended_format": "internal links; re-test SERP", "priority": "P2", "effort": "Low"},
+      {"topic": "Garden book hubs", "gap_type": "internal_links", "funnel_stage": "top", "why_it_matters": "60+ pages 240-400w, inlinks 1-7, bare titles", "recommended_format": "hub strengthening + bidirectional links + contextual titles", "priority": "P2", "effort": "Medium"},
+      {"topic": "Mentorship program query", "gap_type": "intent_framing", "funnel_stage": "mid", "why_it_matters": "1,433w first-hand post, query-shaped title absent", "recommended_format": "retitle/meta toward 'build engineering mentorship program'", "priority": "P2", "effort": "Low"}
+    ],
+    "clusters": [
+      {"name": "ai-qa-testing", "pillar": "/test-automation-at-scale", "spokes": ["/ai-test-case-generator", "/ai-test-execution-automation", "/playwright-biometric-testing", "/ai-role-based-insights", "/projects/ai-test-generator"], "link_rule": "spoke↔pillar bidirectional mandatory; spoke↔spoke recommended", "notes": "strongest commercial cluster; new listicle joins as spoke"},
+      {"name": "aws-cloud", "pillar": "MISSING — create /aws/ hub", "spokes": ["/s3-cors-error", "/s3-object-lambda", "/cloudfront", "/beanstalk", "/codeguru"], "link_rule": "hub lists all 5; expand thin stubs first", "notes": "Indonesian-language posts, inlinks 1-6"},
+      {"name": "webassembly", "pillar": "/emscripten", "spokes": [], "link_rule": "needs inbound from home/projects", "notes": "near-orphan"},
+      {"name": "garden-learning", "pillar": "/garden/books/a-mind-for-numbers", "spokes": ["chunking", "retrieval-practice", "interleaving", "memory-palace-technique", "sleep-and-learning", "illusion-of-competence", "focused-and-diffuse-modes", "procrastination-as-zombie-habit"], "link_rule": "spoke↔hub bidirectional", "notes": "8 concept notes 240-400w"},
+      {"name": "garden-persuasion", "pillar": "/influence-spectrum", "spokes": ["exactly-what-to-say (10 notes)", "conversationally-speaking (10 notes)", "how-to-win-every-argument (9 notes)"], "link_rule": "spoke↔hub bidirectional; optional cross-link to /hire", "notes": "influence-spectrum inlinks=20 de facto hub"},
+      {"name": "career-mentoring", "pillar": "/mentoring-180-engineers", "spokes": ["/experience", "/hire", "/attention-stack", "/desire-happiness-inverse"], "link_rule": "spoke↔pillar bidirectional", "notes": "brand pillar = / for 'fauzan fathurrahman' after entity fix"}
+    ],
+    "cannibalization": [
+      {"phrase": "test case generator", "urls": ["/ai-test-case-generator", "/projects/ai-test-generator"], "verdict": "real overlap", "fix": "blog = query intent; project = tool name + open-source; unique metas"},
+      {"phrase": "fat loss forever", "urls": ["/garden/books/fat-loss-forever/fat-loss-forever", ".../concepts/the-fat-loss-forever-pyramid"], "verdict": "real overlap", "fix": "hub = book notes; spoke = pyramid framework"},
+      {"phrase": "amazon s3", "urls": ["/s3-cors-error", "/s3-object-lambda"], "verdict": "acceptable (different intents)", "fix": "differentiate metas only"},
+      {"phrase": "(sitewide) duplicate meta description", "urls": ["88/99 pages"], "verdict": "worst signal — kills cluster differentiation; source of junk n-gram keywords", "fix": "unique description per URL (findings/content.md)"},
+      {"phrase": "fallacies fauzan / conversation fauzan / montag fauzan", "urls": ["garden titles"], "verdict": "false positive (brand suffix in title template)", "fix": "none"}
+    ]
+  }
+]

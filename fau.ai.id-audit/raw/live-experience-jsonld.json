@@ -1,0 +1,59 @@
+{
+  "block_count": 2,
+  "processed_count": 2,
+  "total_bytes": 659,
+  "truncated": false,
+  "blocks": [
+    {
+      "index": 1,
+      "size_bytes": 412,
+      "valid": true,
+      "types": [
+        "Person",
+        "WebSite"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Fauzan Fathurrahman",
+        "description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+        "url": "https://fau.ai.id/",
+        "image": "https://fau.ai.id/open-graph/experience.png",
+        "author": {
+          "@type": "Person",
+          "name": "Fauzan Fathurrahman",
+          "url": "https://fau.ai.id/"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "size_bytes": 247,
+      "valid": true,
+      "types": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fau.ai.id/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Experience",
+            "item": "https://fau.ai.id//experience"
+          }
+        ]
+      }
+    }
+  ]
+}

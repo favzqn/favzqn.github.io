@@ -1,0 +1,78 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0a1628;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #co-line1 {
+      font-size: 84px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      opacity: 0;
+    }
+    #co-line2 {
+      font-size: 84px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #067647;
+      opacity: 0;
+      margin-top: 6px;
+    }
+    #co-url {
+      margin-top: 52px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 30px;
+      letter-spacing: 0.04em;
+      color: #98a2b3;
+      opacity: 0;
+      padding: 16px 34px;
+      border: 1px solid #1a3050;
+      border-radius: 999px;
+    }
+    #co-glow {
+      position: absolute;
+      width: 900px;
+      height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgb(6 118 71 / 0.18) 0%, transparent 65%);
+      opacity: 0;
+      pointer-events: none;
+    }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <div id="co-glow" data-layout-ignore></div>
+    <div id="co-line1" class="clip" data-start="0.1" data-duration="1.9">p95 9.4ms.</div>
+    <div id="co-line2" class="clip" data-start="0.7" data-duration="1.3">0% errors.</div>
+    <div id="co-url" class="clip" data-start="1.2" data-duration="0.8">github.com/favzqn/cocok</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#co-line1",
+      { opacity: 0, y: 26, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "power4.out" },
+      0.1
+    );
+    tl.fromTo(
+      "#co-line2",
+      { opacity: 0, y: 26, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "power4.out" },
+      0.7
+    );
+    tl.fromTo(
+      "#co-url",
+      { opacity: 0, scale: 0.94 },
+      { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out", transformOrigin: "center" },
+      1.2
+    );
+    tl.fromTo("#co-glow", { opacity: 0 }, { opacity: 1, duration: 0.9, ease: "power2.out" }, 0.5);
+    window.__timelines["outro"] = tl;
+  </script>
+</template>

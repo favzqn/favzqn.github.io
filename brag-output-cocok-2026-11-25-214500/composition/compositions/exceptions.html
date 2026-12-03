@@ -1,0 +1,165 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #f6f7f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #ex-head {
+      display: flex;
+      align-items: baseline;
+      gap: 28px;
+      margin-bottom: 44px;
+      opacity: 0;
+    }
+    #ex-count {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 96px;
+      font-weight: 700;
+      color: #b54708;
+      font-variant-numeric: tabular-nums;
+    }
+    #ex-headtext {
+      font-size: 44px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #101828;
+    }
+    #ex-headtext span {
+      display: block;
+      font-size: 26px;
+      font-weight: 400;
+      color: #475467;
+      margin-top: 6px;
+    }
+    #ex-list {
+      width: 1000px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .ex-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      border: 1px solid #e4e7ec;
+      border-left: 5px solid #b54708;
+      border-radius: 10px;
+      padding: 20px 28px;
+      opacity: 0;
+    }
+    .ex-row .t {
+      font-size: 25px;
+      font-weight: 600;
+      color: #101828;
+    }
+    .ex-row .t small {
+      display: block;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 17px;
+      font-weight: 400;
+      color: #98a2b3;
+      margin-top: 4px;
+    }
+    .ex-row .a {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      color: #101828;
+      font-variant-numeric: tabular-nums;
+    }
+    .ex-row .tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      color: #b54708;
+      background: #fffaeb;
+      border: 1px solid #fedf89;
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-left: 24px;
+    }
+    #ex-caption {
+      margin-top: 44px;
+      font-size: 30px;
+      color: #475467;
+      opacity: 0;
+    }
+    #ex-caption strong {
+      color: #b54708;
+      font-weight: 700;
+    }
+  </style>
+  <div id="root" data-composition-id="exceptions" data-width="1920" data-height="1080">
+    <div id="ex-head" class="clip" data-start="0.3" data-duration="3.1">
+      <div id="ex-count">0</div>
+      <div id="ex-headtext">
+        unmatched · needs review
+        <span>only what doesn't match reaches a human</span>
+      </div>
+    </div>
+    <div id="ex-list" class="clip" data-start="0.5" data-duration="2.9">
+      <div class="ex-row" id="exr-1">
+        <div class="t">TRANSFER masuk · no reference<small>BANK · 12 Mar</small></div>
+        <div style="display: flex; align-items: center"><span class="a">Rp410.000</span><span class="tag">REVIEW</span></div>
+      </div>
+      <div class="ex-row" id="exr-2">
+        <div class="t">fee deducted mid-transfer<small>GATEWAY · 12 Mar</small></div>
+        <div style="display: flex; align-items: center"><span class="a">Rp6.500</span><span class="tag">REVIEW</span></div>
+      </div>
+      <div class="ex-row" id="exr-3">
+        <div class="t">split settlement · partial<small>EWALLET · 13 Mar</small></div>
+        <div style="display: flex; align-items: center"><span class="a">Rp275.000</span><span class="tag">REVIEW</span></div>
+      </div>
+      <div class="ex-row" id="exr-4">
+        <div class="t">unknown counterparty<small>BANK · 13 Mar</small></div>
+        <div style="display: flex; align-items: center"><span class="a">Rp1.120.000</span><span class="tag">REVIEW</span></div>
+      </div>
+    </div>
+    <div id="ex-caption" class="clip" data-start="1.6" data-duration="1.8">
+      <strong>8 open</strong> · resolve or dismiss, every action audited
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#ex-head",
+      { opacity: 0, y: 24 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power4.out" },
+      0.3
+    );
+    const rows = ["#exr-1", "#exr-2", "#exr-3", "#exr-4"];
+    rows.forEach((sel, i) => {
+      tl.fromTo(
+        sel,
+        { opacity: 0, x: -24 },
+        { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" },
+        0.6 + i * 0.5
+      );
+    });
+    const cnt = { v: 0 };
+    tl.to(
+      cnt,
+      {
+        v: 8,
+        duration: 1.5,
+        ease: "power1.inOut",
+        onUpdate: () => {
+          document.getElementById("ex-count").textContent = String(Math.round(cnt.v));
+        },
+      },
+      0.6
+    );
+    tl.fromTo(
+      "#ex-caption",
+      { opacity: 0, y: 14 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      1.6
+    );
+    window.__timelines["exceptions"] = tl;
+  </script>
+</template>

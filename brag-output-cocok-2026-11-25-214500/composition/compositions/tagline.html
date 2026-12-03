@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0a1628;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #tg-kicker {
+      position: absolute;
+      top: 90px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      letter-spacing: 0.18em;
+      color: #98a2b3;
+      text-transform: uppercase;
+    }
+    .tg-line {
+      font-size: 76px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #ffffff;
+      opacity: 0;
+      line-height: 1.25;
+      text-align: center;
+    }
+    #tg-l3 { color: #b54708; }
+    #tg-l3 .soft { color: #ffffff; }
+    #tg-rule {
+      width: 320px;
+      height: 3px;
+      background: #067647;
+      margin-top: 48px;
+      transform-origin: left center;
+    }
+  </style>
+  <div id="root" data-composition-id="tagline" data-width="1920" data-height="1080">
+    <div id="tg-kicker" class="clip" data-start="0" data-duration="5.4">COCOK · reconciliation</div>
+    <div id="tg-l1" class="tg-line clip" data-start="0.6" data-duration="4.8">Import financial data from anywhere.</div>
+    <div id="tg-l2" class="tg-line clip" data-start="1.8" data-duration="3.6">Automatically reconcile everything.</div>
+    <div id="tg-l3" class="tg-line clip" data-start="3" data-duration="2.4">Investigate only <span class="soft">what doesn't match.</span></div>
+    <div id="tg-rule" class="clip" data-start="3.4" data-duration="2"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#tg-l1",
+      { opacity: 0, y: 26, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power4.out" },
+      0.6
+    );
+    tl.fromTo(
+      "#tg-l2",
+      { opacity: 0, y: 26, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power4.out" },
+      1.8
+    );
+    tl.fromTo(
+      "#tg-l3",
+      { opacity: 0, y: 26, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "power4.out" },
+      3
+    );
+    tl.fromTo("#tg-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.inOut" }, 3.4);
+    window.__timelines["tagline"] = tl;
+  </script>
+</template>

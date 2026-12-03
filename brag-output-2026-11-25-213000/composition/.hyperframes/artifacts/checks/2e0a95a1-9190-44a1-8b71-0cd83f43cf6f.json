@@ -1,0 +1,1029 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Audible clips overlap on Studio track 16: assets/sfx/impact/impactBell_heavy_000.ogg at 17.3-18.5s and assets/sfx/impact/impactBell_heavy_000.ogg at 18.1-19.3s. Both play at once whatever their track (the render mixes every audible clip; data-track-index only picks the Studio lane), and Studio draws them over each other in that lane.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "If both should sound (a whoosh into a hit), give one its own data-track-index; the mix does not change. If one is a leftover duplicate, remove it or move it so the windows do not overlap."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/fauzanfathurrahman/Downloads/Fauzan/Code/favzqn.github.io/brag-output-2026-11-25-213000/composition/compositions/logic.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 6
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-draw\" is 0.11s but its slot (data-duration) is 1.20s — the slot is shortened to the media length when rendered. Set data-duration to ~0.11s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-card-1\" is 0.10s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.10s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-card-2\" is 0.06s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.06s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-card-3\" is 0.09s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-card-4\" is 0.10s but its slot (data-duration) is 0.40s — the slot is shortened to the media length when rendered. Set data-duration to ~0.10s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-select\" is 0.05s but its slot (data-duration) is 0.60s — the slot is shortened to the media length when rendered. Set data-duration to ~0.05s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-bong\" is 0.13s but its slot (data-duration) is 1.00s — the slot is shortened to the media length when rendered. Set data-duration to ~0.13s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-row-1\" is 0.09s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-row-2\" is 0.09s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-row-3\" is 0.09s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-row-4\" is 0.09s but its slot (data-duration) is 0.30s — the slot is shortened to the media length when rendered. Set data-duration to ~0.09s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "20",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 17.25,
+        "selector": "#ltr-1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 872.13,
+          "top": 505,
+          "right": 890.13,
+          "bottom": 545,
+          "width": 18,
+          "height": 40
+        },
+        "containerSelector": "#outro-line-1",
+        "text": "T",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/logic.html",
+        "bbox": {
+          "x": 872.13,
+          "y": 505,
+          "width": 18,
+          "height": 40
+        },
+        "firstSeen": 17.25,
+        "lastSeen": 17.375,
+        "occurrences": 2,
+        "heldMs": 125,
+        "times": [
+          17.25,
+          17.375
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 14.444,
+        "selector": "#ltr-1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 569.76,
+          "top": 485,
+          "right": 1207.76,
+          "bottom": 566,
+          "width": 638,
+          "height": 81
+        },
+        "containerSelector": "#logic-table",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 580,
+          "top": 412,
+          "right": 1220,
+          "bottom": 809,
+          "width": 640,
+          "height": 397
+        },
+        "overflow": {
+          "left": 10.24
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/logic.html",
+        "bbox": {
+          "x": 569.76,
+          "y": 485,
+          "width": 638,
+          "height": 81
+        },
+        "firstSeen": 14.444,
+        "lastSeen": 14.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.444
+        ]
+      }
+    ],
+    "duration": 20,
+    "samples": [
+      1.111,
+      3.333,
+      5.556,
+      7.778,
+      10,
+      12.222,
+      14.444,
+      16.667,
+      18.889
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.111,
+      5.556,
+      10,
+      14.444,
+      18.889
+    ],
+    "checked": 37,
+    "passed": 37
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"A virtual math laboratory where abstract concepts become ...\" (10 words) is on screen 1.41 s (±0.01 s), under its 2.63 s floor: hold it about 0.5 s + 0.3 s a word (3.50 s here) before it leaves or changes; see references/motion.md.",
+        "text": "A virtual math laboratory where abstract concepts become interactive experiences.",
+        "selector": "#hero-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/hero.html",
+        "bbox": {
+          "x": 370.02,
+          "y": 828.22,
+          "width": 1179.95,
+          "height": 36
+        },
+        "time": 3,
+        "words": 10,
+        "seconds": 1.406,
+        "floorSeconds": 2.625,
+        "measured": [
+          {
+            "time": 2.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.75,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3,
+            "opacity": 0.52,
+            "heightPx": 36
+          },
+          {
+            "time": 3.125,
+            "opacity": 0.8,
+            "heightPx": 36
+          },
+          {
+            "time": 3.25,
+            "opacity": 0.96,
+            "heightPx": 36
+          },
+          {
+            "time": 3.375,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4.125,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4.25,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4.375,
+            "opacity": 1,
+            "heightPx": 36
+          },
+          {
+            "time": 4.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.75,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 23 text elements stay under it for 0.5 s or more, the smallest \"Venn diagrams, union, intersection, p...\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Venn diagrams, union, intersection, power sets.",
+        "selector": "#gc-1 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/grid.html",
+        "bbox": {
+          "x": 190,
+          "y": 421.21,
+          "width": 299.7,
+          "height": 47.09
+        },
+        "time": 4.75,
+        "times": [
+          4.625,
+          4.75,
+          4.75,
+          4.875,
+          4.875,
+          5,
+          5,
+          5.25,
+          5.25,
+          5.375,
+          5.375,
+          5.5,
+          5.5,
+          5.75,
+          5.75,
+          5.875,
+          5.875,
+          6,
+          6,
+          6.25,
+          6.25,
+          6.375,
+          6.375
+        ],
+        "fontPx": 18,
+        "floorPx": 28,
+        "seconds": 3.75,
+        "elements": [
+          {
+            "selector": "#gc-1 > p:nth-of-type(1)",
+            "text": "Venn diagrams, union, intersection, power sets.",
+            "fontPx": 18,
+            "time": 4.75,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#gc-2 > p:nth-of-type(1)",
+            "text": "Truth tables with step-by-step evaluation.",
+            "fontPx": 18,
+            "time": 4.875,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#gc-3 > p:nth-of-type(1)",
+            "text": "Karnaugh maps, De Morgan's, logic circuits.",
+            "fontPx": 18,
+            "time": 5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#gc-4 > p:nth-of-type(1)",
+            "text": "Pascal's triangle, permutations, counting.",
+            "fontPx": 18,
+            "time": 5.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#gc-5 > p:nth-of-type(1)",
+            "text": "Reflexive, symmetric, transitive — as graphs.",
+            "fontPx": 18,
+            "time": 5.375,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#gc-6 > p:nth-of-type(1)",
+            "text": "Injective, surjective, bijective mapping diagrams.",
+            "fontPx": 18,
+            "time": 5.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#gc-7 > p:nth-of-type(1)",
+            "text": "Base case to inductive step, animated.",
+            "fontPx": 18,
+            "time": 5.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#gc-8 > p:nth-of-type(1)",
+            "text": "If more items than containers, something gives.",
+            "fontPx": 18,
+            "time": 5.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#gc-9 > p:nth-of-type(1)",
+            "text": "Add singles, subtract pairs, add triples.",
+            "fontPx": 18,
+            "time": 6,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#gc-10 > p:nth-of-type(1)",
+            "text": "Fibonacci, characteristic equations, Hanoi.",
+            "fontPx": 18,
+            "time": 6.25,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#gc-11 > p:nth-of-type(1)",
+            "text": "Dijkstra, Prim, Kruskal, BFS, DFS with a live graph editor.",
+            "fontPx": 18,
+            "time": 6.375,
+            "seconds": 2.125
+          },
+          {
+            "selector": "#grid-sub",
+            "text": "favzqn.github.io/axiomara",
+            "fontPx": 26,
+            "time": 4.625,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#gc-1 > h3:nth-of-type(1)",
+            "text": "Set Theory",
+            "fontPx": 27,
+            "time": 4.75,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#gc-2 > h3:nth-of-type(1)",
+            "text": "Logic",
+            "fontPx": 27,
+            "time": 4.875,
+            "seconds": 3.625
+          },
+          {
+            "selector": "#gc-3 > h3:nth-of-type(1)",
+            "text": "Boolean Algebra",
+            "fontPx": 27,
+            "time": 5,
+            "seconds": 3.5
+          },
+          {
+            "selector": "#gc-4 > h3:nth-of-type(1)",
+            "text": "Combinatorics",
+            "fontPx": 27,
+            "time": 5.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#gc-5 > h3:nth-of-type(1)",
+            "text": "Relations",
+            "fontPx": 27,
+            "time": 5.375,
+            "seconds": 3.125
+          },
+          {
+            "selector": "#gc-6 > h3:nth-of-type(1)",
+            "text": "Functions",
+            "fontPx": 27,
+            "time": 5.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#gc-7 > h3:nth-of-type(1)",
+            "text": "Induction",
+            "fontPx": 27,
+            "time": 5.75,
+            "seconds": 2.75
+          },
+          {
+            "selector": "#gc-8 > h3:nth-of-type(1)",
+            "text": "Pigeonhole",
+            "fontPx": 27,
+            "time": 5.875,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#gc-9 > h3:nth-of-type(1)",
+            "text": "Inclusion-Exclusion",
+            "fontPx": 27,
+            "time": 6,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#gc-10 > h3:nth-of-type(1)",
+            "text": "Recurrence Relations",
+            "fontPx": 27,
+            "time": 6.25,
+            "seconds": 2.25
+          },
+          {
+            "selector": "#gc-11 > h3:nth-of-type(1)",
+            "text": "Graph Algorithms",
+            "fontPx": 27,
+            "time": 6.375,
+            "seconds": 2.125
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"Set Theory · module 01\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Set Theory · module 01",
+        "selector": "#sets-panel-label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sets.html",
+        "bbox": {
+          "x": 683.73,
+          "y": 334,
+          "width": 348.49,
+          "height": 29
+        },
+        "time": 8.5,
+        "times": [
+          8.5,
+          12.25
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 5,
+        "elements": [
+          {
+            "selector": "#sets-panel-label",
+            "text": "Set Theory · module 01",
+            "fontPx": 22,
+            "time": 8.5,
+            "seconds": 5
+          },
+          {
+            "selector": "#sets-caption",
+            "text": "edit the sets — the diagram answers",
+            "fontPx": 24,
+            "time": 12.25,
+            "seconds": 1.25
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"edit the sets — the diagram answers\" (6 words) is on screen 1.23 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "edit the sets — the diagram answers",
+        "selector": "#sets-caption",
+        "dataAttributes": {},
+        "sourceFile": "compositions/sets.html",
+        "bbox": {
+          "x": 1073,
+          "y": 855,
+          "width": 504,
+          "height": 31
+        },
+        "time": 12.172,
+        "words": 6,
+        "seconds": 1.234,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 11.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.25,
+            "opacity": 0.8,
+            "heightPx": 31
+          },
+          {
+            "time": 12.375,
+            "opacity": 0.99,
+            "heightPx": 31
+          },
+          {
+            "time": 12.5,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 12.625,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 13,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 13.125,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 13.25,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 13.375,
+            "opacity": 1,
+            "heightPx": 31
+          },
+          {
+            "time": 13.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.75,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"expression tree\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "expression tree",
+        "selector": "div.tl-cap",
+        "dataAttributes": {},
+        "sourceFile": "compositions/logic.html",
+        "bbox": {
+          "x": 1278.67,
+          "y": 420.5,
+          "width": 231,
+          "height": 29
+        },
+        "time": 15,
+        "times": [
+          13.75,
+          14.25,
+          14.25,
+          14.25,
+          14.625,
+          14.625,
+          15
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 2.5,
+        "elements": [
+          {
+            "selector": "div.tl-cap",
+            "text": "expression tree",
+            "fontPx": 22,
+            "time": 15,
+            "seconds": 2.5
+          },
+          {
+            "selector": "#logic-sub",
+            "text": "LOGIC · TRUTH TABLE · STEP-BY-STEP",
+            "fontPx": 24,
+            "time": 13.75,
+            "seconds": 3.75
+          },
+          {
+            "selector": "#ltr-h > span:nth-of-type(1)",
+            "text": "p",
+            "fontPx": 24,
+            "time": 14.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#ltr-h > span:nth-of-type(2)",
+            "text": "q",
+            "fontPx": 24,
+            "time": 14.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#ltr-h > span:nth-of-type(3)",
+            "text": "p → q",
+            "fontPx": 24,
+            "time": 14.25,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#logic-steps",
+            "text": "evaluated / 4 rows",
+            "fontPx": 26,
+            "time": 14.625,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#step-n",
+            "text": "1",
+            "fontPx": 26,
+            "time": 14.625,
+            "seconds": 2.875
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"favzqn.github.io/axiomara\" (4 words) is on screen 1.20 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "favzqn.github.io/axiomara",
+        "selector": "#outro-url",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 682.14,
+          "y": 665.71,
+          "width": 555.7200000000001,
+          "height": 44.58000000000004
+        },
+        "time": 18.805,
+        "words": 4,
+        "seconds": 1.199,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 18.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.75,
+            "opacity": 0.27,
+            "heightPx": 43
+          },
+          {
+            "time": 18.875,
+            "opacity": 0.84,
+            "heightPx": 45
+          },
+          {
+            "time": 19,
+            "opacity": 0.99,
+            "heightPx": 45
+          },
+          {
+            "time": 19.125,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.25,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.5,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.625,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.75,
+            "opacity": 1,
+            "heightPx": 45
+          },
+          {
+            "time": 19.875,
+            "opacity": 1,
+            "heightPx": 45
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 160
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

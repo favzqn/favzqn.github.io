@@ -1,0 +1,19 @@
+{
+  "source": "local-mobile",
+  "requested_url": "https://fau.ai.id/",
+  "final_url": "https://fau.ai.id/",
+  "lighthouse_version": "13.5.0",
+  "fetch_time": "2026-12-03T08:15:22.228Z",
+  "form_factor": "mobile",
+  "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "fraction": {
+    "available": false
+  },
+  "error": null,
+  "categories": {
+    "performance": {
+      "title": "Performance",
+      "score": 0.97
+    }
+  }
+}

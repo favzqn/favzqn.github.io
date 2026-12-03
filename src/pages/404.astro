@@ -3,7 +3,7 @@ import { themeConfig } from '@/config'
 import IndexLayout from '@/layouts/IndexLayout.astro'
 ---
 
-<IndexLayout title={`404 - ${themeConfig.site.title}`} description="Not Found">
+<IndexLayout title={`404 - ${themeConfig.site.title}`} description="Not Found" noindex={true}>
   <div class="error-container">
     <h1>404</h1>
     <p>That page doesn't exist, or it moved.</p>

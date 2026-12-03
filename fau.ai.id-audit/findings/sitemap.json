@@ -1,0 +1,56 @@
+[
+  {
+    "title": "No lastmod on any sitemap URL",
+    "severity": "low",
+    "description": "sitemap-0.xml lists 192 URLs, 0 <lastmod> tags. Google gets no freshness signal; recrawl priority set only by internal links.",
+    "recommendation": "Emit real lastmod (last significant content change, e.g. git commit date per page) in Astro sitemap generation. Do not stamp build date on unchanged pages.",
+    "effort": "medium",
+    "surface": "sitemap",
+    "verify_check": "curl -s https://fau.ai.id/sitemap-0.xml | grep -o '<lastmod>' | wc -l → equals <loc> count for changed pages only"
+  },
+  {
+    "title": "40 thin pages (<300 words) listed in sitemap",
+    "severity": "medium",
+    "description": "40 of 192 sitemap URLs are under 300 words, mostly /garden/ concept and entity pages. Sitemap invites indexing of low-value pages; duplicate boilerplate meta descriptions on 88 crawled pages compounds thinness.",
+    "recommendation": "Enrich thin garden pages to 300+ words of unique content, or drop lowest-value ones from sitemap until expanded. Unique meta descriptions per page.",
+    "effort": "high",
+    "surface": "sitemap",
+    "verify_check": "Re-run crawl; thin_pages_under_300w count drops and duplicate_descriptions list empties"
+  },
+  {
+    "title": "93/192 sitemap URLs unverified for status",
+    "severity": "info",
+    "description": "Crawl truncated at 100-page cap; 93 sitemap URLs never fetched. 26/192 URLs status-checked (20 sample_urls + 6 spot-check), all 200. Lower bound only — no GSC data available.",
+    "recommendation": "Run full crawl at 250-page cap to confirm all 192 sitemap URLs return 200 and are indexable.",
+    "effort": "low",
+    "surface": "sitemap",
+    "verify_check": "crawl-summary.json meta.pages_crawled == 192 and status_counts has only 200s"
+  },
+  {
+    "title": "4 internal links to 404 /cdn-cgi/l/email-protection",
+    "severity": "low",
+    "description": "Pages /, /hire, /s3-object-lambda, /test-automation-at-scale link to https://fau.ai.id/cdn-cgi/l/email-protection (404). Cloudflare email obfuscation disabled while markup still references it. URL correctly absent from sitemap.",
+    "recommendation": "Remove stale email-obfuscation markup or re-enable Cloudflare email obfuscation so links resolve.",
+    "effort": "low",
+    "surface": "links",
+    "verify_check": "Re-crawl; broken_internal_links list empty"
+  },
+  {
+    "title": "Unused XML namespaces in sitemap",
+    "severity": "info",
+    "description": "sitemap-0.xml declares news, xhtml, image, video namespaces but uses none of them.",
+    "recommendation": "Optional: trim unused xmlns declarations. Harmless to Google either way.",
+    "effort": "low",
+    "surface": "sitemap",
+    "verify_check": "curl -s https://fau.ai.id/sitemap-0.xml | grep -c 'xmlns:' → 1 (urlset default only)"
+  },
+  {
+    "title": "Sitemap structure and coverage pass",
+    "severity": "pass",
+    "description": "Index valid (sitemap-index.xml → 1 child urlset), 192 unique URLs, 0 duplicates, 0 invalid locs, 0 cross-host, 0 tokens, 0 deprecated priority/changefreq, 192 < 50k, 17.9KB < 50MB, trailing-slash locs match canonicals, 99/99 crawled 200-pages present in sitemap, 0 sitemap URLs known 404/redirect, 20/20 sample_urls return 200, 0 location pages (gates N/A).",
+    "recommendation": "No change needed on structure.",
+    "effort": "none",
+    "surface": "sitemap",
+    "verify_check": "claude-seo run sitemap_discovery.py https://fau.ai.id --expand --json → findings[] empty, totals.unique_urls == 192"
+  }
+]

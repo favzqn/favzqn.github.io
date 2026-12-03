@@ -1,0 +1,49 @@
+{
+  "status": "success",
+  "tier": {
+    "tier": 0,
+    "description": "Basic (Common Crawl + Verify only)",
+    "capabilities": [
+      "Common Crawl domain-level graph (PageRank, in-degree)",
+      "Backlink verification crawler"
+    ],
+    "missing": "Add Moz API key for DA/PA and spam scoring. Free at https://moz.com/products/api (2,500 rows/month). Or add a Keywords Everywhere key for a lightweight 0-10 domain rank fallback."
+  },
+  "config_dir": "/Users/fauzanfathurrahman/.config/claude-seo",
+  "config_dir_exists": false,
+  "config_dir_in_git_work_tree": false,
+  "services": {
+    "moz": {
+      "available": false,
+      "method": "api_key",
+      "service": "Moz Link Explorer API",
+      "error": "No Moz API key found. Set MOZ_API_KEY environment variable or add 'moz_api_key' to /Users/fauzanfathurrahman/.config/claude-seo/backlinks-api.json\n         Sign up free at https://moz.com/products/api"
+    },
+    "bing": {
+      "available": false,
+      "method": "api_key",
+      "service": "Bing Webmaster Tools API",
+      "error": "No Bing Webmaster API key found. Set BING_WEBMASTER_API_KEY environment variable or add 'bing_api_key' to /Users/fauzanfathurrahman/.config/claude-seo/backlinks-api.json\n         Get free key at https://www.bing.com/webmasters"
+    },
+    "keywordseverywhere": {
+      "available": false,
+      "method": "api_key",
+      "service": "Keywords Everywhere (Open PageRank)",
+      "error": "No Keywords Everywhere API key found. Set KEYWORDSEVERYWHERE_API_KEY environment variable or add 'keywordseverywhere_api_key' to /Users/fauzanfathurrahman/.config/claude-seo/backlinks-api.json\n         Get a key from your Keywords Everywhere dashboard"
+    },
+    "commoncrawl": {
+      "available": true,
+      "method": "none (public data)",
+      "service": "Common Crawl Web Graph",
+      "error": null,
+      "cache_dir": "/Users/fauzanfathurrahman/.cache/claude-seo/commoncrawl",
+      "cached_domains": 0
+    },
+    "verify": {
+      "available": true,
+      "method": "none (local crawler)",
+      "service": "Backlink Verification Crawler",
+      "error": null
+    }
+  }
+}

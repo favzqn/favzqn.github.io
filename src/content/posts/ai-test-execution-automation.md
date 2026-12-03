@@ -1,5 +1,5 @@
 ---
-title: 'I Got Tired of Creating Jira Test Executions Manually, So I Automated It'
+title: 'Tired of Manual Jira Test Executions? I Automated Them'
 pubDate: '2025-11-02'
 description: 'A Python GitHub Action that turns linked test cases into ready-to-run Jira execution tickets: what it does, how it fits the workflow, and what it deliberately does not do.'
 tags: ['automation', 'qa', 'jira', 'github-actions', 'python']

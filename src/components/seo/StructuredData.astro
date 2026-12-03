@@ -2,20 +2,36 @@
 import { themeConfig } from '@/config'
 
 interface Props {
-  type: 'website' | 'article' | 'breadcrumb'
+  type: 'website' | 'article' | 'breadcrumb' | 'person'
   title?: string
   description?: string
   image?: string
   datePublished?: Date
   dateModified?: Date
   author?: string
+  /** Page title used for the last breadcrumb crumb (brand suffix stripped). */
+  pageTitle?: string
 }
 
-const { type, title, description, image, datePublished, dateModified, author } = Astro.props
+const { type, title, description, image, datePublished, dateModified, author, pageTitle } = Astro.props
 
-const siteUrl = Astro.site?.toString() || themeConfig.site.website
-const currentUrl = new URL(Astro.url.pathname, siteUrl).toString()
-const imageUrl = image ? new URL(image, siteUrl).toString() : new URL('/open-graph/home.png', siteUrl).toString()
+const siteUrl = (Astro.site?.toString() || themeConfig.site.website).replace(/\/$/, '')
+const currentUrl = new URL(Astro.url.pathname, Astro.site).toString()
+const imageUrl = image ? new URL(image, Astro.site).toString() : new URL('/open-graph/home.png', Astro.site).toString()
+
+const brandSuffix = ` · ${themeConfig.site.title}`
+const verifiedSameAs = [
+  'https://github.com/favzqn',
+  'https://www.linkedin.com/in/fauzan-fathurrahman/'
+]
+
+function titleize(segment: string): string {
+  return segment
+    .replace(/-/g, ' ')
+    .split(' ')
+    .map((w) => (w ? w.charAt(0).toUpperCase() + w.slice(1) : w))
+    .join(' ')
+}
 
 let structuredData: Record<string, unknown> = {}
 
@@ -25,32 +41,45 @@ if (type === 'website') {
     '@type': 'WebSite',
     name: themeConfig.site.title,
     description: themeConfig.site.description,
-    url: siteUrl,
-    image: imageUrl,
+    url: `${siteUrl}/`,
+    // Pin to the site-level asset — page OG images must not repaint the WebSite entity.
+    image: new URL('/open-graph/home.png', siteUrl).toString(),
     author: {
       '@type': 'Person',
       name: themeConfig.site.author,
-      url: siteUrl
+      url: `${siteUrl}/`,
+      sameAs: verifiedSameAs
     }
+  }
+} else if (type === 'person') {
+  // Verified facts only — jobTitle/worksFor omitted until confirmed (see audit fixes/README).
+  structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: themeConfig.site.author,
+    url: `${siteUrl}/`,
+    sameAs: verifiedSameAs
   }
 } else if (type === 'article') {
   structuredData = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: title,
-    description: description,
+    // Omit rather than fall back to the site-wide description when no excerpt exists.
+    ...(description ? { description } : {}),
     image: imageUrl,
     datePublished: datePublished?.toISOString(),
-    dateModified: dateModified?.toISOString() || datePublished?.toISOString(),
+    dateModified: (dateModified || datePublished)?.toISOString(),
     author: {
       '@type': 'Person',
       name: author || themeConfig.site.author,
-      url: siteUrl
+      url: `${siteUrl}/`,
+      sameAs: verifiedSameAs
     },
     publisher: {
       '@type': 'Person',
       name: themeConfig.site.author,
-      url: siteUrl
+      url: `${siteUrl}/`
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
@@ -59,26 +88,30 @@ if (type === 'website') {
   }
 } else if (type === 'breadcrumb') {
   const pathSegments = Astro.url.pathname.split('/').filter(Boolean)
+  // Canonical URLs end with a trailing slash — build items the same way.
   const breadcrumbList = [
     {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: siteUrl
+      item: `${siteUrl}/`
     }
   ]
-  
-  let currentPath = siteUrl
+
   pathSegments.forEach((segment, index) => {
-    currentPath += `/${segment}`
+    const isLast = index === pathSegments.length - 1
+    const crumbName =
+      isLast && pageTitle
+        ? pageTitle.replace(brandSuffix, '').trim() || titleize(segment)
+        : titleize(segment)
     breadcrumbList.push({
       '@type': 'ListItem',
       position: index + 2,
-      name: segment.charAt(0).toUpperCase() + segment.slice(1).replace(/-/g, ' '),
-      item: currentPath
+      name: crumbName,
+      item: `${siteUrl}/${pathSegments.slice(0, index + 1).join('/')}/`
     })
   })
-  
+
   structuredData = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',

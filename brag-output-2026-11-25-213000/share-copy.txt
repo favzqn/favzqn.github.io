@@ -1,0 +1,3 @@
+Discrete math you can poke: 11 interactive modules — Venn diagrams, truth tables, Karnaugh maps, Dijkstra — running in the browser with zero backend. Axiomara is free and open source.
+
+https://favzqn.github.io/axiomara

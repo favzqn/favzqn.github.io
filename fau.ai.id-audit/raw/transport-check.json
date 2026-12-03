@@ -1,0 +1,141 @@
+{
+  "url": "https://fau.ai.id/",
+  "host": "fau.ai.id",
+  "tls": {
+    "host": "fau.ai.id",
+    "port": 443,
+    "connected_ip": "104.21.4.56",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "fau.ai.id",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "WE1",
+      "organization": "Google Trust Services"
+    },
+    "not_before": "2026-12-03T07:00:35Z",
+    "not_after": "2027-03-03T08:00:31Z",
+    "days_until_expiry": 89,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "fau.ai.id"
+    ],
+    "san_count": 1,
+    "covers_host": true,
+    "sibling_host": "www.fau.ai.id",
+    "covers_sibling": false,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "cipher_bits": 256
+  },
+  "headers": {
+    "url": "https://fau.ai.id/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=31536000; includeSubDomains",
+      "max_age": 31536000,
+      "include_subdomains": true,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "The preload directive is missing."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": []
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": [
+        "'unsafe-inline' in script-src.",
+        "https: in script-src allows scripts from almost anywhere.",
+        "No base-uri restriction."
+      ]
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": "SAMEORIGIN",
+      "frame_ancestors": false,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": true,
+      "value": "strict-origin-when-cross-origin",
+      "ok": true
+    },
+    "permissions_policy": {
+      "present": true,
+      "feature_policy_present": false
+    },
+    "cookies": []
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://fau.ai.id/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://fau.ai.id/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://fau.ai.id/",
+      "error": null
+    },
+    "www": {
+      "host": "fau.ai.id",
+      "sibling_host": "www.fau.ai.id",
+      "host_final_url": "https://fau.ai.id/",
+      "sibling_final_url": "https://www.fau.ai.id/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": false,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "www-not-consolidated",
+      "severity": "Medium",
+      "message": "The www and non-www hosts end on different URLs.",
+      "evidence": {
+        "host": "fau.ai.id",
+        "sibling_host": "www.fau.ai.id",
+        "host_final_url": "https://fau.ai.id/",
+        "sibling_final_url": "https://www.fau.ai.id/"
+      }
+    },
+    {
+      "id": "csp-weak",
+      "severity": "Low",
+      "message": "The Content-Security-Policy has obvious gaps.",
+      "evidence": {
+        "issues": [
+          "'unsafe-inline' in script-src.",
+          "https: in script-src allows scripts from almost anywhere.",
+          "No base-uri restriction."
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 1,
+    "Low": 1,
+    "Info": 0,
+    "total": 2
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Fauzan Fathurrahman",
+    "url": "https://fau.ai.id/",
+    "description": "Product-minded software engineer with a strong quality and reliability background. Builds products and engineering tools from first API to production.",
+    "sameAs": [
+      "https://github.com/favzqn",
+      "https://www.linkedin.com/in/fauzan-fathurrahman/"
+    ],
+    "knowsAbout": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Go",
+      "Python",
+      "PostgreSQL",
+      "AWS"
+    ]
+  },
+  "url": "https://fau.ai.id/"
+}

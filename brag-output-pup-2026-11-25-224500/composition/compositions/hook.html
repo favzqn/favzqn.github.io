@@ -1,0 +1,117 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #fff8e8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    #hk-kicker {
+      position: absolute;
+      top: 80px;
+      left: 50%;
+      margin-left: -220px;
+      width: 440px;
+      text-align: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 26px;
+      letter-spacing: 0.18em;
+      color: #99650e;
+      text-transform: uppercase;
+    }
+    #hk-blob {
+      position: absolute;
+      width: 900px;
+      height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgb(247 159 89 / 0.22) 0%, transparent 70%);
+      filter: blur(70px);
+      opacity: 0;
+      pointer-events: none;
+    }
+    #hk-l1 {
+      font-size: 88px;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      color: #2d2416;
+      opacity: 0;
+      text-align: center;
+      line-height: 1.15;
+    }
+    #hk-l2 {
+      font-size: 88px;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      color: #f79f59;
+      opacity: 0;
+      text-align: center;
+      line-height: 1.15;
+      margin-top: 4px;
+    }
+    #hk-brand {
+      margin-top: 56px;
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      opacity: 0;
+    }
+    #hk-logo {
+      font-size: 54px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #2d2416;
+      background: #ffe992;
+      border: 2px solid #e0d5c3;
+      border-radius: 18px;
+      padding: 10px 30px;
+    }
+    #hk-play {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #fffbf5;
+      background: #443d31;
+      border-radius: 999px;
+      padding: 16px 30px;
+      text-transform: uppercase;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hk-blob" data-layout-ignore></div>
+    <div id="hk-kicker" class="clip" data-start="0" data-duration="5.4" data-layout-allow-occlusion>PUP · bowel-movement tracker</div>
+    <div id="hk-l1" class="clip" data-layout-allow-occlusion data-start="0.6" data-duration="4.8">A health tracker people avoid</div>
+    <div id="hk-l2" class="clip" data-layout-allow-occlusion data-start="1.8" data-duration="3.6">is a failed health tracker.</div>
+    <div id="hk-brand" class="clip" data-layout-allow-occlusion data-start="3" data-duration="2.4">
+      <div id="hk-logo" data-layout-allow-occlusion>PUP</div>
+      <div id="hk-play" data-layout-allow-occlusion>Live on Google Play</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hk-blob", { opacity: 0 }, { opacity: 1, duration: 1, ease: "power2.out" }, 0);
+    tl.fromTo(
+      "#hk-l1",
+      { opacity: 0, y: 30, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power4.out" },
+      0.6
+    );
+    tl.fromTo(
+      "#hk-l2",
+      { opacity: 0, y: 30, filter: "blur(8px)" },
+      { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "power4.out" },
+      1.8
+    );
+    tl.fromTo(
+      "#hk-brand",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" },
+      3
+    );
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

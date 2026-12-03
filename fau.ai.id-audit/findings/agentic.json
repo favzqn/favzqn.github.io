@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Lighthouse Agentic Browsing 3/3 mobile, 3/3 desktop",
+    "severity": "info",
+    "description": "Lighthouse 13.5.0 local run on 2026-12-03 (HeadlessChrome 158). Counted audits: agent-accessibility-tree pass (0 of 33 axe rules failed), cumulative-layout-shift pass (CLS 0), llms-txt pass. N/A: webmcp-form-coverage, webmcp-registered-tools, webmcp-schema-validity, ard-schema. PSI path failed with HTTP 429 (Queries per day quota on pagespeedonline.googleapis.com, consumer project_number:583797351490); local fallback used. Agent-UX heuristic 100/100 (complete), reported separately.",
+    "recommendation": "No action needed on counted audits. Configure a Google API key (/seo google setup) to restore PSI runs. Optional path to add one counted audit: publish a valid /.well-known/ai-catalog.json only if real agent resources exist; absence is an opportunity, not a defect.",
+    "effort": "none",
+    "surface": "lighthouse",
+    "verify_check": "claude-seo run lighthouse_agentic.py https://fau.ai.id/ --local --strategy both --json"
+  },
+  {
+    "title": "Content-Signal line missing inside named robots.txt groups",
+    "severity": "high",
+    "description": "content-signal check = warn. Content-Signal: search=yes,ai-train=no,use=reference appears only in the User-agent: * block. named_groups_without_signal = [GPTBot, ChatGPT-User, ClaudeBot, Claude-User, Perplexity-User, Google-Extended, Google-Agent, Applebot-Extended, CCBot]. A crawler matching a named group reads only that group (RFC 9309) and no normative text says Content-Signal escapes that rule.",
+    "recommendation": "Repeat the identical Content-Signal: search=yes,ai-train=no,use=reference line inside every named group. Never change Allow/Disallow. Keep ai-train=no unless the operator decides otherwise.",
+    "effort": "low",
+    "surface": "robots.txt",
+    "verify_check": "claude-seo run agentic_check.py https://fau.ai.id/ --json -> content-signal status pass, named_groups_without_signal empty"
+  },
+  {
+    "title": "User-triggered agent tokens blocked at root",
+    "severity": "high",
+    "description": "robots-user-agents = info. Disallow: / for ChatGPT-User, Claude-User, Perplexity-User, Google-Agent (plus MistralAI-User, Kimi-User, Amzn-User, meta-externalfetcher, FireCrawl). Documented robots.txt behaviour: Claude-User honours, ChatGPT-User may not apply, Perplexity-User and Google-Agent generally ignore robots.txt - so the block is inconsistent in practice: compliant agents leave, non-compliant agents read anyway.",
+    "recommendation": "Decide intent: if the public site should be readable by agents acting for a visiting user, remove Disallow: / from the user-triggered group while keeping training groups blocked. Protect private paths with authentication, not robots.txt.",
+    "effort": "low",
+    "surface": "robots.txt",
+    "verify_check": "claude-seo run agentic_check.py https://fau.ai.id/ --json -> robots-user-agents blocked_at_root matches intended list"
+  },
+  {
+    "title": "Contact email link resolves to 404 for fetchers",
+    "severity": "medium",
+    "description": "Homepage, /hire, /s3-object-lambda and /test-automation-at-scale link to /cdn-cgi/l/email-protection#... which returns HTTP 404 (confirmed live; crawl broken_internal_links lists all 4). Cloudflare email obfuscation requires its client script to decode; fetchers skipping JS see a dead link and cannot extract the address.",
+    "recommendation": "Replace obfuscated links with a plain mailto: link (keep obfuscation on top only if desired).",
+    "effort": "low",
+    "surface": "html",
+    "verify_check": "rerun crawl -> broken_internal_links empty for /cdn-cgi/l/email-protection"
+  },
+  {
+    "title": "No Markdown delivery of page content",
+    "severity": "low",
+    "description": "markdown-delivery = info. No Accept: text/markdown negotiation (Vary: Accept absent), no rel=alternate type=text/markdown link, /index.md returns 404. Optional: no consumer agent is confirmed to request Markdown (checked 2026-09-23).",
+    "recommendation": "Optional. Offer content-equivalent Markdown via Accept negotiation with Vary: Accept, rel=alternate link, or static .md siblings on Cloudflare Pages. Do not treat as a defect.",
+    "effort": "medium",
+    "surface": "http/html",
+    "verify_check": "curl -H 'Accept: text/markdown' https://fau.ai.id/ returns text/markdown with Vary: Accept, or .md sibling returns 200"
+  },
+  {
+    "title": "No WebMCP tools registered",
+    "severity": "low",
+    "description": "webmcp-tools = info (0 registerTool( call sites, 0 forms), webmcp-entry-point = na. WebMCP is a W3C Community Group draft, not a standard (WebKit opposes, Mozilla neutral; checked 2026-09-23). Site has no forms or transactions, so absence is an opportunity, not a defect.",
+    "recommendation": "Skip until a real form (booking, checkout, lead capture) exists; then register imperative tools bound to the form's own handlers with human confirmation for consequential actions.",
+    "effort": "n/a",
+    "surface": "html",
+    "verify_check": "claude-seo run lighthouse_agentic.py https://fau.ai.id/ --local --json -> webmcp-registered-tools"
+  },
+  {
+    "title": "No ai-catalog.json or /.well-known discovery documents",
+    "severity": "info",
+    "description": "ard-catalog, well-known:agent-card.json, well-known:ucp, well-known:api-catalog, well-known:oauth-* all 404 = correct na status. ARD spec 1.0 (checked 2026-09-23). Lighthouse ard-schema N/A because no catalog is signalled.",
+    "recommendation": "Publish /.well-known/ai-catalog.json only if real agent resources appear (MCP server, A2A agent, skills); an invalid catalog would add a counted Lighthouse failure. A2A/UCP/OAuth only if those services run.",
+    "effort": "low",
+    "surface": "well-known",
+    "verify_check": "claude-seo run agentic_check.py https://fau.ai.id/ --json -> ard-catalog status"
+  },
+  {
+    "title": "WAF treatment of agent user-agents not tested",
+    "severity": "info",
+    "description": "P0 check waf-ua-matrix not run: no authorization to send AI-agent user-agent tokens (--ua-matrix withheld). Reported as not tested; does not block other findings. Result would describe behaviour toward unverified traffic only.",
+    "recommendation": "If the operator authorizes agent-UA testing, rerun agentic_check.py with --ua-matrix and check WAF logs for verified bots and signed agents (Web Bot Auth draft-ietf-webbotauth-httpsig-protocol-00, 2026-09-01).",
+    "effort": "low",
+    "surface": "waf",
+    "verify_check": "claude-seo run agentic_check.py https://fau.ai.id/ --ua-matrix --json (only with operator authorization)"
+  },
+  {
+    "title": "Vendor matrix facts stale (>60 days)",
+    "severity": "low",
+    "description": "skills/seo-agentic/references/vendor-matrix.md last full check 2026-09-23 = 71 days old as of 2026-12-03, beyond the 60-day refresh limit. All vendor rows quoted in this report carry the 2026-09-23 date.",
+    "recommendation": "Run /seo agentic refresh before quoting any vendor row as current.",
+    "effort": "low",
+    "surface": "standards",
+    "verify_check": "/seo agentic refresh updates matrix dates and CHECKED_ON in agentic_check.py"
+  },
+  {
+    "title": "Duplicate meta descriptions across ~90 pages (cross-reference)",
+    "severity": "medium",
+    "description": "Crawl summary: ~90 URLs share the identical homepage meta description. Degrades snippet quality in AI-generated search answers. Outside agentic scope; recorded for the page/meta agent.",
+    "recommendation": "Write unique meta descriptions per page template and post.",
+    "effort": "medium",
+    "surface": "html",
+    "verify_check": "rerun crawl -> duplicate_descriptions empty"
+  }
+]

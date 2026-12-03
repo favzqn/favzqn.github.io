@@ -1,0 +1,89 @@
+[
+  {
+    "title": "No measurable backlink profile at any configured source",
+    "severity": "High",
+    "description": "Tier 0 only (Common Crawl + verify crawler). Moz/Bing/Keywords Everywhere keys absent. 0 of 7 health-score factors have data → Backlink Health Score: INSUFFICIENT DATA (no numeric score emitted). DA/PA, spam score, anchor distribution, follow/nofollow, link velocity, geography: not measured, left null.",
+    "recommendation": "Free Moz API key (2,500 rows/mo, https://moz.com/products/api) into ~/.config/claude-seo/backlinks-api.json, then run moz_api.py metrics/domains/anchors; or install DataForSEO extension ./extensions/dataforseo/install.sh for full 7-factor scoring.",
+    "effort": "Low",
+    "surface": "Tooling/Config",
+    "verify_check": "claude-seo run backlinks_auth.py --check --json → services.moz.available: true, then moz_api.py metrics https://fau.ai.id/ --json returns non-null DA/PA"
+  },
+  {
+    "title": "No inbound links available for verification crawler",
+    "severity": "Medium",
+    "description": "verify_backlinks.py skipped: no known backlink list provided by orchestrator and no Moz/Bing source to enumerate referring URLs. Inbound link status (verified/link_removed/lost), page-level nofollow, redirect chains: unmeasured.",
+    "recommendation": "Export referring URLs from Moz Link Explorer / Google Search Console / DataForSEO to a file, then run verify_backlinks.py --target https://fau.ai.id/ --links <file> --json.",
+    "effort": "Low",
+    "surface": "Tooling/Config",
+    "verify_check": "verify_backlinks.py output has non-empty data.results[] with per-link status"
+  },
+  {
+    "title": "fau.ai.id absent from Common Crawl web graph",
+    "severity": "Low",
+    "description": "commoncrawl_graph.py fau.ai.id → in_crawl: false, in_rankings: false, pagerank/harmonic_centrality null. Release cc-main-2026-sep-oct-nov. Per validator rule: absence means CC has not crawled/indexed the domain yet (new, small, or geo-specific .id), NOT low authority. Confidence 0.50 (domain-level CC).",
+    "recommendation": "Build crawl-worthy mentions: profile/directory listings, guest posts, community links pointing to https://fau.ai.id/. Same work improves any future Moz metrics.",
+    "effort": "Medium",
+    "surface": "Off-site",
+    "verify_check": "claude-seo run commoncrawl_graph.py fau.ai.id --json → data.in_crawl: true"
+  },
+  {
+    "title": "Origin domain favzqn.github.io also absent from CC graph",
+    "severity": "Low",
+    "description": "commoncrawl_graph.py favzqn.github.io → in_crawl: false, in_rankings: false, all metrics null. Both apex (fau.ai.id) and GitHub Pages origin unmeasured in Common Crawl.",
+    "recommendation": "Same as apex: earn inbound mentions; optionally set canonical/redirect favzqn.github.io → https://fau.ai.id/ so link equity consolidates to apex (technical agent handles redirect).",
+    "effort": "Medium",
+    "surface": "Off-site",
+    "verify_check": "claude-seo run commoncrawl_graph.py favzqn.github.io --json → data.in_crawl: true"
+  },
+  {
+    "title": "16 external follow links on homepage, zero nofollow",
+    "severity": "Low",
+    "description": "Parsed cached raw/homepage.html: 33 <a> total, 16 external (12 LinkedIn profiles, GitHub, Tokopedia, Shopee, astro.build, Chiri theme), rel= set to 'noopener noreferrer' only, 0 nofollow. Editorial links — low risk, but all outbound equity passes freely. Reciprocal-link check impossible (no verified inbound set).",
+    "recommendation": "No change for editorial links. Mark future affiliate/paid links rel=\"nofollow sponsored\". Optionally add rel=\"me\" on LinkedIn/GitHub profile links for entity verification.",
+    "effort": "Low",
+    "surface": "Codebase/CMS",
+    "verify_check": "grep -c 'rel=\"nofollow\"' raw/homepage.html → 0 baseline; rel=\"me\" present on linkedin.com/in/fauzan-fathurrahman/"
+  },
+  {
+    "title": "supplementary.backlinks block for audit-data.json",
+    "severity": "info",
+    "description": "Machine-readable backlink metrics, tier 0. Nulls are deliberate — unmeasured, never invented.",
+    "recommendation": "Merge into audit-data.json supplementary.backlinks; re-run audit after Moz/DataForSEO configured to fill nulls.",
+    "effort": "Low",
+    "surface": "Audit data",
+    "verify_check": "backlinks.json parses; supplementary.backlinks.data_source == 'Common Crawl web graph'",
+    "supplementary": {
+      "backlinks": {
+        "data_source": "Common Crawl web graph (cc-main-2026-sep-oct-nov), confidence 0.50 domain-level",
+        "tier": 0,
+        "health_score": null,
+        "health_score_note": "INSUFFICIENT DATA — 0/7 factors have data, numeric score prohibited under 4 factors",
+        "in_crawl": false,
+        "in_rankings": false,
+        "pagerank": null,
+        "pagerank_rank": null,
+        "harmonic_centrality": null,
+        "harmonic_centrality_rank": null,
+        "referring_domains": null,
+        "da": null,
+        "pa": null,
+        "spam_score": null,
+        "anchor_text_distribution": null,
+        "follow_nofollow_ratio": null,
+        "link_velocity": null,
+        "verified_backlinks": null,
+        "origin_domain": {
+          "domain": "favzqn.github.io",
+          "in_crawl": false,
+          "pagerank": null
+        },
+        "outbound_homepage": {
+          "source": "parsed raw/homepage.html",
+          "external_links": 16,
+          "nofollow_links": 0
+        },
+        "freshness": "approximate — release id cc-main-2026-sep-oct-nov"
+      }
+    }
+  }
+]

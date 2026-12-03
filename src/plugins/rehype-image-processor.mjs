@@ -10,6 +10,16 @@ import { themeConfig } from '../config.ts'
  */
 export default function rehypeImageProcessor() {
   return (tree) => {
+    // First image of the document: eager + high priority (candidate LCP).
+    // Every other image stays lazy — never combine loading="lazy" with
+    // fetchpriority="high", and never mark all paragraph-first images high.
+    let firstImg = null
+    visit(tree, 'element', (node) => {
+      if (!firstImg && node.tagName === 'img') {
+        firstImg = node
+      }
+    })
+
     visit(tree, 'element', (node, index, parent) => {
       if (node.tagName !== 'p') {
         return
@@ -37,17 +47,15 @@ export default function rehypeImageProcessor() {
 
       for (const imgNode of imgNodes) {
         const alt = imgNode.properties?.alt?.trim()
+        const isFirstImage = imgNode === firstImg
 
         // Enhanced image properties with performance optimizations
         imgNode.properties = {
           ...imgNode.properties,
           'data-preview': themeConfig.post.imageViewer ? 'true' : 'false',
-          // Add lazy loading for better performance
-          loading: 'lazy',
-          // Add decoding hint for better performance
+          loading: isFirstImage ? 'eager' : 'lazy',
           decoding: 'async',
-          // Add fetchpriority for critical images (first image gets high priority)
-          fetchpriority: newNodes.length === 0 ? 'high' : 'auto',
+          fetchpriority: isFirstImage ? 'high' : 'auto',
           class: [...(imgNode.properties.class || []), 'img-placeholder']
         }
 

@@ -1,0 +1,229 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #fff8e8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 110px;
+      overflow: hidden;
+    }
+    #lp-phone {
+      width: 460px;
+      height: 900px;
+      background: #fffbf5;
+      border: 3px solid #2d2416;
+      border-radius: 48px;
+      padding: 44px 34px;
+      position: relative;
+      opacity: 0;
+      box-shadow: 14px 14px 0 rgb(45 36 22 / 0.12);
+    }
+    #lp-notch {
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      margin-left: -70px;
+      width: 140px;
+      height: 26px;
+      background: #2d2416;
+      border-radius: 999px;
+    }
+    #lp-title {
+      margin-top: 40px;
+      font-size: 40px;
+      font-weight: 800;
+      color: #2d2416;
+      margin-bottom: 30px;
+      opacity: 0;
+    }
+    .lp-row { margin-bottom: 28px; opacity: 0; }
+    .lp-row-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      letter-spacing: 0.1em;
+      color: #988f7f;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .lp-chips { display: flex; gap: 10px; }
+    .lp-chip {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #f5e8c8;
+      border: 2px solid #e0d5c3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 600;
+      color: #2d2416;
+    }
+    .lp-chip.on {
+      background: #388e3c;
+      border-color: #388e3c;
+      color: #ffffff;
+      opacity: 0;
+    }
+    .lp-pills { display: flex; gap: 12px; }
+    .lp-pill {
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #f5e8c8;
+      border: 2px solid #e0d5c3;
+      font-size: 21px;
+      font-weight: 600;
+      color: #2d2416;
+    }
+    .lp-pill.on {
+      background: #ffe992;
+      border-color: #f79f59;
+      opacity: 0;
+    }
+    #lp-save {
+      margin-top: 36px;
+      background: #f79f59;
+      color: #2d2416;
+      font-size: 30px;
+      font-weight: 800;
+      text-align: center;
+      padding: 22px;
+      border-radius: 16px;
+      opacity: 0;
+      border: 2px solid #99650e;
+    }
+    #lp-cursor {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      opacity: 0;
+      top: 0;
+      left: 0;
+      z-index: 5;
+    }
+    #lp-cursor svg { width: 100%; height: 100%; }
+    #lp-side { width: 760px; opacity: 0; }
+    #lp-side h2 {
+      font-size: 62px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #2d2416;
+      line-height: 1.15;
+      margin-bottom: 26px;
+    }
+    #lp-side h2 em { font-style: normal; color: #f79f59; }
+    #lp-side p { font-size: 30px; line-height: 1.5; color: #988f7f; }
+    #lp-side .mono {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #aba090;
+      margin-top: 26px;
+    }
+  </style>
+  <div id="root" data-composition-id="loop" data-width="1920" data-height="1080">
+    <div id="lp-side" class="clip" data-start="0.5" data-duration="5.9">
+      <h2>Log in <em>seconds</em>. No account needed.</h2>
+      <p>Bristol type, position, duration, optional notes — the whole loop is one screen.</p>
+      <div class="mono">guest-first · offline-first · by design</div>
+    </div>
+    <div id="lp-phone" class="clip" data-start="0.3" data-duration="6.1">
+      <div id="lp-notch" data-layout-ignore></div>
+      <div id="lp-title">New log</div>
+      <div class="lp-row" id="lpr-1">
+        <div class="lp-row-label">Bristol type</div>
+        <div class="lp-chips">
+          <div class="lp-chip">1</div><div class="lp-chip">2</div><div class="lp-chip">3</div>
+          <div class="lp-chip on" id="lp-chip4">4</div>
+          <div class="lp-chip">5</div><div class="lp-chip">6</div><div class="lp-chip">7</div>
+        </div>
+      </div>
+      <div class="lp-row" id="lpr-2">
+        <div class="lp-row-label">Position</div>
+        <div class="lp-pills">
+          <div class="lp-pill">Sitting</div>
+          <div class="lp-pill on" id="lp-pos">Squat</div>
+        </div>
+      </div>
+      <div class="lp-row" id="lpr-3">
+        <div class="lp-row-label">Duration</div>
+        <div class="lp-pills">
+          <div class="lp-pill" id="lp-dur">5 min</div>
+          <div class="lp-pill">10 min</div>
+        </div>
+      </div>
+      <div id="lp-save">Save</div>
+      <div id="lp-cursor" data-layout-ignore>
+        <svg viewBox="0 0 24 24" fill="#ffffff" stroke="#2d2416" stroke-width="1.4">
+          <path d="M4 2l16 10.5-7 1.5 4 7-3 1.5-4-7L4 18z" />
+        </svg>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#lp-phone",
+      { opacity: 0, y: 40, rotate: -2 },
+      { opacity: 1, y: 0, rotate: -2, duration: 0.6, ease: "power4.out" },
+      0.3
+    );
+    tl.fromTo(
+      "#lp-side",
+      { opacity: 0, x: 40 },
+      { opacity: 1, x: 0, duration: 0.6, ease: "power4.out" },
+      0.5
+    );
+    tl.fromTo("#lp-title", { opacity: 0 }, { opacity: 1, duration: 0.35 }, 0.6);
+    tl.fromTo(
+      "#lpr-1",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.6
+    );
+    tl.fromTo(
+      "#lpr-2",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      1
+    );
+    tl.fromTo(
+      "#lpr-3",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      1.4
+    );
+    tl.fromTo(
+      "#lp-save",
+      { opacity: 0, y: 14 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      2.2
+    );
+    tl.fromTo(
+      "#lp-chip4",
+      { opacity: 0, scale: 0.5 },
+      { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", transformOrigin: "center" },
+      2.6
+    );
+    tl.fromTo(
+      "#lp-pos",
+      { opacity: 0, scale: 0.7 },
+      { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)", transformOrigin: "center" },
+      2.9
+    );
+    tl.fromTo(
+      "#lp-cursor",
+      { opacity: 0, x: 300, y: 700 },
+      { opacity: 1, duration: 0.3 },
+      3.2
+    );
+    tl.to("#lp-cursor", { x: 180, y: 640, duration: 0.6, ease: "power2.inOut" }, 3.3);
+    tl.to("#lp-cursor", { scale: 0.85, duration: 0.1, yoyo: true, repeat: 1 }, 4);
+    tl.to("#lp-save", { scale: 0.96, duration: 0.1, yoyo: true, repeat: 1 }, 4);
+    tl.to("#lp-cursor", { opacity: 0, duration: 0.3 }, 4.4);
+    window.__timelines["loop"] = tl;
+  </script>
+</template>
