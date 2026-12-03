@@ -5,7 +5,7 @@ description: "Five exhibits where a real Linux kernel boots inside the browser: 
 image: "archive-zero-landing.png"
 tech: ["Next.js", "TypeScript", "Unkernel", "WebAssembly", "xterm.js", "X.Org", "SQLite", "GnuCOBOL", "Playwright"]
 github: "https://github.com/favzqn/archive-zero"
-live: ""
+live: "https://archive-zero.fau.ai.id"
 featured: true
 priority: 4
 year: "2026"

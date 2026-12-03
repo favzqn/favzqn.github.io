@@ -4,7 +4,7 @@ kind: 'Offline-first PWA'
 description: "Offline-first PWA for English speaking practice, designed for low-end Android devices"
 image: "speakup.png"
 tech: ["JavaScript", "PWA", "Web Speech API", "Service Worker"]
-live: "https://speakup.fauzan08fauzan.workers.dev"
+live: "https://speakup.fau.ai.id"
 github: "https://github.com/favzqn/speakup"
 featured: false
 priority: 12

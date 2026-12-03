@@ -4,7 +4,7 @@ kind: 'Interactive story platform'
 description: "Free interactive story platform teaching life skills through visual novels"
 image: "senara-home.png"
 tech: ["Astro", "TypeScript", "Tailwind CSS", "i18n"]
-live: "https://senara.id"
+live: "https://senara.fau.ai.id"
 github: "https://github.com/favzqn/senara"
 featured: false
 priority: 22
@@ -64,6 +64,6 @@ flowchart LR
 
 ## Result
 
-<mark>Live at senara.id: 2 stories in 2 languages, free and open source, served as pure static files from Cloudflare Pages</mark>. Contribution guidelines let educators and writers add new stories.
+<mark>Live at senara.fau.ai.id: 2 stories in 2 languages, free and open source, served as pure static files from Cloudflare Pages</mark>. Contribution guidelines let educators and writers add new stories.
 
 **Shows:** Astro, custom i18n, static content architecture, open-source maintenance

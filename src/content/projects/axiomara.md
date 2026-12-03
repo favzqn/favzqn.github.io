@@ -4,7 +4,7 @@ kind: 'Interactive math tool'
 description: "Interactive Discrete Mathematics Simulator with D3.js visualizations and KaTeX math"
 image: "axiomara.png"
 tech: ["TypeScript", "React", "D3.js", "KaTeX", "Tailwind CSS", "Zustand"]
-live: "https://favzqn.github.io/axiomara"
+live: "https://axiomara.fau.ai.id"
 github: "https://github.com/favzqn/axiomara"
 featured: false
 priority: 24
